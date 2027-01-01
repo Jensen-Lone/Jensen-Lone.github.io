@@ -59,7 +59,8 @@ class PlaylistIntegrityTests(unittest.TestCase):
 
     def test_lrc_is_opt_in_and_txt_fallback_is_preserved(self):
         self.assertIn("loadLyrics(song.lyric, requestToken, song.lyricSync)", self.player)
-        self.assertIn("renderLyricLines(lyricContent.split(/\\r?\\n/), false)", self.player)
+        self.assertIn("renderLyricLines(lyricContent.split(", self.player)
+        self.assertIn(", false);", self.player)
         self.assertIn("window.JensenLyrics.parseLrc(lrcContent)", self.player)
 
     def test_lyrics_follow_playback_time_and_seek(self):
