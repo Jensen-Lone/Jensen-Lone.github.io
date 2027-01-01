@@ -17,6 +17,7 @@ let shuffleHistory = [];
 let shuffleHistoryPosition = -1;
 let syncedLyrics = [];
 let activeLyricIndex = -1;
+let syncedLyricElements = [];
 
 function showPlayerStatus(message, isError = false) {
     let status = document.getElementById("playerStatus");
@@ -283,16 +284,19 @@ loadSongs();
 // =========================
 function renderLyricLines(lines, isSynced) {
     const fragment = document.createDocumentFragment();
+    const lyricElements = [];
     lines.forEach((line, index) => {
         const paragraph = document.createElement("p");
         paragraph.className = isSynced ? "lyric-line" : "lyric-line lyric-static";
         paragraph.textContent = line;
         if (isSynced) {
             paragraph.dataset.lyricIndex = String(index);
+            lyricElements.push(paragraph);
         }
         fragment.appendChild(paragraph);
     });
     lyricsText.replaceChildren(fragment);
+    syncedLyricElements = lyricElements;
     lyricsText.classList.toggle("has-synced-lyrics", isSynced);
 }
 
@@ -300,6 +304,7 @@ async function loadLyrics(path, requestToken, syncPath) {
     const lyricToken = ++lyricsRequestToken;
     syncedLyrics = [];
     activeLyricIndex = -1;
+    syncedLyricElements = [];
     lyricsText.classList.remove("has-synced-lyrics");
     lyricsText.textContent = "歌词加载中…";
 
@@ -366,43 +371,59 @@ function updateSyncedLyrics(forceScroll = false) {
         syncedLyrics,
         audio.currentTime
     );
-    if (nextIndex === activeLyricIndex && !forceScroll) {
+    const previousIndex = activeLyricIndex;
+    const lineChanged = nextIndex !== previousIndex;
+
+    if (!lineChanged && !forceScroll) {
         return;
     }
 
-    activeLyricIndex = nextIndex;
-    const lines = lyricsText.querySelectorAll(".lyric-line");
-    lines.forEach((line, index) => {
-        const isActive = index === activeLyricIndex;
-        line.classList.toggle("active", isActive);
-        if (isActive) {
-            line.setAttribute("aria-current", "true");
-        } else {
-            line.removeAttribute("aria-current");
+    // Update only the two affected rows instead of querying and touching every
+    // lyric node on each line change.
+    if (lineChanged) {
+        const previousLine = syncedLyricElements[previousIndex];
+        if (previousLine) {
+            previousLine.classList.remove("active");
+            previousLine.removeAttribute("aria-current");
         }
-    });
 
-    if (activeLyricIndex >= 0) {
-        const activeLine = lyricsText.querySelector(
-            '[data-lyric-index="' + activeLyricIndex + '"]'
-        );
-        if (activeLine) {
-            if (lyricsScroller) {
-                const scrollerRect = lyricsScroller.getBoundingClientRect();
-                const lineRect = activeLine.getBoundingClientRect();
-                const targetTop = lyricsScroller.scrollTop +
-                    lineRect.top - scrollerRect.top -
-                    (lyricsScroller.clientHeight / 2) +
-                    (lineRect.height / 2);
-                const reduceMotion = window.matchMedia &&
-                    window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-                lyricsScroller.scrollTo({
-                    top: Math.max(0, targetTop),
-                    behavior: forceScroll || reduceMotion ? "auto" : "smooth"
-                });
-            }
+        const nextLine = syncedLyricElements[nextIndex];
+        if (nextLine) {
+            nextLine.classList.add("active");
+            nextLine.setAttribute("aria-current", "true");
         }
+        activeLyricIndex = nextIndex;
     }
+
+    if (nextIndex < 0 || !lyricsScroller) {
+        return;
+    }
+
+    const activeLine = syncedLyricElements[nextIndex];
+    if (!activeLine) {
+        return;
+    }
+
+    const scrollerRect = lyricsScroller.getBoundingClientRect();
+    const lineRect = activeLine.getBoundingClientRect();
+    const targetTop = Math.max(0,
+        lyricsScroller.scrollTop +
+        lineRect.top - scrollerRect.top -
+        (lyricsScroller.clientHeight / 2) +
+        (lineRect.height / 2)
+    );
+
+    // Avoid restarting a native smooth-scroll animation for negligible changes.
+    if (Math.abs(targetTop - lyricsScroller.scrollTop) < 4) {
+        return;
+    }
+
+    const reduceMotion = window.matchMedia &&
+        window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    lyricsScroller.scrollTo({
+        top: targetTop,
+        behavior: forceScroll || reduceMotion ? "auto" : "smooth"
+    });
 }
 
 // =========================
@@ -517,6 +538,7 @@ async function playSong(id, options = {}) {
 
     syncedLyrics = [];
     activeLyricIndex = -1;
+    syncedLyricElements = [];
 
     try {
         audio.pause();
