@@ -65,8 +65,13 @@ class PlaylistIntegrityTests(unittest.TestCase):
 
     def test_lyrics_follow_playback_time_and_seek(self):
         self.assertIn("updateSyncedLyrics();", self.player)
+        self.assertIn('audio.addEventListener("seeked"', self.player)
         self.assertIn("audio.currentTime", self.player)
         self.assertIn("findCurrentIndex", self.player)
+
+    def test_synced_lyrics_scroll_only_inside_lyrics_container(self):
+        self.assertIn("lyricsScroller.scrollTo(", self.player)
+        self.assertNotIn("activeLine.scrollIntoView(", self.player)
 
     def test_audio_failures_and_play_rejections_are_handled(self):
         self.assertIn('audio.addEventListener("error"', self.player)

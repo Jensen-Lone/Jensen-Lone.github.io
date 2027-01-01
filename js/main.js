@@ -174,6 +174,9 @@ const lyricsGenre =
 const lyricsText =
 	document.getElementById("lyricsText");
 
+const lyricsScroller =
+    document.querySelector(".lyrics-right");
+
 const closeLyrics =
 	document.getElementById("closeLyrics");
 	
@@ -384,10 +387,20 @@ function updateSyncedLyrics(forceScroll = false) {
             '[data-lyric-index="' + activeLyricIndex + '"]'
         );
         if (activeLine) {
-            activeLine.scrollIntoView({
-                behavior: forceScroll ? "auto" : "smooth",
-                block: "center"
-            });
+            if (lyricsScroller) {
+                const scrollerRect = lyricsScroller.getBoundingClientRect();
+                const lineRect = activeLine.getBoundingClientRect();
+                const targetTop = lyricsScroller.scrollTop +
+                    lineRect.top - scrollerRect.top -
+                    (lyricsScroller.clientHeight / 2) +
+                    (lineRect.height / 2);
+                const reduceMotion = window.matchMedia &&
+                    window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+                lyricsScroller.scrollTo({
+                    top: Math.max(0, targetTop),
+                    behavior: forceScroll || reduceMotion ? "auto" : "smooth"
+                });
+            }
         }
     }
 }
@@ -788,6 +801,10 @@ audio.addEventListener(
     "-" + remain;
 
     updateSyncedLyrics();
+});
+
+audio.addEventListener("seeked", () => {
+    updateSyncedLyrics(true);
 });
 
 

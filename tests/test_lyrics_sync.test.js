@@ -55,3 +55,26 @@ test("returns no active line for invalid timeline input", () => {
     assert.equal(findCurrentIndex(null, 4), -1);
     assert.equal(findCurrentIndex([{ time: 1, text: "A" }], NaN), -1);
 });
+
+test("normalizes fractional timestamp precision to milliseconds", () => {
+    assert.deepEqual(
+        parseLrc("[00:01.2]Two\n[00:02.34]Three\n[00:03.456]Four"),
+        [
+            { time: 1.2, text: "Two" },
+            { time: 2.34, text: "Three" },
+            { time: 3.456, text: "Four" }
+        ]
+    );
+});
+
+test("rejects seconds outside the valid LRC range", () => {
+    assert.deepEqual(
+        parseLrc("[00:60.00]Invalid\n[01:59.99]Valid"),
+        [{ time: 119.99, text: "Valid" }]
+    );
+});
+
+test("keeps the active line lookup stable for repeated timestamps", () => {
+    const entries = parseLrc("[00:01.00]First\n[00:01.00]Second");
+    assert.equal(findCurrentIndex(entries, 1), 1);
+});
