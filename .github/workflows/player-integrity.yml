@@ -3,12 +3,15 @@ name: Player integrity checks
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - 'data/lyrics/*.lrc'
+      - 'reports/lyrics/*.json'
   pull_request:
     branches: [main]
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: player-checks-${{ github.ref }}
@@ -18,6 +21,7 @@ jobs:
   validate:
     name: Validate player and playlist
     runs-on: ubuntu-latest
+    timeout-minutes: 45
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -26,6 +30,11 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
 
       - name: Check JavaScript syntax
         run: |
@@ -37,3 +46,35 @@ jobs:
 
       - name: Validate playlist and referenced assets
         run: python3 tests/test_playlist_integrity.py
+
+      - name: Test audio alignment pipeline helpers
+        run: python3 tests/test_lrc_alignment.py
+
+      - name: Install audio alignment runtime
+        if: github.event_name == 'push' && contains(github.event.head_commit.message, '[align-first-song]')
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          python -m pip install --upgrade pip
+          python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -r requirements-audio.txt
+
+      - name: Generate first-song LRC draft from repository assets
+        if: github.event_name == 'push' && contains(github.event.head_commit.message, '[align-first-song]')
+        run: |
+          python tools/align_lyrics.py \
+            --audio music/sunshine-at-half-past-three.m4a \
+            --lyrics data/lyrics/sunshine-at-half-past-three.txt \
+            --output data/lyrics/sunshine-at-half-past-three.lrc \
+            --report reports/lyrics/sunshine-at-half-past-three.alignment.json \
+            --model base \
+            --language zh
+
+      - name: Commit generated first-song alignment draft
+        if: github.event_name == 'push' && contains(github.event.head_commit.message, '[align-first-song]')
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/lyrics/sunshine-at-half-past-three.lrc reports/lyrics/sunshine-at-half-past-three.alignment.json
+          git commit -m "chore: add first song LRC alignment draft"
+          git push origin HEAD:main

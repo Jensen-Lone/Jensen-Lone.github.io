@@ -7,7 +7,8 @@
       "genre": "Cantonpop",
       "src": "./music/sunshine-at-half-past-three.m4a",
       "cover": "./assets/sunshine-at-half-past-three.jpg",
-      "lyric": "./data/lyrics/sunshine-at-half-past-three.txt"
+      "lyric": "./data/lyrics/sunshine-at-half-past-three.txt",
+      "lyricSync": "./data/lyrics/sunshine-at-half-past-three.lrc"
     },
     {
       "id": 2,

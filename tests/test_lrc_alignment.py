@@ -1,0 +1,69 @@
+#!/usr/bin/env python3
+"""Unit tests for the stable-ts LRC alignment wrapper."""
+
+import math
+import sys
+import unittest
+from pathlib import Path
+from types import SimpleNamespace
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+
+from tools.align_lyrics import build_lrc, format_lrc_timestamp, read_lyric_lines
+
+
+class LrcAlignmentTests(unittest.TestCase):
+    def test_formats_centisecond_timestamps(self):
+        self.assertEqual(format_lrc_timestamp(0), "[00:00.00]")
+        self.assertEqual(format_lrc_timestamp(61.239), "[01:01.24]")
+        self.assertEqual(format_lrc_timestamp(600.0), "[10:00.00]")
+
+    def test_rejects_negative_or_non_finite_timestamps(self):
+        for value in (-0.1, math.nan, math.inf):
+            with self.subTest(value=value):
+                with self.assertRaises(ValueError):
+                    format_lrc_timestamp(value)
+
+    def test_builds_lrc_preserving_each_original_line(self):
+        lines = ["第一句", "第二句"]
+        segments = [
+            SimpleNamespace(start=1.25, end=2.8, words=[SimpleNamespace(probability=0.8)]),
+            SimpleNamespace(start=4.0, end=5.2, words=[SimpleNamespace(probability=0.9)]),
+        ]
+        lrc, report = build_lrc(lines, segments, duration=10.0)
+        self.assertIn("[00:01.25]第一句", lrc)
+        self.assertIn("[00:04.00]第二句", lrc)
+        self.assertEqual([item["text"] for item in report], lines)
+        self.assertEqual(report[0]["average_word_probability"], 0.8)
+
+    def test_rejects_missing_or_extra_alignment_segments(self):
+        with self.assertRaisesRegex(ValueError, "line count mismatch"):
+            build_lrc(["第一句", "第二句"], [SimpleNamespace(start=1, end=2)], 10)
+
+    def test_rejects_non_monotonic_or_out_of_duration_segments(self):
+        lines = ["第一句", "第二句"]
+        backward = [
+            SimpleNamespace(start=3, end=4),
+            SimpleNamespace(start=2, end=3),
+        ]
+        too_late = [
+            SimpleNamespace(start=1, end=2),
+            SimpleNamespace(start=9, end=11),
+        ]
+        with self.assertRaisesRegex(ValueError, "before the previous"):
+            build_lrc(lines, backward, 10)
+        with self.assertRaisesRegex(ValueError, "invalid range"):
+            build_lrc(lines, too_late, 10)
+
+    def test_reads_nonempty_lyric_lines_and_ignores_blank_separators(self):
+        import tempfile
+
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "lyrics.txt"
+            path.write_text("\ufeff第一句\n\n 第二句 \n", encoding="utf-8")
+            self.assertEqual(read_lyric_lines(path), ["第一句", "第二句"])
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)
