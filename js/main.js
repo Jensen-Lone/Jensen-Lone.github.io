@@ -9,6 +9,92 @@ let isShuffle = false;
 
 let isRepeat = true;
 
+// Request tokens prevent stale asynchronous work from overwriting the active song.
+let songRequestToken = 0;
+let lyricsRequestToken = 0;
+let statusTimer = null;
+let shuffleHistory = [];
+let shuffleHistoryPosition = -1;
+
+function showPlayerStatus(message, isError = false) {
+    let status = document.getElementById("playerStatus");
+    if (!status) {
+        status = document.createElement("div");
+        status.id = "playerStatus";
+        status.setAttribute("role", "status");
+        status.setAttribute("aria-live", "polite");
+        Object.assign(status.style, {
+            position: "fixed",
+            top: "16px",
+            left: "50%",
+            transform: "translateX(-50%)",
+            zIndex: "9999",
+            maxWidth: "min(92vw, 560px)",
+            padding: "10px 16px",
+            borderRadius: "12px",
+            color: "#fff",
+            background: "rgba(8, 20, 30, 0.94)",
+            border: "1px solid rgba(255,255,255,0.16)",
+            boxShadow: "0 8px 28px rgba(0,0,0,0.28)",
+            fontSize: "14px",
+            lineHeight: "1.5",
+            textAlign: "center",
+            display: "none"
+        });
+        document.body.appendChild(status);
+    }
+
+    status.textContent = message;
+    status.style.borderColor = isError
+        ? "rgba(255,110,110,0.65)"
+        : "rgba(120,220,190,0.45)";
+    status.style.display = "block";
+
+    if (statusTimer !== null) {
+        window.clearTimeout(statusTimer);
+    }
+    statusTimer = window.setTimeout(() => {
+        status.style.display = "none";
+        statusTimer = null;
+    }, isError ? 6000 : 3200);
+}
+
+function createSongCard(song) {
+    const card = document.createElement("div");
+    card.className = "song-card";
+    card.addEventListener("click", () => playSong(song.id));
+
+    const image = document.createElement("img");
+    image.loading = "lazy";
+    image.alt = song.title + " cover";
+    image.src = song.cover;
+
+    const overlay = document.createElement("div");
+    overlay.className = "card-overlay";
+
+    const playCircle = document.createElement("div");
+    playCircle.className = "play-circle";
+
+    const icon = document.createElement("i");
+    icon.className = "fas fa-play";
+    icon.setAttribute("aria-hidden", "true");
+    playCircle.appendChild(icon);
+    overlay.appendChild(playCircle);
+
+    const info = document.createElement("div");
+    info.className = "song-info";
+
+    const title = document.createElement("h3");
+    title.textContent = song.title;
+
+    const artist = document.createElement("p");
+    artist.textContent = song.artist;
+
+    info.append(title, artist);
+    card.append(image, overlay, info);
+    return card;
+}
+
 
 // =========================
 // DOM
@@ -147,368 +233,310 @@ closeLyrics.onclick = ()=>{
 // =========================
 // 加载歌曲
 // =========================
-async function loadSongs(){
+async function loadSongs() {
+    try {
+        const response = await fetch("./data/playlist.json?v=" + Date.now(), {
+            cache: "no-store"
+        });
+        if (!response.ok) {
+            throw new Error("播放列表请求失败：" + response.status);
+        }
 
-    try{
+        const data = await response.json();
+        if (!data || !Array.isArray(data.songs)) {
+            throw new Error("播放列表格式无效：缺少 songs 数组");
+        }
 
-        const res =
-            await fetch(
-                "./data/playlist.json?v=" + Date.now(),
-                {
-                    cache:"no-store"
-                }
-            );
+        const ids = new Set();
+        const validSongs = data.songs.every(song => {
+            if (!song || !Number.isSafeInteger(song.id) || ids.has(song.id)) {
+                return false;
+            }
+            ids.add(song.id);
+            return ["title", "artist", "genre", "src", "cover", "lyric"]
+                .every(key => typeof song[key] === "string" && song[key].trim() !== "");
+        });
 
-        const data = await res.json();
+        if (!validSongs || data.songs.length === 0) {
+            throw new Error("播放列表包含空字段、重复 ID 或无效歌曲");
+        }
 
         songs = data.songs;
-
-
         renderGenres();
-
         renderCategorySongs();
-
         bindSearch();
-
-    }catch(err){
-
-        console.error("加载失败",err);
+    } catch (error) {
+        console.error("加载播放列表失败", error);
+        showPlayerStatus("歌曲列表加载失败，请刷新页面或检查网络连接。", true);
     }
 }
 
 loadSongs();
 
 // =========================
-// 加载歌词函数
+// 加载歌词（安全文本渲染，并忽略过期请求）
 // =========================
-async function loadLyrics(path){
+async function loadLyrics(path, requestToken) {
+    const lyricToken = ++lyricsRequestToken;
+    lyricsText.textContent = "歌词加载中…";
 
-    try{
+    try {
+        const response = await fetch(path);
+        if (!response.ok) {
+            throw new Error("歌词请求失败：" + response.status);
+        }
 
-        const res =
-        await fetch(path);
+        const lyricContent = await response.text();
+        if (requestToken !== songRequestToken || lyricToken !== lyricsRequestToken) {
+            return;
+        }
 
-        const text =
-        await res.text();
-
-        const lines =
-        text.split("\n");
-
-        lyricsText.innerHTML =
-        lines.map(line=>
-
-        `<p>${line}</p>`
-
-        ).join("");
-
-    }catch(err){
-
-        lyricsText.innerHTML =
-        "<p>暂无歌词</p>";
+        const fragment = document.createDocumentFragment();
+        lyricContent.split(/\r?\n/).forEach(line => {
+            const paragraph = document.createElement("p");
+            paragraph.textContent = line;
+            fragment.appendChild(paragraph);
+        });
+        lyricsText.replaceChildren(fragment);
+    } catch (error) {
+        if (requestToken !== songRequestToken || lyricToken !== lyricsRequestToken) {
+            return;
+        }
+        console.warn("歌词加载失败", error);
+        lyricsText.textContent = "暂无歌词";
     }
 }
-
 
 // =========================
 // 左侧分类
 // =========================
-function renderGenres(){
-
-    const genres = {};
-
-
-    songs.forEach(song=>{
-
-        if(!genres[song.genre]){
-            genres[song.genre] = [];
+function renderGenres() {
+    const genres = new Map();
+    songs.forEach(song => {
+        if (!genres.has(song.genre)) {
+            genres.set(song.genre, []);
         }
-
-        genres[song.genre].push(song);
+        genres.get(song.genre).push(song);
     });
 
+    genreList.replaceChildren();
 
-    genreList.innerHTML = "";
+    for (const [genre, genreSongs] of genres) {
+        const section = document.createElement("div");
+        section.className = "genre-item";
 
+        const header = document.createElement("div");
+        header.className = "genre-header";
+        header.textContent = genre;
 
-    for(const genre in genres){
+        const list = document.createElement("div");
+        list.className = "genre-songs";
 
-        const div = document.createElement("div");
-
-        div.className = "genre-item";
-
-
-        div.innerHTML = `
-
-            <div class="genre-header">
-                ${genre}
-            </div>
-
-            <div class="genre-songs">
-
-                ${genres[genre]
-                    .map(song=>`
-
-                        <div class="genre-song"
-                             onclick="playSong(${song.id})">
-
-                             ${song.title}
-
-                        </div>
-
-                    `).join("")}
-
-            </div>
-
-        `;
-
-
-        genreList.appendChild(div);
-    }
-
-
-    document.querySelectorAll(".genre-header")
-        .forEach(header=>{
-
-            header.onclick = ()=>{
-
-                const list =
-                    header.nextElementSibling;
-
-
-                list.style.display =
-                    list.style.display === "block"
-                    ?
-                    "none"
-                    :
-                    "block";
-            };
+        genreSongs.forEach(song => {
+            const item = document.createElement("div");
+            item.className = "genre-song";
+            item.textContent = song.title;
+            item.addEventListener("click", () => playSong(song.id));
+            list.appendChild(item);
         });
-}
 
+        header.addEventListener("click", () => {
+            list.style.display = list.style.display === "block" ? "none" : "block";
+        });
+
+        section.append(header, list);
+        genreList.appendChild(section);
+    }
+}
 
 // =========================
 // 渲染右侧分类歌曲
 // =========================
-function renderCategorySongs(){
-
-    const genres = {};
-
-
-    songs.forEach(song=>{
-
-        if(!genres[song.genre]){
-            genres[song.genre] = [];
+function renderCategorySongs() {
+    const genres = new Map();
+    songs.forEach(song => {
+        if (!genres.has(song.genre)) {
+            genres.set(song.genre, []);
         }
-
-        genres[song.genre].push(song);
+        genres.get(song.genre).push(song);
     });
 
-
-    categoryContainer.innerHTML = "";
-
-
+    categoryContainer.replaceChildren();
     let first = true;
 
-
-    for(const genre in genres){
-
+    for (const [genre, genreSongs] of genres) {
         const block = document.createElement("div");
-
         block.className = "category-block";
 
+        const heading = document.createElement("div");
+        heading.className = "category-title";
 
-        block.innerHTML = `
+        const title = document.createElement("h2");
+        title.textContent = genre;
 
-            <div class="category-title">
-                <h2>${genre}</h2>
-                <i class="fas fa-chevron-down"></i>
-            </div>
+        const chevron = document.createElement("i");
+        chevron.className = "fas fa-chevron-down";
+        chevron.setAttribute("aria-hidden", "true");
+        heading.append(title, chevron);
 
+        const grid = document.createElement("div");
+        grid.className = "song-grid";
+        grid.style.display = first ? "grid" : "none";
 
-            <div class="song-grid"
-                 style="display:${first ? 'grid':'none'}">
+        genreSongs.forEach(song => grid.appendChild(createSongCard(song)));
 
-                ${genres[genre]
-                    .map(song=>`
+        heading.addEventListener("click", () => {
+            grid.style.display = grid.style.display === "grid" ? "none" : "grid";
+        });
 
-                    <div class="song-card"
-                         onclick="playSong(${song.id})">
-
-                        <img loading="lazy"
-                             src="${song.cover}">
-
-                        <div class="card-overlay">
-                            <div class="play-circle">
-                                <i class="fas fa-play"></i>
-                            </div>
-                        </div>
-
-                        <div class="song-info">
-                            <h3>${song.title}</h3>
-                            <p>${song.artist}</p>
-                        </div>
-
-                    </div>
-
-                `).join("")}
-
-            </div>
-
-        `;
-
-
+        block.append(heading, grid);
         categoryContainer.appendChild(block);
-
         first = false;
     }
-
-
-    document.querySelectorAll(".category-title")
-        .forEach(title=>{
-
-            title.onclick = ()=>{
-
-                const grid =
-                    title.nextElementSibling;
-
-
-                grid.style.display =
-                    grid.style.display === "grid"
-                    ?
-                    "none"
-                    :
-                    "grid";
-            };
-        });
 }
-
 
 // =========================
 // 播放歌曲
 // =========================
-async function playSong(id){
+async function playSong(id, options = {}) {
+    const nextIndex = songs.findIndex(song => song.id === id);
+    if (nextIndex < 0) {
+        showPlayerStatus("找不到这首歌曲，请刷新歌曲列表。", true);
+        return;
+    }
 
-    try{
+    if (!options.fromHistory && currentIndex !== nextIndex) {
+        if (shuffleHistoryPosition < shuffleHistory.length - 1) {
+            shuffleHistory = shuffleHistory.slice(0, shuffleHistoryPosition + 1);
+        }
+        shuffleHistory.push(nextIndex);
+        shuffleHistoryPosition = shuffleHistory.length - 1;
+    }
 
-        //initAudioContext();
+    const requestToken = ++songRequestToken;
+    currentIndex = nextIndex;
+    const song = songs[currentIndex];
 
-
-        currentIndex =
-            songs.findIndex(s=>s.id === id);
-
-
-        const song = songs[currentIndex];
-
-
+    try {
+        audio.pause();
         audio.src = song.src;
-
+        audio.load();
 
         playerCover.src = song.cover;
-
+        playerCover.alt = song.title + " cover";
         playerTitle.textContent = song.title;
-
         playerArtist.textContent = song.artist;
-		
-		lyricsCover.src = song.cover;
 
-		lyricsTitle.textContent = song.title;
-
-		lyricsArtist.textContent = song.artist;
-		
-		// 新增：显示歌曲分类
-		lyricsGenre.textContent = song.genre || "";
-
-		loadLyrics(song.lyric);
+        lyricsCover.src = song.cover;
+        lyricsCover.alt = song.title + " cover";
+        lyricsTitle.textContent = song.title;
+        lyricsArtist.textContent = song.artist;
+        lyricsGenre.textContent = song.genre || "";
 
         bottomPlayer.classList.add("show");
+        progressBar.value = 0;
+        mobileLyricProgress.value = 0;
+        currentTime.textContent = "00:00";
+        mobileCurrentTime.textContent = "00:00";
+        duration.textContent = "00:00";
+        mobileDuration.textContent = "00:00";
 
+        loadLyrics(song.lyric, requestToken);
 
         await audio.play();
-
+        if (requestToken === songRequestToken) {
+            updatePlayButtons();
+        }
+    } catch (error) {
+        if (requestToken !== songRequestToken) {
+            return;
+        }
+        console.error("播放失败", error);
         updatePlayButtons();
-
-
-    }catch(err){
-
-        console.error(err);
-
-        alert("播放失败，请检查音频路径");
+        if (error && error.name === "NotAllowedError") {
+            showPlayerStatus("浏览器阻止了自动播放，请再按一次播放按钮。", true);
+        } else {
+            showPlayerStatus("无法播放这首歌曲，请检查音频文件或网络连接。", true);
+        }
     }
 }
 
+function getAdjacentSongIndex(direction) {
+    if (songs.length === 0) {
+        return -1;
+    }
+
+    if (currentIndex < 0) {
+        return direction > 0 ? 0 : songs.length - 1;
+    }
+
+    if (isShuffle && songs.length > 1) {
+        const candidates = songs.map((song, index) => index).filter(index => index !== currentIndex);
+        return candidates[Math.floor(Math.random() * candidates.length)];
+    }
+
+    return (currentIndex + direction + songs.length) % songs.length;
+}
+
+function playAdjacentSong(direction) {
+    if (isShuffle && direction < 0 && shuffleHistoryPosition > 0) {
+        shuffleHistoryPosition -= 1;
+        playSong(songs[shuffleHistory[shuffleHistoryPosition]].id, { fromHistory: true });
+        return;
+    }
+
+    if (isShuffle && direction > 0 && shuffleHistoryPosition < shuffleHistory.length - 1) {
+        shuffleHistoryPosition += 1;
+        playSong(songs[shuffleHistory[shuffleHistoryPosition]].id, { fromHistory: true });
+        return;
+    }
+
+    const index = getAdjacentSongIndex(direction);
+    if (index >= 0) {
+        playSong(songs[index].id);
+    }
+}
 
 // =========================
 // 播放暂停
 // =========================
-playBtn.onclick = async ()=>{
-
-    if(audio.paused){
-
-        await audio.play();
-
-    }else{
-
-        audio.pause();
-    }
-
-    updatePlayButtons();
-};
-
-
-// =========================
-// 上一首
-// =========================
-prevBtn.onclick = ()=>{
-
-    currentIndex--;
-
-    if(currentIndex < 0){
-        currentIndex = songs.length - 1;
-    }
-
-    playSong(songs[currentIndex].id);
-};
-
-
-// =========================
-// 下一首
-// =========================
-nextBtn.onclick = ()=>{
-
-    if(isShuffle){
-
-        const randomIndex =
-            Math.floor(Math.random() * songs.length);
-
-        playSong(songs[randomIndex].id);
-
+playBtn.onclick = async () => {
+    if (!audio.src) {
+        if (songs.length > 0) {
+            await playSong(songs[0].id);
+        }
         return;
     }
 
-
-    currentIndex++;
-
-
-    if(currentIndex >= songs.length){
-
-        currentIndex = 0;
-    }
-
-
-    playSong(songs[currentIndex].id);
-};
-
-
-// =========================
-// 自动下一首
-// =========================
-audio.onended = ()=>{
-
-    if(isRepeat){
-        nextBtn.onclick();
+    try {
+        if (audio.paused) {
+            await audio.play();
+        } else {
+            audio.pause();
+        }
+        updatePlayButtons();
+    } catch (error) {
+        console.error("切换播放状态失败", error);
+        showPlayerStatus("播放操作失败，请稍后重试。", true);
     }
 };
 
+// =========================
+// 上一首 / 下一首
+// =========================
+prevBtn.onclick = () => playAdjacentSong(-1);
+nextBtn.onclick = () => playAdjacentSong(1);
+
+// =========================
+// 自动播放下一首（保留原有开关行为）
+// =========================
+audio.onended = () => {
+    if (isRepeat) {
+        playAdjacentSong(1);
+    } else {
+        updatePlayButtons();
+    }
+};
 
 // =========================
 // 随机播放
@@ -573,7 +601,22 @@ muteBtn.onclick = ()=>{
 // =========================
 audio.addEventListener("play",updatePlayButtons);
 
-audio.addEventListener("pause",updatePlayButtons);
+audio.addEventListener("pause", updatePlayButtons);
+audio.addEventListener("waiting", () => showPlayerStatus("正在缓冲音频…"));
+audio.addEventListener("stalled", () => showPlayerStatus("网络传输暂时停滞，正在尝试恢复。", true));
+audio.addEventListener("canplay", () => {
+    if (!audio.paused) {
+        updatePlayButtons();
+    }
+});
+audio.addEventListener("error", () => {
+    if (audio.currentSrc) {
+        const code = audio.error ? audio.error.code : 0;
+        console.error("音频加载错误，MediaError code:", code);
+        updatePlayButtons();
+        showPlayerStatus("音频加载失败，请检查该歌曲文件是否可访问。", true);
+    }
+});
 
 
 // =========================
@@ -661,12 +704,10 @@ audio.addEventListener(
 // =========================
 // 拖动进度
 // =========================
-progressBar.addEventListener("input",e=>{
-
-    audio.currentTime =
-        (e.target.value / 100)
-        *
-        audio.duration;
+progressBar.addEventListener("input", event => {
+    if (Number.isFinite(audio.duration) && audio.duration > 0) {
+        audio.currentTime = (Number(event.target.value) / 100) * audio.duration;
+    }
 });
 
 
@@ -768,77 +809,50 @@ function showShareDialog(url){
 // =========================
 // 搜索
 // =========================
-function bindSearch(){
+function bindSearch() {
+    if (!searchInput) {
+        return;
+    }
 
-    searchInput.addEventListener("input",e=>{
-
-        const key =
-            e.target.value.toLowerCase();
-
-
-        const filtered =
-            songs.filter(song=>
-
-                song.title.toLowerCase().includes(key)
-                ||
-                song.artist.toLowerCase().includes(key)
-            );
-
-
+    searchInput.addEventListener("input", event => {
+        const key = event.target.value.trim().toLocaleLowerCase();
+        const filtered = songs.filter(song =>
+            song.title.toLocaleLowerCase().includes(key) ||
+            song.artist.toLocaleLowerCase().includes(key)
+        );
         renderSearchResult(filtered);
     });
 }
 
-
 // =========================
-// 搜索结果
+// 搜索结果（复用安全歌曲卡片渲染）
 // =========================
-function renderSearchResult(list){
+function renderSearchResult(list) {
+    categoryContainer.replaceChildren();
 
-    categoryContainer.innerHTML = `
+    const grid = document.createElement("div");
+    grid.className = "song-grid";
 
-        <div class="song-grid">
+    if (list.length === 0) {
+        const empty = document.createElement("p");
+        empty.className = "search-empty";
+        empty.textContent = "没有找到匹配的歌曲";
+        categoryContainer.appendChild(empty);
+        return;
+    }
 
-            ${list.map(song=>`
-
-                <div class="song-card"
-                     onclick="playSong(${song.id})">
-
-                    <img src="${song.cover}">
-
-                    <div class="card-overlay">
-                        <div class="play-circle">
-                            <i class="fas fa-play"></i>
-                        </div>
-                    </div>
-
-                    <div class="song-info">
-                        <h3>${song.title}</h3>
-                        <p>${song.artist}</p>
-                    </div>
-
-                </div>
-
-            `).join("")}
-
-        </div>
-
-    `;
+    list.forEach(song => grid.appendChild(createSongCard(song)));
+    categoryContainer.appendChild(grid);
 }
 
 // =========================
 // 注册 PWA
 // =========================
-if("serviceWorker" in navigator){
-
-    window.addEventListener("load",()=>{
-
-        navigator.serviceWorker
-            .register("./sw.js")
-            .then(()=>{
-
-                console.log("PWA 已启动");
-            });
+if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js")
+            .then(() => console.log("PWA 已启动"))
+            .catch(error => console.warn("PWA 注册失败", error));
     });
 }
 
@@ -853,43 +867,36 @@ e=>{
     if(!audio.duration)
         return;
 
-    audio.currentTime =
-    (
-        e.target.value
-        /
-        100
-    )
-    *
-    audio.duration;
+    if (!Number.isFinite(audio.duration) || audio.duration <= 0) {
+        return;
+    }
+
+    audio.currentTime = (Number(e.target.value) / 100) * audio.duration;
 });
 
 // =========================
 // 手机歌词页播放按钮
 // =========================
 
-lyricPlayBtn.onclick =
-async ()=>{
-
-    if(audio.paused){
-
-        await audio.play();
-
-    }else{
-
-        audio.pause();
+lyricPlayBtn.onclick = async () => {
+    try {
+        if (audio.paused) {
+            await audio.play();
+        } else {
+            audio.pause();
+        }
+        updatePlayButtons();
+    } catch (error) {
+        console.error("歌词页播放操作失败", error);
+        showPlayerStatus("播放操作失败，请稍后重试。", true);
     }
-
-    updatePlayButtons();
 };
 
 // =========================
 // 手机歌词页下一首
 // =========================
 
-lyricNextBtn.onclick = ()=>{
-
-    nextBtn.onclick();
-};
+lyricNextBtn.onclick = () => playAdjacentSong(1);
 
 
 // =========================
