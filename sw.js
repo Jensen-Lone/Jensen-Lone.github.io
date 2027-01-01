@@ -1,4 +1,4 @@
-const CACHE_NAME = "jensen-music-v21";
+const CACHE_NAME = "jensen-music-v22";
 
 
 const urlsToCache = [
