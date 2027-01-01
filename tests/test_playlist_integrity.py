@@ -54,10 +54,18 @@ class PlaylistIntegrityTests(unittest.TestCase):
         self.assertNotIn('onclick="playSong(', self.player)
 
     def test_stale_lyric_requests_are_ignored(self):
-        self.assertIn(
-            "requestToken !== songRequestToken || lyricToken !== lyricsRequestToken",
-            self.player,
-        )
+        self.assertIn("const isCurrentRequest =", self.player)
+        self.assertIn("requestToken === songRequestToken && lyricToken === lyricsRequestToken", self.player)
+
+    def test_lrc_is_opt_in_and_txt_fallback_is_preserved(self):
+        self.assertIn("loadLyrics(song.lyric, requestToken, song.lyricSync)", self.player)
+        self.assertIn("renderLyricLines(lyricContent.split(/\\r?\\n/), false)", self.player)
+        self.assertIn("window.JensenLyrics.parseLrc(lrcContent)", self.player)
+
+    def test_lyrics_follow_playback_time_and_seek(self):
+        self.assertIn("updateSyncedLyrics();", self.player)
+        self.assertIn("audio.currentTime", self.player)
+        self.assertIn("findCurrentIndex", self.player)
 
     def test_audio_failures_and_play_rejections_are_handled(self):
         self.assertIn('audio.addEventListener("error"', self.player)

@@ -15,6 +15,8 @@ let lyricsRequestToken = 0;
 let statusTimer = null;
 let shuffleHistory = [];
 let shuffleHistoryPosition = -1;
+let syncedLyrics = [];
+let activeLyricIndex = -1;
 
 function showPlayerStatus(message, isError = false) {
     let status = document.getElementById("playerStatus");
@@ -276,9 +278,57 @@ loadSongs();
 // =========================
 // 加载歌词（安全文本渲染，并忽略过期请求）
 // =========================
-async function loadLyrics(path, requestToken) {
+function renderLyricLines(lines, isSynced) {
+    const fragment = document.createDocumentFragment();
+    lines.forEach((line, index) => {
+        const paragraph = document.createElement("p");
+        paragraph.className = isSynced ? "lyric-line" : "lyric-line lyric-static";
+        paragraph.textContent = line;
+        if (isSynced) {
+            paragraph.dataset.lyricIndex = String(index);
+        }
+        fragment.appendChild(paragraph);
+    });
+    lyricsText.replaceChildren(fragment);
+    lyricsText.classList.toggle("has-synced-lyrics", isSynced);
+}
+
+async function loadLyrics(path, requestToken, syncPath) {
     const lyricToken = ++lyricsRequestToken;
+    syncedLyrics = [];
+    activeLyricIndex = -1;
+    lyricsText.classList.remove("has-synced-lyrics");
     lyricsText.textContent = "歌词加载中…";
+
+    const isCurrentRequest = () =>
+        requestToken === songRequestToken && lyricToken === lyricsRequestToken;
+
+    if (syncPath) {
+        try {
+            const lrcResponse = await fetch(syncPath);
+            if (!isCurrentRequest()) {
+                return;
+            }
+            if (lrcResponse.ok) {
+                const lrcContent = await lrcResponse.text();
+                if (!isCurrentRequest()) {
+                    return;
+                }
+                const parsed = window.JensenLyrics.parseLrc(lrcContent);
+                if (parsed.length > 0) {
+                    syncedLyrics = parsed;
+                    renderLyricLines(parsed.map(item => item.text), true);
+                    updateSyncedLyrics(true);
+                    return;
+                }
+            }
+        } catch (error) {
+            if (!isCurrentRequest()) {
+                return;
+            }
+            console.warn("同步歌词暂不可用，回退到 TXT 歌词。", error);
+        }
+    }
 
     try {
         const response = await fetch(path);
@@ -287,23 +337,58 @@ async function loadLyrics(path, requestToken) {
         }
 
         const lyricContent = await response.text();
-        if (requestToken !== songRequestToken || lyricToken !== lyricsRequestToken) {
+        if (!isCurrentRequest()) {
             return;
         }
 
-        const fragment = document.createDocumentFragment();
-        lyricContent.split(/\r?\n/).forEach(line => {
-            const paragraph = document.createElement("p");
-            paragraph.textContent = line;
-            fragment.appendChild(paragraph);
-        });
-        lyricsText.replaceChildren(fragment);
+        renderLyricLines(lyricContent.split(/\r?\n/), false);
     } catch (error) {
-        if (requestToken !== songRequestToken || lyricToken !== lyricsRequestToken) {
+        if (!isCurrentRequest()) {
             return;
         }
         console.warn("歌词加载失败", error);
+        syncedLyrics = [];
+        activeLyricIndex = -1;
+        lyricsText.classList.remove("has-synced-lyrics");
         lyricsText.textContent = "暂无歌词";
+    }
+}
+
+function updateSyncedLyrics(forceScroll = false) {
+    if (syncedLyrics.length === 0 || !window.JensenLyrics) {
+        return;
+    }
+
+    const nextIndex = window.JensenLyrics.findCurrentIndex(
+        syncedLyrics,
+        audio.currentTime
+    );
+    if (nextIndex === activeLyricIndex && !forceScroll) {
+        return;
+    }
+
+    activeLyricIndex = nextIndex;
+    const lines = lyricsText.querySelectorAll(".lyric-line");
+    lines.forEach((line, index) => {
+        const isActive = index === activeLyricIndex;
+        line.classList.toggle("active", isActive);
+        if (isActive) {
+            line.setAttribute("aria-current", "true");
+        } else {
+            line.removeAttribute("aria-current");
+        }
+    });
+
+    if (activeLyricIndex >= 0) {
+        const activeLine = lyricsText.querySelector(
+            '[data-lyric-index="' + activeLyricIndex + '"]'
+        );
+        if (activeLine) {
+            activeLine.scrollIntoView({
+                behavior: forceScroll ? "auto" : "smooth",
+                block: "center"
+            });
+        }
     }
 }
 
@@ -417,6 +502,9 @@ async function playSong(id, options = {}) {
     currentIndex = nextIndex;
     const song = songs[currentIndex];
 
+    syncedLyrics = [];
+    activeLyricIndex = -1;
+
     try {
         audio.pause();
         audio.src = song.src;
@@ -441,7 +529,7 @@ async function playSong(id, options = {}) {
         duration.textContent = "00:00";
         mobileDuration.textContent = "00:00";
 
-        loadLyrics(song.lyric, requestToken);
+        loadLyrics(song.lyric, requestToken, song.lyricSync);
 
         await audio.play();
         if (requestToken === songRequestToken) {
@@ -698,6 +786,8 @@ audio.addEventListener(
 
     mobileDuration.textContent =
     "-" + remain;
+
+    updateSyncedLyrics();
 });
 
 

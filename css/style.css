@@ -811,6 +811,37 @@ body{
     margin-bottom:8px;
 }
 
+/* LRC 同步歌词：当前句突出显示，其余歌词保持柔和 */
+#lyricsText .lyric-line {
+    opacity: 0.52;
+    transform: scale(0.985);
+    transform-origin: left center;
+    transition: color 220ms ease, opacity 220ms ease, transform 220ms ease;
+}
+
+#lyricsText .lyric-line.active {
+    color: #ffffff;
+    opacity: 1;
+    transform: scale(1);
+    font-weight: 600;
+    text-shadow: 0 0 18px rgba(112, 205, 255, 0.28);
+}
+
+#lyricsText .lyric-static {
+    opacity: 1;
+}
+
+#lyricsText.has-synced-lyrics {
+    padding-top: 28vh;
+    padding-bottom: 28vh;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #lyricsText .lyric-line {
+        transition: none;
+    }
+}
+
 /*==========
 滚动条美化
 ==========*/

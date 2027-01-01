@@ -1,4 +1,4 @@
-const CACHE_NAME = "jensen-music-v22";
+const CACHE_NAME = "jensen-music-v23";
 
 
 const urlsToCache = [
@@ -6,6 +6,7 @@ const urlsToCache = [
     "./",
     "./index.html",
     "./css/style.css",
+    "./js/lyrics.js",
     "./js/main.js",
     "./manifest.json",
 

@@ -28,7 +28,12 @@ jobs:
           node-version: 22
 
       - name: Check JavaScript syntax
-        run: node --check js/main.js
+        run: |
+          node --check js/lyrics.js
+          node --check js/main.js
+
+      - name: Test LRC parsing and timeline lookup
+        run: node --test tests/test_lyrics_sync.test.js
 
       - name: Validate playlist and referenced assets
         run: python3 tests/test_playlist_integrity.py
