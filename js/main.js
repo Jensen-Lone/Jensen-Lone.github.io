@@ -13,6 +13,8 @@ let isRepeat = true;
 let songRequestToken = 0;
 let lyricsRequestToken = 0;
 let statusTimer = null;
+let shuffleHistory = [];
+let shuffleHistoryPosition = -1;
 
 function showPlayerStatus(message, isError = false) {
     let status = document.getElementById("playerStatus");
@@ -396,11 +398,19 @@ function renderCategorySongs() {
 // =========================
 // 播放歌曲
 // =========================
-async function playSong(id) {
+async function playSong(id, options = {}) {
     const nextIndex = songs.findIndex(song => song.id === id);
     if (nextIndex < 0) {
         showPlayerStatus("找不到这首歌曲，请刷新歌曲列表。", true);
         return;
+    }
+
+    if (!options.fromHistory && currentIndex !== nextIndex) {
+        if (shuffleHistoryPosition < shuffleHistory.length - 1) {
+            shuffleHistory = shuffleHistory.slice(0, shuffleHistoryPosition + 1);
+        }
+        shuffleHistory.push(nextIndex);
+        shuffleHistoryPosition = shuffleHistory.length - 1;
     }
 
     const requestToken = ++songRequestToken;
@@ -469,6 +479,18 @@ function getAdjacentSongIndex(direction) {
 }
 
 function playAdjacentSong(direction) {
+    if (isShuffle && direction < 0 && shuffleHistoryPosition > 0) {
+        shuffleHistoryPosition -= 1;
+        playSong(songs[shuffleHistory[shuffleHistoryPosition]].id, { fromHistory: true });
+        return;
+    }
+
+    if (isShuffle && direction > 0 && shuffleHistoryPosition < shuffleHistory.length - 1) {
+        shuffleHistoryPosition += 1;
+        playSong(songs[shuffleHistory[shuffleHistoryPosition]].id, { fromHistory: true });
+        return;
+    }
+
     const index = getAdjacentSongIndex(direction);
     if (index >= 0) {
         playSong(songs[index].id);
