@@ -1,0 +1,572 @@
+{
+  "song": "长街酒",
+  "artist": "Jensen Lone",
+  "audio": "music/changjie-liquor.m4a",
+  "lyrics": "data/lyrics/changjie-liquor.txt",
+  "audio_duration_seconds": 277.525,
+  "engine": "stable-ts 2.19.1 / Whisper base",
+  "language": "zh",
+  "alignment_method": "forced alignment using the existing TXT with original line breaks",
+  "nonspeech_skip_seconds": 3.0,
+  "gap_padding": null,
+  "alignment_text_normalized_lines": [],
+  "status": "draft_requires_human_playback_review",
+  "review_required": true,
+  "review_note": "Forced alignment can place lyric text into instrumental sections or shift sung-line starts. Verify every line against actual playback before treating this LRC as final.",
+  "line_count": 69,
+  "lines": [
+    {
+      "line": 1,
+      "text": "一壶烈酒入喉",
+      "start_seconds": 17.86,
+      "end_seconds": 19.7,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.197
+    },
+    {
+      "line": 2,
+      "text": "长街无人回首",
+      "start_seconds": 19.7,
+      "end_seconds": 24.1,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.449
+    },
+    {
+      "line": 3,
+      "text": "风吹旧伤还隐隐作痛",
+      "start_seconds": 24.1,
+      "end_seconds": 32.88,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.4574
+    },
+    {
+      "line": 4,
+      "text": "半生刀光争斗",
+      "start_seconds": 32.88,
+      "end_seconds": 34.2,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.3516
+    },
+    {
+      "line": 5,
+      "text": "换来满身伤口",
+      "start_seconds": 34.2,
+      "end_seconds": 38.78,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.6365
+    },
+    {
+      "line": 6,
+      "text": "谁又真正看透这春秋",
+      "start_seconds": 38.78,
+      "end_seconds": 43.94,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.5482
+    },
+    {
+      "line": 7,
+      "text": "恩恩怨怨难休",
+      "start_seconds": 43.94,
+      "end_seconds": 48.26,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.2826
+    },
+    {
+      "line": 8,
+      "text": "终成乌有",
+      "start_seconds": 48.26,
+      "end_seconds": 49.86,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.4454
+    },
+    {
+      "line": 9,
+      "text": "哭哭笑笑",
+      "start_seconds": 49.86,
+      "end_seconds": 51.36,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.7745
+    },
+    {
+      "line": 10,
+      "text": "浮浮沉沉",
+      "start_seconds": 51.36,
+      "end_seconds": 52.6,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.6977
+    },
+    {
+      "line": 11,
+      "text": "岁月几番回眸",
+      "start_seconds": 52.6,
+      "end_seconds": 55.44,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.4685
+    },
+    {
+      "line": 12,
+      "text": "都散在人后",
+      "start_seconds": 55.44,
+      "end_seconds": 58.0,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.563
+    },
+    {
+      "line": 13,
+      "text": "纷纷乱乱",
+      "start_seconds": 58.0,
+      "end_seconds": 61.14,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.4809
+    },
+    {
+      "line": 14,
+      "text": "江湖江山",
+      "start_seconds": 61.14,
+      "end_seconds": 62.7,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.5679
+    },
+    {
+      "line": 15,
+      "text": "英雄白头",
+      "start_seconds": 62.7,
+      "end_seconds": 65.82,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.6353
+    },
+    {
+      "line": 16,
+      "text": "来来往往",
+      "start_seconds": 65.82,
+      "end_seconds": 68.42,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.3723
+    },
+    {
+      "line": 17,
+      "text": "红尘红颜",
+      "start_seconds": 68.42,
+      "end_seconds": 69.98,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.536
+    },
+    {
+      "line": 18,
+      "text": ",伊人难留",
+      "start_seconds": 69.98,
+      "end_seconds": 73.96,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.4079
+    },
+    {
+      "line": 19,
+      "text": "看风云散尽",
+      "start_seconds": 73.96,
+      "end_seconds": 75.8,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.4917
+    },
+    {
+      "line": 20,
+      "text": "千帆过后",
+      "start_seconds": 75.8,
+      "end_seconds": 77.84,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.4868
+    },
+    {
+      "line": 21,
+      "text": "天地如旧",
+      "start_seconds": 77.84,
+      "end_seconds": 79.52,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.5967
+    },
+    {
+      "line": 22,
+      "text": "何必问",
+      "start_seconds": 79.52,
+      "end_seconds": 83.24,
+      "aligned_word_count": 3,
+      "average_word_probability": 0.4025
+    },
+    {
+      "line": 23,
+      "text": "谁胜谁败谁愁",
+      "start_seconds": 83.24,
+      "end_seconds": 86.76,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.5409
+    },
+    {
+      "line": 24,
+      "text": "半世漂流",
+      "start_seconds": 86.76,
+      "end_seconds": 91.12,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.4167
+    },
+    {
+      "line": 25,
+      "text": "都醉在长街酒",
+      "start_seconds": 91.12,
+      "end_seconds": 111.66,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.4097
+    },
+    {
+      "line": 26,
+      "text": "孤灯映着残楼",
+      "start_seconds": 112.2,
+      "end_seconds": 113.72,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.5356
+    },
+    {
+      "line": 27,
+      "text": "夜雨打湿衣袖",
+      "start_seconds": 113.72,
+      "end_seconds": 117.94,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.3927
+    },
+    {
+      "line": 28,
+      "text": "多少旧梦仍困在心头",
+      "start_seconds": 117.94,
+      "end_seconds": 125.57,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.5557
+    },
+    {
+      "line": 29,
+      "text": "长剑陪我漂流",
+      "start_seconds": 125.63,
+      "end_seconds": 128.07,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.5148
+    },
+    {
+      "line": 30,
+      "text": "踏遍乱世春秋",
+      "start_seconds": 128.07,
+      "end_seconds": 132.89,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.5157
+    },
+    {
+      "line": 31,
+      "text": "却换不回当年的温柔",
+      "start_seconds": 132.89,
+      "end_seconds": 137.79,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.737
+    },
+    {
+      "line": 32,
+      "text": "悲悲喜喜难收",
+      "start_seconds": 137.79,
+      "end_seconds": 142.11,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.3518
+    },
+    {
+      "line": 33,
+      "text": "命似蜉蝣",
+      "start_seconds": 142.11,
+      "end_seconds": 143.47,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.3193
+    },
+    {
+      "line": 34,
+      "text": "真真假假",
+      "start_seconds": 143.47,
+      "end_seconds": 145.37,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.4891
+    },
+    {
+      "line": 35,
+      "text": "恩恩仇仇",
+      "start_seconds": 145.37,
+      "end_seconds": 147.61,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.13
+    },
+    {
+      "line": 36,
+      "text": "往事一声叹息",
+      "start_seconds": 147.61,
+      "end_seconds": 149.25,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.3955
+    },
+    {
+      "line": 37,
+      "text": "都埋进烈酒",
+      "start_seconds": 149.25,
+      "end_seconds": 151.79,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.5097
+    },
+    {
+      "line": 38,
+      "text": "纷纷乱乱",
+      "start_seconds": 151.79,
+      "end_seconds": 154.95,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.5705
+    },
+    {
+      "line": 39,
+      "text": "江湖江山",
+      "start_seconds": 154.95,
+      "end_seconds": 156.49,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.6497
+    },
+    {
+      "line": 40,
+      "text": "英雄白头",
+      "start_seconds": 156.49,
+      "end_seconds": 158.95,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.5426
+    },
+    {
+      "line": 41,
+      "text": "来来往往",
+      "start_seconds": 158.95,
+      "end_seconds": 162.31,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.4023
+    },
+    {
+      "line": 42,
+      "text": "红尘红颜",
+      "start_seconds": 162.31,
+      "end_seconds": 163.79,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.4403
+    },
+    {
+      "line": 43,
+      "text": ",伊人难留",
+      "start_seconds": 163.79,
+      "end_seconds": 166.65,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.3828
+    },
+    {
+      "line": 44,
+      "text": "看风云散尽",
+      "start_seconds": 166.65,
+      "end_seconds": 169.67,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.396
+    },
+    {
+      "line": 45,
+      "text": "千帆过后",
+      "start_seconds": 169.67,
+      "end_seconds": 171.45,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.1099
+    },
+    {
+      "line": 46,
+      "text": "天地如旧",
+      "start_seconds": 171.45,
+      "end_seconds": 173.19,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.5823
+    },
+    {
+      "line": 47,
+      "text": "何必问",
+      "start_seconds": 173.19,
+      "end_seconds": 176.89,
+      "aligned_word_count": 3,
+      "average_word_probability": 0.4484
+    },
+    {
+      "line": 48,
+      "text": "谁胜谁败谁愁",
+      "start_seconds": 176.89,
+      "end_seconds": 180.43,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.4642
+    },
+    {
+      "line": 49,
+      "text": "半世漂流",
+      "start_seconds": 180.43,
+      "end_seconds": 184.77,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.3413
+    },
+    {
+      "line": 50,
+      "text": "都醉在长街酒",
+      "start_seconds": 185.05,
+      "end_seconds": 202.15,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.2701
+    },
+    {
+      "line": 51,
+      "text": "谁在黄昏以后",
+      "start_seconds": 202.17,
+      "end_seconds": 207.01,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.5625
+    },
+    {
+      "line": 52,
+      "text": "独自走过荒丘",
+      "start_seconds": 207.01,
+      "end_seconds": 208.65,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.6841
+    },
+    {
+      "line": 53,
+      "text": "留下背影隐没在尽头",
+      "start_seconds": 208.65,
+      "end_seconds": 211.67,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.4543
+    },
+    {
+      "line": 54,
+      "text": "一生快意恩仇",
+      "start_seconds": 211.67,
+      "end_seconds": 214.13,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.226
+    },
+    {
+      "line": 55,
+      "text": "到最后",
+      "start_seconds": 214.13,
+      "end_seconds": 215.79,
+      "aligned_word_count": 3,
+      "average_word_probability": 0.8022
+    },
+    {
+      "line": 56,
+      "text": "不过一笑而过",
+      "start_seconds": 215.79,
+      "end_seconds": 222.05,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.4214
+    },
+    {
+      "line": 57,
+      "text": "纷纷扰扰",
+      "start_seconds": 222.05,
+      "end_seconds": 223.49,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.205
+    },
+    {
+      "line": 58,
+      "text": "江湖如梦",
+      "start_seconds": 223.49,
+      "end_seconds": 225.09,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.5675
+    },
+    {
+      "line": 59,
+      "text": "往事难留",
+      "start_seconds": 225.09,
+      "end_seconds": 228.01,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.6282
+    },
+    {
+      "line": 60,
+      "text": "刀光剑影",
+      "start_seconds": 228.01,
+      "end_seconds": 230.73,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.4623
+    },
+    {
+      "line": 61,
+      "text": "儿女情长",
+      "start_seconds": 230.73,
+      "end_seconds": 232.39,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.325
+    },
+    {
+      "line": 62,
+      "text": "终化乌有",
+      "start_seconds": 232.39,
+      "end_seconds": 234.91,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.2145
+    },
+    {
+      "line": 63,
+      "text": "看风沙过尽",
+      "start_seconds": 234.91,
+      "end_seconds": 238.31,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.4938
+    },
+    {
+      "line": 64,
+      "text": "天地苍茫",
+      "start_seconds": 238.31,
+      "end_seconds": 239.71,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.5302
+    },
+    {
+      "line": 65,
+      "text": "孤月如钩",
+      "start_seconds": 239.71,
+      "end_seconds": 242.29,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.4004
+    },
+    {
+      "line": 66,
+      "text": "何必问",
+      "start_seconds": 242.29,
+      "end_seconds": 245.43,
+      "aligned_word_count": 3,
+      "average_word_probability": 0.4023
+    },
+    {
+      "line": 67,
+      "text": "谁负谁爱谁愁",
+      "start_seconds": 245.43,
+      "end_seconds": 248.89,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.5215
+    },
+    {
+      "line": 68,
+      "text": "一壶浊酒",
+      "start_seconds": 248.89,
+      "end_seconds": 253.47,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.1953
+    },
+    {
+      "line": 69,
+      "text": "饮尽这长街秋",
+      "start_seconds": 253.47,
+      "end_seconds": 257.59,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.3907
+    }
+  ],
+  "song_id": 21
+}

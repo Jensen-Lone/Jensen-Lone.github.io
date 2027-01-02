@@ -1,0 +1,25 @@
+{
+  "song_id": 38,
+  "song": "魔法のパラソル (Mahō no Parasol)",
+  "artist": "Jensen Lone",
+  "audio": "./music/magic-parasol.m4a",
+  "lyrics": "./data/lyrics/magic-parasol.txt",
+  "engine": "stable-ts 2.19.1 / Whisper base",
+  "status": "needs_manual_source_review",
+  "review_required": true,
+  "reason": "The previous alignment reached the end of the 261.921s audio with 36 words still unaligned; final lyric lines 57-59 had zero-duration timestamps. Verify whether the TXT contains an outro absent from this audio file.",
+  "failed_lines": [
+    {
+      "line": 57,
+      "text": "前は恥ずかしかったけど、今は告白するの"
+    },
+    {
+      "line": 58,
+      "text": "あなたと見る夢は、ほかの何よりリアル"
+    },
+    {
+      "line": 59,
+      "text": "魔法…魔法…"
+    }
+  ]
+}

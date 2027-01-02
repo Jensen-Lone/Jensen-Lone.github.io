@@ -1,0 +1,596 @@
+{
+  "song": "舊夢",
+  "artist": "Jensen Lone",
+  "audio": "music/old-dream.m4a",
+  "lyrics": "data/lyrics/old-dream.txt",
+  "audio_duration_seconds": 197.671,
+  "engine": "stable-ts 2.19.1 / Whisper base",
+  "language": "zh",
+  "alignment_method": "forced alignment using the existing TXT with original line breaks",
+  "nonspeech_skip_seconds": 3.0,
+  "gap_padding": null,
+  "alignment_text_normalized_lines": [],
+  "status": "draft_requires_human_playback_review",
+  "review_required": true,
+  "review_note": "Forced alignment can place lyric text into instrumental sections or shift sung-line starts. Verify every line against actual playback before treating this LRC as final.",
+  "line_count": 72,
+  "lines": [
+    {
+      "line": 1,
+      "text": "[Verse 1]",
+      "start_seconds": 3.16,
+      "end_seconds": 4.1,
+      "aligned_word_count": 3,
+      "average_word_probability": 0.1402
+    },
+    {
+      "line": 2,
+      "text": "彩 虹 邨 裡",
+      "start_seconds": 4.1,
+      "end_seconds": 4.98,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.1642
+    },
+    {
+      "line": 3,
+      "text": "我 哋 當 初",
+      "start_seconds": 4.98,
+      "end_seconds": 6.66,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.24
+    },
+    {
+      "line": 4,
+      "text": "天 台 看 風",
+      "start_seconds": 6.66,
+      "end_seconds": 8.76,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.6037
+    },
+    {
+      "line": 5,
+      "text": "笑 得 太 多",
+      "start_seconds": 8.76,
+      "end_seconds": 10.6,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.5633
+    },
+    {
+      "line": 6,
+      "text": "落 雨 嗰 晚",
+      "start_seconds": 10.6,
+      "end_seconds": 13.24,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.4415
+    },
+    {
+      "line": 7,
+      "text": "街 燈 微 黃",
+      "start_seconds": 13.24,
+      "end_seconds": 15.28,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.4259
+    },
+    {
+      "line": 8,
+      "text": "你 話 要 走",
+      "start_seconds": 15.28,
+      "end_seconds": 17.02,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.5268
+    },
+    {
+      "line": 9,
+      "text": "去 咗 遠 方",
+      "start_seconds": 17.02,
+      "end_seconds": 19.28,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.6217
+    },
+    {
+      "line": 10,
+      "text": "未 講 出 口",
+      "start_seconds": 19.28,
+      "end_seconds": 22.06,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.4635
+    },
+    {
+      "line": 11,
+      "text": "嗰 句 喜 歡",
+      "start_seconds": 22.06,
+      "end_seconds": 23.5,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.3064
+    },
+    {
+      "line": 12,
+      "text": "一 轉 身 後",
+      "start_seconds": 23.5,
+      "end_seconds": 25.86,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.141
+    },
+    {
+      "line": 13,
+      "text": "變 做 平 常",
+      "start_seconds": 25.86,
+      "end_seconds": 27.86,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.3171
+    },
+    {
+      "line": 14,
+      "text": "[Pre-Chorus]",
+      "start_seconds": 27.86,
+      "end_seconds": 28.94,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.1109
+    },
+    {
+      "line": 15,
+      "text": "講 過 的 話",
+      "start_seconds": 28.94,
+      "end_seconds": 30.08,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.2954
+    },
+    {
+      "line": 16,
+      "text": "風 中 變 涼",
+      "start_seconds": 30.08,
+      "end_seconds": 32.82,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.6564
+    },
+    {
+      "line": 17,
+      "text": "記 憶 太 近",
+      "start_seconds": 32.82,
+      "end_seconds": 34.1,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.3038
+    },
+    {
+      "line": 18,
+      "text": "卻 又 太 遠",
+      "start_seconds": 34.1,
+      "end_seconds": 36.32,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.6094
+    },
+    {
+      "line": 19,
+      "text": "[Chorus - Hook型]",
+      "start_seconds": 36.32,
+      "end_seconds": 38.78,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.4292
+    },
+    {
+      "line": 20,
+      "text": "重 遇 過 的 人",
+      "start_seconds": 38.78,
+      "end_seconds": 40.6,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.5307
+    },
+    {
+      "line": 21,
+      "text": "发 生 過 的 事",
+      "start_seconds": 40.6,
+      "end_seconds": 45.12,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.4688
+    },
+    {
+      "line": 22,
+      "text": "舊 日 嘅 夢",
+      "start_seconds": 45.12,
+      "end_seconds": 48.64,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.1081
+    },
+    {
+      "line": 23,
+      "text": "夢 過 嘅 人",
+      "start_seconds": 48.64,
+      "end_seconds": 51.14,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.5026
+    },
+    {
+      "line": 24,
+      "text": "行 喺 紐 約",
+      "start_seconds": 51.14,
+      "end_seconds": 53.46,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.3025
+    },
+    {
+      "line": 25,
+      "text": "停 喺 紐 約",
+      "start_seconds": 53.46,
+      "end_seconds": 55.5,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.6862
+    },
+    {
+      "line": 26,
+      "text": "你 望 我 一 眼",
+      "start_seconds": 55.5,
+      "end_seconds": 59.68,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.1795
+    },
+    {
+      "line": 27,
+      "text": "我 未 再 講",
+      "start_seconds": 59.68,
+      "end_seconds": 63.6,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.536
+    },
+    {
+      "line": 28,
+      "text": "[Verse 2]",
+      "start_seconds": 63.6,
+      "end_seconds": 65.6,
+      "aligned_word_count": 3,
+      "average_word_probability": 0.096
+    },
+    {
+      "line": 29,
+      "text": "紐 約 夜 裡",
+      "start_seconds": 65.6,
+      "end_seconds": 66.62,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.6197
+    },
+    {
+      "line": 30,
+      "text": "燈 火 太 亮",
+      "start_seconds": 66.62,
+      "end_seconds": 68.4,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.5196
+    },
+    {
+      "line": 31,
+      "text": "街 頭 擦 身",
+      "start_seconds": 68.4,
+      "end_seconds": 70.54,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.5401
+    },
+    {
+      "line": 32,
+      "text": "竟 然 再 見",
+      "start_seconds": 70.54,
+      "end_seconds": 71.9,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.4573
+    },
+    {
+      "line": 33,
+      "text": "你 眼 有 光",
+      "start_seconds": 71.9,
+      "end_seconds": 74.42,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.1435
+    },
+    {
+      "line": 34,
+      "text": "似 舊 時 咁",
+      "start_seconds": 74.42,
+      "end_seconds": 77.04,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.417
+    },
+    {
+      "line": 35,
+      "text": "我 卻 唔 敢",
+      "start_seconds": 77.04,
+      "end_seconds": 78.62,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.4766
+    },
+    {
+      "line": 36,
+      "text": "再 行 近 多",
+      "start_seconds": 78.62,
+      "end_seconds": 80.72,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.4903
+    },
+    {
+      "line": 37,
+      "text": "講 起 從 前",
+      "start_seconds": 80.72,
+      "end_seconds": 83.64,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.3747
+    },
+    {
+      "line": 38,
+      "text": "似 一 場 夢",
+      "start_seconds": 83.64,
+      "end_seconds": 85.34,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.6226
+    },
+    {
+      "line": 39,
+      "text": "醒 咗 之 後",
+      "start_seconds": 85.34,
+      "end_seconds": 87.42,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.5097
+    },
+    {
+      "line": 40,
+      "text": "各 自 去 走",
+      "start_seconds": 87.42,
+      "end_seconds": 89.74,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.6541
+    },
+    {
+      "line": 41,
+      "text": "[Pre-Chorus 2]",
+      "start_seconds": 89.74,
+      "end_seconds": 90.3,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.1252
+    },
+    {
+      "line": 42,
+      "text": "相 見 一 面",
+      "start_seconds": 90.3,
+      "end_seconds": 91.98,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.6
+    },
+    {
+      "line": 43,
+      "text": "像 無 發 生",
+      "start_seconds": 91.98,
+      "end_seconds": 94.34,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.1327
+    },
+    {
+      "line": 44,
+      "text": "心 知 一 切",
+      "start_seconds": 94.34,
+      "end_seconds": 95.78,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.24
+    },
+    {
+      "line": 45,
+      "text": "不 可 再 近",
+      "start_seconds": 95.78,
+      "end_seconds": 98.48,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.3978
+    },
+    {
+      "line": 46,
+      "text": "[Chorus]",
+      "start_seconds": 98.48,
+      "end_seconds": 100.32,
+      "aligned_word_count": 3,
+      "average_word_probability": 0.0619
+    },
+    {
+      "line": 47,
+      "text": "重 遇 過 的 人",
+      "start_seconds": 100.34,
+      "end_seconds": 102.72,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.3544
+    },
+    {
+      "line": 48,
+      "text": "发 生 過 的 事",
+      "start_seconds": 102.72,
+      "end_seconds": 106.76,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.6856
+    },
+    {
+      "line": 49,
+      "text": "舊 日 嘅 夢",
+      "start_seconds": 106.76,
+      "end_seconds": 110.26,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.3829
+    },
+    {
+      "line": 50,
+      "text": "夢 過 嘅 人",
+      "start_seconds": 110.26,
+      "end_seconds": 113.36,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.7721
+    },
+    {
+      "line": 51,
+      "text": "行 喺 紐 約",
+      "start_seconds": 113.36,
+      "end_seconds": 115.16,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.3888
+    },
+    {
+      "line": 52,
+      "text": "停 喺 紐 約",
+      "start_seconds": 115.16,
+      "end_seconds": 117.18,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.7343
+    },
+    {
+      "line": 53,
+      "text": "你 望 我 一 眼",
+      "start_seconds": 117.18,
+      "end_seconds": 120.56,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.1172
+    },
+    {
+      "line": 54,
+      "text": "我 未 再 講",
+      "start_seconds": 120.56,
+      "end_seconds": 124.06,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.1898
+    },
+    {
+      "line": 55,
+      "text": "[Bridge]",
+      "start_seconds": 124.06,
+      "end_seconds": 126.1,
+      "aligned_word_count": 2,
+      "average_word_probability": 0.0465
+    },
+    {
+      "line": 56,
+      "text": "呢 一 段 路",
+      "start_seconds": 126.1,
+      "end_seconds": 127.7,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.1056
+    },
+    {
+      "line": 57,
+      "text": "越 行 越 長",
+      "start_seconds": 127.7,
+      "end_seconds": 129.76,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.5598
+    },
+    {
+      "line": 58,
+      "text": "差 一 步",
+      "start_seconds": 129.76,
+      "end_seconds": 131.68,
+      "aligned_word_count": 3,
+      "average_word_probability": 0.56
+    },
+    {
+      "line": 59,
+      "text": "改 變 方 向",
+      "start_seconds": 131.68,
+      "end_seconds": 134.24,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.4698
+    },
+    {
+      "line": 60,
+      "text": "我 哋 之 間",
+      "start_seconds": 134.24,
+      "end_seconds": 136.3,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.4778
+    },
+    {
+      "line": 61,
+      "text": "停 喺 中 間",
+      "start_seconds": 136.3,
+      "end_seconds": 138.64,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.5955
+    },
+    {
+      "line": 62,
+      "text": "未 再 行 前",
+      "start_seconds": 138.64,
+      "end_seconds": 140.2,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.7974
+    },
+    {
+      "line": 63,
+      "text": "亦 未 退 後",
+      "start_seconds": 140.2,
+      "end_seconds": 143.0,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.6788
+    },
+    {
+      "line": 64,
+      "text": "[Final Chorus]",
+      "start_seconds": 143.0,
+      "end_seconds": 144.82,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.0522
+    },
+    {
+      "line": 65,
+      "text": "重 遇 過 的 人",
+      "start_seconds": 144.82,
+      "end_seconds": 146.92,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.3738
+    },
+    {
+      "line": 66,
+      "text": "发 生 過 的 事",
+      "start_seconds": 146.92,
+      "end_seconds": 151.32,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.184
+    },
+    {
+      "line": 67,
+      "text": "舊 日 嘅 夢",
+      "start_seconds": 151.32,
+      "end_seconds": 154.84,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.2655
+    },
+    {
+      "line": 68,
+      "text": "夢 過 嘅 人",
+      "start_seconds": 154.84,
+      "end_seconds": 157.6,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.7157
+    },
+    {
+      "line": 69,
+      "text": "就 算 仲 有 光",
+      "start_seconds": 157.6,
+      "end_seconds": 159.88,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.3307
+    },
+    {
+      "line": 70,
+      "text": "都 要 收 場",
+      "start_seconds": 159.88,
+      "end_seconds": 161.8,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.3918
+    },
+    {
+      "line": 71,
+      "text": "各 自 轉 身",
+      "start_seconds": 161.8,
+      "end_seconds": 165.9,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.3999
+    },
+    {
+      "line": 72,
+      "text": "走 入 人 海",
+      "start_seconds": 165.9,
+      "end_seconds": 168.16,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.4742
+    }
+  ],
+  "song_id": 15
+}

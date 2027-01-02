@@ -1,0 +1,396 @@
+{
+  "song": "彩虹邨",
+  "artist": "Jensen Lone",
+  "audio": "music/rainbow-village.m4a",
+  "lyrics": "data/lyrics/rainbow-village.txt",
+  "audio_duration_seconds": 223.887,
+  "engine": "stable-ts 2.19.1 / Whisper base",
+  "language": "zh",
+  "alignment_method": "forced alignment using the existing TXT with original line breaks",
+  "nonspeech_skip_seconds": 3.0,
+  "gap_padding": null,
+  "alignment_text_normalized_lines": [],
+  "status": "draft_requires_human_playback_review",
+  "review_required": true,
+  "review_note": "Forced alignment can place lyric text into instrumental sections or shift sung-line starts. Verify every line against actual playback before treating this LRC as final.",
+  "line_count": 47,
+  "lines": [
+    {
+      "line": 1,
+      "text": "彩虹邨嗰啲街",
+      "start_seconds": 19.54,
+      "end_seconds": 22.08,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.3293
+    },
+    {
+      "line": 2,
+      "text": "我哋細個一齊行過",
+      "start_seconds": 22.08,
+      "end_seconds": 25.34,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.3863
+    },
+    {
+      "line": 3,
+      "text": "發生過嘅事",
+      "start_seconds": 25.34,
+      "end_seconds": 28.52,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.8203
+    },
+    {
+      "line": 4,
+      "text": "講到好似琴日咁清楚",
+      "start_seconds": 28.52,
+      "end_seconds": 31.64,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.6088
+    },
+    {
+      "line": 5,
+      "text": "你跟住屋企人去咗加拿大",
+      "start_seconds": 31.76,
+      "end_seconds": 36.98,
+      "aligned_word_count": 11,
+      "average_word_probability": 0.6369
+    },
+    {
+      "line": 6,
+      "text": "我留喺香港繼續返學",
+      "start_seconds": 36.98,
+      "end_seconds": 42.2,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.7221
+    },
+    {
+      "line": 7,
+      "text": "嗰啲懵懂嘅好感",
+      "start_seconds": 42.2,
+      "end_seconds": 45.32,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5563
+    },
+    {
+      "line": 8,
+      "text": "慢慢變得模糊",
+      "start_seconds": 45.32,
+      "end_seconds": 51.76,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.4989
+    },
+    {
+      "line": 9,
+      "text": "紐約嗰條街",
+      "start_seconds": 51.76,
+      "end_seconds": 53.7,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.3512
+    },
+    {
+      "line": 10,
+      "text": "自由女神像望住我哋",
+      "start_seconds": 53.7,
+      "end_seconds": 58.24,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.3662
+    },
+    {
+      "line": 11,
+      "text": "發生過嘅事 發生過嘅事",
+      "start_seconds": 58.24,
+      "end_seconds": 61.56,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.684
+    },
+    {
+      "line": 12,
+      "text": "重逢嘅喜悅",
+      "start_seconds": 61.56,
+      "end_seconds": 64.62,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.3763
+    },
+    {
+      "line": 13,
+      "text": "慢慢變成感慨",
+      "start_seconds": 64.62,
+      "end_seconds": 68.06,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.5519
+    },
+    {
+      "line": 14,
+      "text": "就算滿眼都係鍾意",
+      "start_seconds": 68.06,
+      "end_seconds": 72.04,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.6192
+    },
+    {
+      "line": 15,
+      "text": "都冇可能一齊",
+      "start_seconds": 72.04,
+      "end_seconds": 76.8,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.5925
+    },
+    {
+      "line": 16,
+      "text": "你而家嘅生活",
+      "start_seconds": 76.8,
+      "end_seconds": 94.97,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.2184
+    },
+    {
+      "line": 17,
+      "text": "喺加拿大慢慢紮根",
+      "start_seconds": 94.97,
+      "end_seconds": 98.97,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4462
+    },
+    {
+      "line": 18,
+      "text": "我喺美國做嘢",
+      "start_seconds": 98.97,
+      "end_seconds": 101.05,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.5617
+    },
+    {
+      "line": 19,
+      "text": "每日行嘅街都唔同",
+      "start_seconds": 101.05,
+      "end_seconds": 104.87,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.5578
+    },
+    {
+      "line": 20,
+      "text": "彩虹邨嗰啲事",
+      "start_seconds": 104.87,
+      "end_seconds": 108.27,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.4498
+    },
+    {
+      "line": 21,
+      "text": "講到好似前世咁遠",
+      "start_seconds": 108.27,
+      "end_seconds": 111.65,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.6149
+    },
+    {
+      "line": 22,
+      "text": "我哋都已經大個",
+      "start_seconds": 111.65,
+      "end_seconds": 114.67,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.6484
+    },
+    {
+      "line": 23,
+      "text": "世界早就唔同",
+      "start_seconds": 114.67,
+      "end_seconds": 118.43,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.6586
+    },
+    {
+      "line": 24,
+      "text": "紐約嗰條街",
+      "start_seconds": 118.43,
+      "end_seconds": 123.01,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.5435
+    },
+    {
+      "line": 25,
+      "text": "自由女神像望住我哋",
+      "start_seconds": 123.21,
+      "end_seconds": 127.83,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.2249
+    },
+    {
+      "line": 26,
+      "text": "發生過嘅事 發生過嘅事",
+      "start_seconds": 127.83,
+      "end_seconds": 131.09,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.8718
+    },
+    {
+      "line": 27,
+      "text": "重逢嘅喜悅",
+      "start_seconds": 131.09,
+      "end_seconds": 134.39,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.4283
+    },
+    {
+      "line": 28,
+      "text": "慢慢變成感慨",
+      "start_seconds": 134.39,
+      "end_seconds": 137.55,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.6398
+    },
+    {
+      "line": 29,
+      "text": "就算滿眼都係鍾意",
+      "start_seconds": 137.55,
+      "end_seconds": 141.61,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.5113
+    },
+    {
+      "line": 30,
+      "text": "都冇可能一齊",
+      "start_seconds": 141.61,
+      "end_seconds": 146.75,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.5859
+    },
+    {
+      "line": 31,
+      "text": "我哋都好好咁",
+      "start_seconds": 146.75,
+      "end_seconds": 150.67,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.5968
+    },
+    {
+      "line": 32,
+      "text": "守住嗰一條線",
+      "start_seconds": 150.67,
+      "end_seconds": 152.91,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.5064
+    },
+    {
+      "line": 33,
+      "text": "冇行過去",
+      "start_seconds": 152.99,
+      "end_seconds": 156.33,
+      "aligned_word_count": 3,
+      "average_word_probability": 0.084
+    },
+    {
+      "line": 34,
+      "text": "冇再多講一句",
+      "start_seconds": 156.33,
+      "end_seconds": 160.95,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.5972
+    },
+    {
+      "line": 35,
+      "text": "彩虹邨嗰啲街",
+      "start_seconds": 160.95,
+      "end_seconds": 166.17,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.4113
+    },
+    {
+      "line": 36,
+      "text": "已經變成回憶",
+      "start_seconds": 166.17,
+      "end_seconds": 169.49,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.7796
+    },
+    {
+      "line": 37,
+      "text": "發生過嘅事",
+      "start_seconds": 170.03,
+      "end_seconds": 172.69,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.8318
+    },
+    {
+      "line": 38,
+      "text": "就留喺過去",
+      "start_seconds": 172.69,
+      "end_seconds": 175.93,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.4448
+    },
+    {
+      "line": 39,
+      "text": "紐約嗰條街",
+      "start_seconds": 177.75,
+      "end_seconds": 181.87,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.1215
+    },
+    {
+      "line": 40,
+      "text": "自由女神像望住我哋",
+      "start_seconds": 181.87,
+      "end_seconds": 185.75,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.2283
+    },
+    {
+      "line": 41,
+      "text": "發生過嘅事 發生過嘅事",
+      "start_seconds": 185.75,
+      "end_seconds": 189.41,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.8442
+    },
+    {
+      "line": 42,
+      "text": "就算滿眼都係鍾意",
+      "start_seconds": 189.41,
+      "end_seconds": 193.49,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.5474
+    },
+    {
+      "line": 43,
+      "text": "都冇可能一齊",
+      "start_seconds": 193.49,
+      "end_seconds": 198.35,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.5562
+    },
+    {
+      "line": 44,
+      "text": "我哋都好好咁",
+      "start_seconds": 198.35,
+      "end_seconds": 201.97,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.5232
+    },
+    {
+      "line": 45,
+      "text": "守住嗰一條線",
+      "start_seconds": 201.97,
+      "end_seconds": 204.49,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.6063
+    },
+    {
+      "line": 46,
+      "text": "彩虹邨嗰啲街",
+      "start_seconds": 204.49,
+      "end_seconds": 205.71,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.1921
+    },
+    {
+      "line": 47,
+      "text": "已經變成回憶",
+      "start_seconds": 205.71,
+      "end_seconds": 205.79,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.0833
+    }
+  ],
+  "song_id": 12
+}

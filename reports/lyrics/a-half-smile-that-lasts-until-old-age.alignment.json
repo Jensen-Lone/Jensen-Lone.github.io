@@ -1,0 +1,212 @@
+{
+  "song": "半笑勾到老",
+  "artist": "Jensen Lone",
+  "audio": "music/a-half-smile-that-lasts-until-old-age.m4a",
+  "lyrics": "data/lyrics/a-half-smile-that-lasts-until-old-age.txt",
+  "audio_duration_seconds": 229.692,
+  "engine": "stable-ts 2.19.1 / Whisper base",
+  "language": "zh",
+  "alignment_method": "forced alignment using the existing TXT with original line breaks",
+  "nonspeech_skip_seconds": 3.0,
+  "gap_padding": null,
+  "alignment_text_normalized_lines": [],
+  "status": "draft_requires_human_playback_review",
+  "review_required": true,
+  "review_note": "Forced alignment can place lyric text into instrumental sections or shift sung-line starts. Verify every line against actual playback before treating this LRC as final.",
+  "line_count": 24,
+  "lines": [
+    {
+      "line": 1,
+      "text": "小巷檐下雨滴",
+      "start_seconds": 27.74,
+      "end_seconds": 31.48,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.4376
+    },
+    {
+      "line": 2,
+      "text": "一声一声落进你眼底",
+      "start_seconds": 34.68,
+      "end_seconds": 38.14,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.3938
+    },
+    {
+      "line": 3,
+      "text": "绣花鞋轻点石板路",
+      "start_seconds": 38.14,
+      "end_seconds": 45.46,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.2138
+    },
+    {
+      "line": 4,
+      "text": "回眸就把黄昏染得酥酥的",
+      "start_seconds": 45.46,
+      "end_seconds": 51.12,
+      "aligned_word_count": 11,
+      "average_word_probability": 0.5424
+    },
+    {
+      "line": 5,
+      "text": "吴侬软调 咿呀轻绕",
+      "start_seconds": 51.14,
+      "end_seconds": 57.68,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.168
+    },
+    {
+      "line": 6,
+      "text": "一句拖长 软到你心梢",
+      "start_seconds": 57.68,
+      "end_seconds": 62.78,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.3268
+    },
+    {
+      "line": 7,
+      "text": "话里不说爱 意思都知道",
+      "start_seconds": 62.78,
+      "end_seconds": 69.6,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.3928
+    },
+    {
+      "line": 8,
+      "text": "半字勾你 半笑勾到老",
+      "start_seconds": 69.6,
+      "end_seconds": 89.21,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.3414
+    },
+    {
+      "line": 9,
+      "text": "茶盏边上指尖",
+      "start_seconds": 89.35,
+      "end_seconds": 93.55,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.2091
+    },
+    {
+      "line": 10,
+      "text": "画一圈又一圈慢慢搅",
+      "start_seconds": 93.55,
+      "end_seconds": 99.57,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.6222
+    },
+    {
+      "line": 11,
+      "text": "你靠得不远不近",
+      "start_seconds": 99.57,
+      "end_seconds": 105.81,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.482
+    },
+    {
+      "line": 12,
+      "text": "呼吸在耳边痒得人心跳乱了",
+      "start_seconds": 105.81,
+      "end_seconds": 113.03,
+      "aligned_word_count": 12,
+      "average_word_probability": 0.6027
+    },
+    {
+      "line": 13,
+      "text": "吴侬软调 咿呀轻绕",
+      "start_seconds": 113.03,
+      "end_seconds": 119.19,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.1993
+    },
+    {
+      "line": 14,
+      "text": "一句拖长 软到你心梢",
+      "start_seconds": 119.19,
+      "end_seconds": 124.45,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.3879
+    },
+    {
+      "line": 15,
+      "text": "话里不说爱 意思都知道",
+      "start_seconds": 124.45,
+      "end_seconds": 130.91,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.4482
+    },
+    {
+      "line": 16,
+      "text": "半字勾你 半笑勾到老",
+      "start_seconds": 130.91,
+      "end_seconds": 136.85,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.3818
+    },
+    {
+      "line": 17,
+      "text": "你听不懂也好",
+      "start_seconds": 136.85,
+      "end_seconds": 167.53,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.5291
+    },
+    {
+      "line": 18,
+      "text": "只听这声口气轻轻飘",
+      "start_seconds": 168.15,
+      "end_seconds": 173.65,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.4545
+    },
+    {
+      "line": 19,
+      "text": "像糖落进汤圆里",
+      "start_seconds": 173.65,
+      "end_seconds": 180.29,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.37
+    },
+    {
+      "line": 20,
+      "text": "一碰就化 得人骨头发软了",
+      "start_seconds": 180.29,
+      "end_seconds": 186.61,
+      "aligned_word_count": 11,
+      "average_word_probability": 0.5764
+    },
+    {
+      "line": 21,
+      "text": "吴侬软调 咿呀轻绕",
+      "start_seconds": 186.61,
+      "end_seconds": 192.83,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.2135
+    },
+    {
+      "line": 22,
+      "text": "一句拖长 软到你心梢",
+      "start_seconds": 192.83,
+      "end_seconds": 198.29,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.247
+    },
+    {
+      "line": 23,
+      "text": "眼波不敢挑 心思全写照",
+      "start_seconds": 198.29,
+      "end_seconds": 204.83,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.2812
+    },
+    {
+      "line": 24,
+      "text": "一字不露骨 句句都撩到",
+      "start_seconds": 204.83,
+      "end_seconds": 210.95,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.1661
+    }
+  ],
+  "song_id": 18
+}

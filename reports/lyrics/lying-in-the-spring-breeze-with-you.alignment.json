@@ -1,0 +1,540 @@
+{
+  "song": "和你躺進春風裡",
+  "artist": "Jensen Lone",
+  "audio": "music/lying-in-the-spring-breeze-with-you.m4a",
+  "lyrics": "data/lyrics/lying-in-the-spring-breeze-with-you.txt",
+  "audio_duration_seconds": 305.435,
+  "engine": "stable-ts 2.19.1 / Whisper base",
+  "language": "zh",
+  "alignment_method": "forced alignment using the existing TXT with original line breaks",
+  "nonspeech_skip_seconds": 3.0,
+  "gap_padding": null,
+  "alignment_text_normalized_lines": [],
+  "status": "draft_requires_human_playback_review",
+  "review_required": true,
+  "review_note": "Forced alignment can place lyric text into instrumental sections or shift sung-line starts. Verify every line against actual playback before treating this LRC as final.",
+  "line_count": 65,
+  "lines": [
+    {
+      "line": 1,
+      "text": "春風吹呀吹",
+      "start_seconds": 13.32,
+      "end_seconds": 17.12,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.4493
+    },
+    {
+      "line": 2,
+      "text": "吹起白色裙尾",
+      "start_seconds": 17.12,
+      "end_seconds": 20.88,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.1398
+    },
+    {
+      "line": 3,
+      "text": "陽光跌落你雙眼裡",
+      "start_seconds": 21.94,
+      "end_seconds": 24.42,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.5377
+    },
+    {
+      "line": 4,
+      "text": "世界慢慢變細",
+      "start_seconds": 24.42,
+      "end_seconds": 28.4,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.3685
+    },
+    {
+      "line": 5,
+      "text": "紅花開滿長街轉角",
+      "start_seconds": 28.4,
+      "end_seconds": 31.8,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.371
+    },
+    {
+      "line": 6,
+      "text": "單車輕輕經過",
+      "start_seconds": 31.8,
+      "end_seconds": 33.6,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.2853
+    },
+    {
+      "line": 7,
+      "text": "你話今日天空好藍",
+      "start_seconds": 33.6,
+      "end_seconds": 35.86,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.2962
+    },
+    {
+      "line": 8,
+      "text": "適合發一場夢",
+      "start_seconds": 35.86,
+      "end_seconds": 40.04,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.4973
+    },
+    {
+      "line": 9,
+      "text": "黃昏未到",
+      "start_seconds": 40.04,
+      "end_seconds": 42.98,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.2116
+    },
+    {
+      "line": 10,
+      "text": "汽水已凍",
+      "start_seconds": 42.98,
+      "end_seconds": 46.74,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.2353
+    },
+    {
+      "line": 11,
+      "text": "我哋坐喺青草中",
+      "start_seconds": 46.8,
+      "end_seconds": 50.54,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3687
+    },
+    {
+      "line": 12,
+      "text": "微風吹過頭髮香氣",
+      "start_seconds": 50.54,
+      "end_seconds": 55.36,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.5379
+    },
+    {
+      "line": 13,
+      "text": "連時間都放鬆",
+      "start_seconds": 55.36,
+      "end_seconds": 58.14,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.8448
+    },
+    {
+      "line": 14,
+      "text": "綠油油一片草地",
+      "start_seconds": 58.14,
+      "end_seconds": 61.1,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5413
+    },
+    {
+      "line": 15,
+      "text": "藏住細細心事",
+      "start_seconds": 61.1,
+      "end_seconds": 63.66,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.3116
+    },
+    {
+      "line": 16,
+      "text": "你望住我偷偷笑",
+      "start_seconds": 63.66,
+      "end_seconds": 66.78,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5531
+    },
+    {
+      "line": 17,
+      "text": "春天開始有意思",
+      "start_seconds": 66.78,
+      "end_seconds": 72.16,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.4596
+    },
+    {
+      "line": 18,
+      "text": "啦啦啦啦 春風吹呀吹",
+      "start_seconds": 72.86,
+      "end_seconds": 77.84,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.5666
+    },
+    {
+      "line": 19,
+      "text": "吹散昨日悶氣",
+      "start_seconds": 77.84,
+      "end_seconds": 81.8,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.2325
+    },
+    {
+      "line": 20,
+      "text": "你喺陽光下面笑起上嚟",
+      "start_seconds": 81.8,
+      "end_seconds": 85.62,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.1794
+    },
+    {
+      "line": 21,
+      "text": "世界突然好美",
+      "start_seconds": 85.66,
+      "end_seconds": 89.02,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.4593
+    },
+    {
+      "line": 22,
+      "text": "啦啦啦啦 花香飄入鼻",
+      "start_seconds": 89.02,
+      "end_seconds": 92.66,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.4552
+    },
+    {
+      "line": 23,
+      "text": "心跳慢慢升起",
+      "start_seconds": 92.66,
+      "end_seconds": 96.4,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.201
+    },
+    {
+      "line": 24,
+      "text": "想同你懶洋洋渡過",
+      "start_seconds": 96.4,
+      "end_seconds": 101.0,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.3888
+    },
+    {
+      "line": 25,
+      "text": "每一個四月天氣",
+      "start_seconds": 101.0,
+      "end_seconds": 117.73,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.0821
+    },
+    {
+      "line": 26,
+      "text": "白雲好似棉花糖",
+      "start_seconds": 117.73,
+      "end_seconds": 122.35,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.2751
+    },
+    {
+      "line": 27,
+      "text": "慢慢飄過天際",
+      "start_seconds": 122.35,
+      "end_seconds": 126.13,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.5839
+    },
+    {
+      "line": 28,
+      "text": "你用手指畫出心形",
+      "start_seconds": 126.13,
+      "end_seconds": 130.69,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.3099
+    },
+    {
+      "line": 29,
+      "text": "倒映喺我眼底",
+      "start_seconds": 130.69,
+      "end_seconds": 133.63,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.5814
+    },
+    {
+      "line": 30,
+      "text": "遠處有人播住舊歌",
+      "start_seconds": 133.63,
+      "end_seconds": 137.91,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3467
+    },
+    {
+      "line": 31,
+      "text": "貓咪喺樹下休息",
+      "start_seconds": 137.91,
+      "end_seconds": 141.21,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3439
+    },
+    {
+      "line": 32,
+      "text": "而我只想靠近少少",
+      "start_seconds": 141.21,
+      "end_seconds": 145.65,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.6298
+    },
+    {
+      "line": 33,
+      "text": "感受你呼吸",
+      "start_seconds": 145.65,
+      "end_seconds": 148.01,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.3559
+    },
+    {
+      "line": 34,
+      "text": "陽光灑滿青草味",
+      "start_seconds": 148.01,
+      "end_seconds": 154.45,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3206
+    },
+    {
+      "line": 35,
+      "text": "連空氣都很甜",
+      "start_seconds": 154.45,
+      "end_seconds": 158.27,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.4338
+    },
+    {
+      "line": 36,
+      "text": "你靠近那一瞬間",
+      "start_seconds": 158.27,
+      "end_seconds": 161.55,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.7538
+    },
+    {
+      "line": 37,
+      "text": "青春忽然變永遠",
+      "start_seconds": 161.55,
+      "end_seconds": 168.45,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3848
+    },
+    {
+      "line": 38,
+      "text": "啦啦啦啦 春風吹呀吹",
+      "start_seconds": 168.45,
+      "end_seconds": 172.77,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.5936
+    },
+    {
+      "line": 39,
+      "text": "吹散昨日悶氣",
+      "start_seconds": 172.77,
+      "end_seconds": 175.81,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.2869
+    },
+    {
+      "line": 40,
+      "text": "你喺陽光下面笑起上嚟",
+      "start_seconds": 175.81,
+      "end_seconds": 179.65,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.2211
+    },
+    {
+      "line": 41,
+      "text": "世界突然好美",
+      "start_seconds": 179.65,
+      "end_seconds": 183.23,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.3959
+    },
+    {
+      "line": 42,
+      "text": "啦啦啦啦 花香飄入鼻",
+      "start_seconds": 183.23,
+      "end_seconds": 186.49,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.4216
+    },
+    {
+      "line": 43,
+      "text": "心跳慢慢升起",
+      "start_seconds": 186.85,
+      "end_seconds": 190.61,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.2802
+    },
+    {
+      "line": 44,
+      "text": "想同你懶洋洋渡過",
+      "start_seconds": 190.61,
+      "end_seconds": 195.05,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.4856
+    },
+    {
+      "line": 45,
+      "text": "每一個四月天氣",
+      "start_seconds": 195.05,
+      "end_seconds": 200.75,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.4705
+    },
+    {
+      "line": 46,
+      "text": "紅色花 黃色花",
+      "start_seconds": 201.05,
+      "end_seconds": 205.73,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.5885
+    },
+    {
+      "line": 47,
+      "text": "開滿整片小路嗎",
+      "start_seconds": 205.73,
+      "end_seconds": 209.97,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.1867
+    },
+    {
+      "line": 48,
+      "text": "你同我 影子裡",
+      "start_seconds": 210.07,
+      "end_seconds": 212.57,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.4326
+    },
+    {
+      "line": 49,
+      "text": "藏住最簡單童話",
+      "start_seconds": 212.57,
+      "end_seconds": 217.41,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.4531
+    },
+    {
+      "line": 50,
+      "text": "風慢慢吹",
+      "start_seconds": 217.41,
+      "end_seconds": 221.91,
+      "aligned_word_count": 3,
+      "average_word_probability": 0.5778
+    },
+    {
+      "line": 51,
+      "text": "雲慢慢飛",
+      "start_seconds": 221.91,
+      "end_seconds": 225.71,
+      "aligned_word_count": 3,
+      "average_word_probability": 0.6382
+    },
+    {
+      "line": 52,
+      "text": "時間可唔可以",
+      "start_seconds": 225.71,
+      "end_seconds": 229.13,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.5218
+    },
+    {
+      "line": 53,
+      "text": "停喺呢一秒裡",
+      "start_seconds": 229.13,
+      "end_seconds": 233.15,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.4086
+    },
+    {
+      "line": 54,
+      "text": "啦啦啦啦 春風吹呀吹",
+      "start_seconds": 233.15,
+      "end_seconds": 238.17,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.5165
+    },
+    {
+      "line": 55,
+      "text": "吹進柔軟天氣",
+      "start_seconds": 238.57,
+      "end_seconds": 242.43,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.2225
+    },
+    {
+      "line": 56,
+      "text": "你喺我身邊輕輕閉上眼",
+      "start_seconds": 242.43,
+      "end_seconds": 245.87,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.341
+    },
+    {
+      "line": 57,
+      "text": "像電影某一幕戲",
+      "start_seconds": 245.87,
+      "end_seconds": 249.71,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.256
+    },
+    {
+      "line": 58,
+      "text": "啦啦啦啦 草香跟花氣",
+      "start_seconds": 249.71,
+      "end_seconds": 253.83,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.1715
+    },
+    {
+      "line": 59,
+      "text": "偷偷滲入心扉",
+      "start_seconds": 253.89,
+      "end_seconds": 257.35,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.2694
+    },
+    {
+      "line": 60,
+      "text": "青春原來可以咁樣",
+      "start_seconds": 257.35,
+      "end_seconds": 261.09,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.2957
+    },
+    {
+      "line": 61,
+      "text": "溫暖又懶洋洋地",
+      "start_seconds": 261.09,
+      "end_seconds": 267.03,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.2345
+    },
+    {
+      "line": 62,
+      "text": "春風吹呀吹",
+      "start_seconds": 267.05,
+      "end_seconds": 271.81,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.5114
+    },
+    {
+      "line": 63,
+      "text": "陽光落滿草地",
+      "start_seconds": 271.81,
+      "end_seconds": 275.79,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.4686
+    },
+    {
+      "line": 64,
+      "text": "而我望住你",
+      "start_seconds": 276.63,
+      "end_seconds": 279.87,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.2889
+    },
+    {
+      "line": 65,
+      "text": "像望住整個春天",
+      "start_seconds": 279.87,
+      "end_seconds": 284.83,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5344
+    }
+  ],
+  "song_id": 2
+}

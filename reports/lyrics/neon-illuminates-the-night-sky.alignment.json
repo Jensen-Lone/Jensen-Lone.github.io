@@ -1,0 +1,412 @@
+{
+  "song": "霓虹照晚空",
+  "artist": "Jensen Lone",
+  "audio": "music/neon-illuminates-the-night-sky.m4a",
+  "lyrics": "data/lyrics/neon-illuminates-the-night-sky.txt",
+  "audio_duration_seconds": 216.364,
+  "engine": "stable-ts 2.19.1 / Whisper base",
+  "language": "zh",
+  "alignment_method": "forced alignment using the existing TXT with original line breaks",
+  "nonspeech_skip_seconds": 3.0,
+  "gap_padding": null,
+  "alignment_text_normalized_lines": [],
+  "status": "draft_requires_human_playback_review",
+  "review_required": true,
+  "review_note": "Forced alignment can place lyric text into instrumental sections or shift sung-line starts. Verify every line against actual playback before treating this LRC as final.",
+  "line_count": 49,
+  "lines": [
+    {
+      "line": 1,
+      "text": "霓虹照晚空",
+      "start_seconds": 7.24,
+      "end_seconds": 9.78,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.3336
+    },
+    {
+      "line": 2,
+      "text": "街燈吹晚風",
+      "start_seconds": 9.78,
+      "end_seconds": 14.0,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.3461
+    },
+    {
+      "line": 3,
+      "text": "收音機響起",
+      "start_seconds": 14.0,
+      "end_seconds": 17.5,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.3396
+    },
+    {
+      "line": 4,
+      "text": "舊夢在流動",
+      "start_seconds": 17.5,
+      "end_seconds": 23.9,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.4723
+    },
+    {
+      "line": 5,
+      "text": "細個嗰陣講過要飛",
+      "start_seconds": 23.9,
+      "end_seconds": 25.84,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.3034
+    },
+    {
+      "line": 6,
+      "text": "以為世界會等我起飛",
+      "start_seconds": 25.84,
+      "end_seconds": 30.58,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.5647
+    },
+    {
+      "line": 7,
+      "text": "城市再快再多冷雨",
+      "start_seconds": 30.58,
+      "end_seconds": 33.48,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.5942
+    },
+    {
+      "line": 8,
+      "text": "心中火未曾退",
+      "start_seconds": 33.48,
+      "end_seconds": 35.82,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.4356
+    },
+    {
+      "line": 9,
+      "text": "天台望遠方",
+      "start_seconds": 35.82,
+      "end_seconds": 39.7,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.3635
+    },
+    {
+      "line": 10,
+      "text": "燈火似星光",
+      "start_seconds": 39.7,
+      "end_seconds": 44.3,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.5688
+    },
+    {
+      "line": 11,
+      "text": "若路再遠再黑",
+      "start_seconds": 44.3,
+      "end_seconds": 48.34,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.487
+    },
+    {
+      "line": 12,
+      "text": "都要向前闖",
+      "start_seconds": 48.34,
+      "end_seconds": 51.16,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.4711
+    },
+    {
+      "line": 13,
+      "text": "一起飛 向天空",
+      "start_seconds": 51.16,
+      "end_seconds": 54.96,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.3538
+    },
+    {
+      "line": 14,
+      "text": "晚風之中唱我夢",
+      "start_seconds": 54.96,
+      "end_seconds": 60.12,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.19
+    },
+    {
+      "line": 15,
+      "text": "世界再冷再重",
+      "start_seconds": 60.12,
+      "end_seconds": 64.16,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.1895
+    },
+    {
+      "line": 16,
+      "text": "心中火未凍",
+      "start_seconds": 64.22,
+      "end_seconds": 67.5,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.2659
+    },
+    {
+      "line": 17,
+      "text": "一起飛 向遠方",
+      "start_seconds": 67.5,
+      "end_seconds": 70.42,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.6091
+    },
+    {
+      "line": 18,
+      "text": "歌聲響徹這街巷",
+      "start_seconds": 70.42,
+      "end_seconds": 75.1,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.0558
+    },
+    {
+      "line": 19,
+      "text": "若你聽見這首歌",
+      "start_seconds": 75.1,
+      "end_seconds": 80.06,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5018
+    },
+    {
+      "line": 20,
+      "text": "同我繼續闖",
+      "start_seconds": 80.82,
+      "end_seconds": 99.64,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.1314
+    },
+    {
+      "line": 21,
+      "text": "霓虹照住舊街小店",
+      "start_seconds": 99.66,
+      "end_seconds": 103.82,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.2663
+    },
+    {
+      "line": 22,
+      "text": "電台播着舊唱片",
+      "start_seconds": 103.82,
+      "end_seconds": 107.06,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.6135
+    },
+    {
+      "line": 23,
+      "text": "青春跌跌碰碰幾遍",
+      "start_seconds": 107.06,
+      "end_seconds": 111.3,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.6586
+    },
+    {
+      "line": 24,
+      "text": "但信念未變",
+      "start_seconds": 111.3,
+      "end_seconds": 113.72,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.3923
+    },
+    {
+      "line": 25,
+      "text": "風聲吹海港",
+      "start_seconds": 113.72,
+      "end_seconds": 117.06,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.405
+    },
+    {
+      "line": 26,
+      "text": "星光照遠方",
+      "start_seconds": 117.06,
+      "end_seconds": 121.84,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.4806
+    },
+    {
+      "line": 27,
+      "text": "若夜再黑再長",
+      "start_seconds": 121.84,
+      "end_seconds": 125.6,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.6069
+    },
+    {
+      "line": 28,
+      "text": "都要繼續闖",
+      "start_seconds": 125.6,
+      "end_seconds": 129.04,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.7984
+    },
+    {
+      "line": 29,
+      "text": "一起飛 向天空",
+      "start_seconds": 129.04,
+      "end_seconds": 132.54,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.4394
+    },
+    {
+      "line": 30,
+      "text": "晚風之中唱我夢",
+      "start_seconds": 132.54,
+      "end_seconds": 137.66,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.0544
+    },
+    {
+      "line": 31,
+      "text": "世界再冷再重",
+      "start_seconds": 137.66,
+      "end_seconds": 141.5,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.2943
+    },
+    {
+      "line": 32,
+      "text": "心中火未凍",
+      "start_seconds": 141.5,
+      "end_seconds": 144.74,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.201
+    },
+    {
+      "line": 33,
+      "text": "一起飛 向遠方",
+      "start_seconds": 144.74,
+      "end_seconds": 148.2,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.6704
+    },
+    {
+      "line": 34,
+      "text": "歌聲響徹這街巷",
+      "start_seconds": 148.2,
+      "end_seconds": 152.08,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.1172
+    },
+    {
+      "line": 35,
+      "text": "若你聽見這首歌",
+      "start_seconds": 152.08,
+      "end_seconds": 157.38,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.6514
+    },
+    {
+      "line": 36,
+      "text": "同我繼續闖",
+      "start_seconds": 157.38,
+      "end_seconds": 160.88,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.3842
+    },
+    {
+      "line": 37,
+      "text": "若有一天燈火漸暗",
+      "start_seconds": 160.88,
+      "end_seconds": 166.28,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4441
+    },
+    {
+      "line": 38,
+      "text": "城市仍會發光",
+      "start_seconds": 166.28,
+      "end_seconds": 169.54,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.5506
+    },
+    {
+      "line": 39,
+      "text": "只要心中仲有歌",
+      "start_seconds": 169.54,
+      "end_seconds": 172.96,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5325
+    },
+    {
+      "line": 40,
+      "text": "夢想未曾涼",
+      "start_seconds": 172.96,
+      "end_seconds": 175.76,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.3167
+    },
+    {
+      "line": 41,
+      "text": "一起飛 向天空",
+      "start_seconds": 175.76,
+      "end_seconds": 179.5,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.4573
+    },
+    {
+      "line": 42,
+      "text": "晚風之中唱我夢",
+      "start_seconds": 179.5,
+      "end_seconds": 184.14,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.1681
+    },
+    {
+      "line": 43,
+      "text": "世界再冷再重",
+      "start_seconds": 184.14,
+      "end_seconds": 187.98,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.43
+    },
+    {
+      "line": 44,
+      "text": "心中火未凍",
+      "start_seconds": 188.46,
+      "end_seconds": 192.32,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.308
+    },
+    {
+      "line": 45,
+      "text": "一起飛 向遠方",
+      "start_seconds": 192.32,
+      "end_seconds": 194.3,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.2995
+    },
+    {
+      "line": 46,
+      "text": "歌聲響徹這街巷",
+      "start_seconds": 194.3,
+      "end_seconds": 199.0,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.098
+    },
+    {
+      "line": 47,
+      "text": "若你聽見這首歌",
+      "start_seconds": 199.0,
+      "end_seconds": 204.22,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.6877
+    },
+    {
+      "line": 48,
+      "text": "同我繼續闖",
+      "start_seconds": 204.22,
+      "end_seconds": 206.98,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.4097
+    },
+    {
+      "line": 49,
+      "text": "霓虹照晚空",
+      "start_seconds": 206.98,
+      "end_seconds": 211.12,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.1817
+    }
+  ],
+  "song_id": 8
+}

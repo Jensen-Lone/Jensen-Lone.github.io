@@ -1,0 +1,316 @@
+{
+  "song": "江湖没有答案",
+  "artist": "Jensen Lone",
+  "audio": "music/there-is-no-answer-in-the-martial-arts-world.m4a",
+  "lyrics": "data/lyrics/there-is-no-answer-in-the-martial-arts-world.txt",
+  "audio_duration_seconds": 251.054,
+  "engine": "stable-ts 2.19.1 / Whisper base",
+  "language": "zh",
+  "alignment_method": "forced alignment using the existing TXT with original line breaks",
+  "nonspeech_skip_seconds": 3.0,
+  "gap_padding": null,
+  "alignment_text_normalized_lines": [],
+  "status": "draft_requires_human_playback_review",
+  "review_required": true,
+  "review_note": "Forced alignment can place lyric text into instrumental sections or shift sung-line starts. Verify every line against actual playback before treating this LRC as final.",
+  "line_count": 37,
+  "lines": [
+    {
+      "line": 1,
+      "text": "有人练剑",
+      "start_seconds": 29.4,
+      "end_seconds": 30.84,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.4638
+    },
+    {
+      "line": 2,
+      "text": "有人练心",
+      "start_seconds": 30.84,
+      "end_seconds": 32.7,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.6434
+    },
+    {
+      "line": 3,
+      "text": "有人一辈子不敢相信别人",
+      "start_seconds": 33.6,
+      "end_seconds": 36.92,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.8284
+    },
+    {
+      "line": 4,
+      "text": "有人为情",
+      "start_seconds": 37.32,
+      "end_seconds": 38.28,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.77
+    },
+    {
+      "line": 5,
+      "text": "有人为恨",
+      "start_seconds": 38.28,
+      "end_seconds": 40.26,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.9281
+    },
+    {
+      "line": 6,
+      "text": "有人死在一句诺言",
+      "start_seconds": 41.0,
+      "end_seconds": 44.06,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.8302
+    },
+    {
+      "line": 7,
+      "text": "江湖是什么",
+      "start_seconds": 44.42,
+      "end_seconds": 46.92,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.7307
+    },
+    {
+      "line": 8,
+      "text": "不过是风吹旧城门",
+      "start_seconds": 46.92,
+      "end_seconds": 51.94,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.6996
+    },
+    {
+      "line": 9,
+      "text": "吹散名字",
+      "start_seconds": 51.94,
+      "end_seconds": 53.42,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.6441
+    },
+    {
+      "line": 10,
+      "text": "吹不散伤痕",
+      "start_seconds": 53.42,
+      "end_seconds": 56.72,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.8212
+    },
+    {
+      "line": 11,
+      "text": "江湖没有答案",
+      "start_seconds": 56.72,
+      "end_seconds": 61.52,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.8835
+    },
+    {
+      "line": 12,
+      "text": "只有酒还暖",
+      "start_seconds": 61.52,
+      "end_seconds": 64.76,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.3075
+    },
+    {
+      "line": 13,
+      "text": "今夜你陪我醉",
+      "start_seconds": 64.76,
+      "end_seconds": 67.84,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.6434
+    },
+    {
+      "line": 14,
+      "text": "明天谁陪我还",
+      "start_seconds": 67.84,
+      "end_seconds": 72.24,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.7638
+    },
+    {
+      "line": 15,
+      "text": "刀锋会断",
+      "start_seconds": 72.24,
+      "end_seconds": 75.18,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.3495
+    },
+    {
+      "line": 16,
+      "text": "情字太难",
+      "start_seconds": 75.18,
+      "end_seconds": 77.58,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.3799
+    },
+    {
+      "line": 17,
+      "text": "英雄说到底",
+      "start_seconds": 77.58,
+      "end_seconds": 80.3,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.6853
+    },
+    {
+      "line": 18,
+      "text": "也只是凡人",
+      "start_seconds": 80.3,
+      "end_seconds": 83.28,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.695
+    },
+    {
+      "line": 19,
+      "text": "若一定要问",
+      "start_seconds": 83.28,
+      "end_seconds": 86.9,
+      "aligned_word_count": 3,
+      "average_word_probability": 0.729
+    },
+    {
+      "line": 20,
+      "text": "什么最值钱",
+      "start_seconds": 86.9,
+      "end_seconds": 90.68,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.1767
+    },
+    {
+      "line": 21,
+      "text": "大概是",
+      "start_seconds": 90.68,
+      "end_seconds": 93.92,
+      "aligned_word_count": 3,
+      "average_word_probability": 0.6152
+    },
+    {
+      "line": 22,
+      "text": "有人愿陪你",
+      "start_seconds": 93.92,
+      "end_seconds": 98.02,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.6643
+    },
+    {
+      "line": 23,
+      "text": "走完这一程",
+      "start_seconds": 98.02,
+      "end_seconds": 100.72,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.2556
+    },
+    {
+      "line": 24,
+      "text": "我见过最毒的剑",
+      "start_seconds": 100.72,
+      "end_seconds": 121.04,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4682
+    },
+    {
+      "line": 25,
+      "text": "不是藏锋",
+      "start_seconds": 121.04,
+      "end_seconds": 122.88,
+      "aligned_word_count": 3,
+      "average_word_probability": 0.3516
+    },
+    {
+      "line": 26,
+      "text": "是笑着的人",
+      "start_seconds": 122.88,
+      "end_seconds": 125.06,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.7087
+    },
+    {
+      "line": 27,
+      "text": "我见过最真的情",
+      "start_seconds": 125.06,
+      "end_seconds": 128.48,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.5858
+    },
+    {
+      "line": 28,
+      "text": "不是誓言",
+      "start_seconds": 128.48,
+      "end_seconds": 130.54,
+      "aligned_word_count": 3,
+      "average_word_probability": 0.6445
+    },
+    {
+      "line": 29,
+      "text": "是舍命相撑",
+      "start_seconds": 130.54,
+      "end_seconds": 132.1,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.4
+    },
+    {
+      "line": 30,
+      "text": "我可以不赢",
+      "start_seconds": 132.1,
+      "end_seconds": 134.82,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.5554
+    },
+    {
+      "line": 31,
+      "text": "也可以不狠",
+      "start_seconds": 134.82,
+      "end_seconds": 136.76,
+      "aligned_word_count": 3,
+      "average_word_probability": 0.7264
+    },
+    {
+      "line": 32,
+      "text": "可朋友若流血",
+      "start_seconds": 136.76,
+      "end_seconds": 138.54,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.5583
+    },
+    {
+      "line": 33,
+      "text": "我一定转身",
+      "start_seconds": 138.54,
+      "end_seconds": 141.34,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.6677
+    },
+    {
+      "line": 34,
+      "text": "江湖没有答案",
+      "start_seconds": 141.34,
+      "end_seconds": 144.48,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.6903
+    },
+    {
+      "line": 35,
+      "text": "只有月光冷",
+      "start_seconds": 144.48,
+      "end_seconds": 147.82,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.3988
+    },
+    {
+      "line": 36,
+      "text": "浪子走到最后",
+      "start_seconds": 148.48,
+      "end_seconds": 151.44,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.663
+    },
+    {
+      "line": 37,
+      "text": "都学不会安稳",
+      "start_seconds": 151.44,
+      "end_seconds": 154.48,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.2953
+    }
+  ],
+  "song_id": 19
+}

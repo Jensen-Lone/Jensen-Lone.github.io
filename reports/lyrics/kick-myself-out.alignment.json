@@ -1,0 +1,396 @@
+{
+  "song": "趕我自己出去",
+  "artist": "Jensen Lone",
+  "audio": "music/kick-myself-out.m4a",
+  "lyrics": "data/lyrics/kick-myself-out.txt",
+  "audio_duration_seconds": 275.853,
+  "engine": "stable-ts 2.19.1 / Whisper base",
+  "language": "zh",
+  "alignment_method": "forced alignment using the existing TXT with original line breaks",
+  "nonspeech_skip_seconds": 3.0,
+  "gap_padding": null,
+  "alignment_text_normalized_lines": [],
+  "status": "draft_requires_human_playback_review",
+  "review_required": true,
+  "review_note": "Forced alignment can place lyric text into instrumental sections or shift sung-line starts. Verify every line against actual playback before treating this LRC as final.",
+  "line_count": 47,
+  "lines": [
+    {
+      "line": 1,
+      "text": "原來你這樣珍惜我資助",
+      "start_seconds": 18.4,
+      "end_seconds": 23.8,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.4471
+    },
+    {
+      "line": 2,
+      "text": "留學那些年都未聽你講過",
+      "start_seconds": 24.34,
+      "end_seconds": 31.58,
+      "aligned_word_count": 11,
+      "average_word_probability": 0.3644
+    },
+    {
+      "line": 3,
+      "text": "別說這種千金哪裡留得住你",
+      "start_seconds": 31.58,
+      "end_seconds": 37.38,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.3984
+    },
+    {
+      "line": 4,
+      "text": "到底為什麼分手你很清楚",
+      "start_seconds": 37.38,
+      "end_seconds": 47.32,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3984
+    },
+    {
+      "line": 5,
+      "text": "如何笨到底但到底還是我",
+      "start_seconds": 47.32,
+      "end_seconds": 52.62,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4087
+    },
+    {
+      "line": 6,
+      "text": "想繼續裝傻卻又無力受折磨",
+      "start_seconds": 52.62,
+      "end_seconds": 59.56,
+      "aligned_word_count": 11,
+      "average_word_probability": 0.3476
+    },
+    {
+      "line": 7,
+      "text": "心裡羨慕那些人",
+      "start_seconds": 59.56,
+      "end_seconds": 65.38,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5112
+    },
+    {
+      "line": 8,
+      "text": "盲目到不計後果",
+      "start_seconds": 65.38,
+      "end_seconds": 70.2,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4124
+    },
+    {
+      "line": 9,
+      "text": "我就回去別引出我淚水",
+      "start_seconds": 70.2,
+      "end_seconds": 77.24,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.3998
+    },
+    {
+      "line": 10,
+      "text": "尤其明知千金最愛是等待",
+      "start_seconds": 77.24,
+      "end_seconds": 80.68,
+      "aligned_word_count": 11,
+      "average_word_probability": 0.4563
+    },
+    {
+      "line": 11,
+      "text": "若然道別是下一句",
+      "start_seconds": 80.68,
+      "end_seconds": 82.98,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.307
+    },
+    {
+      "line": 12,
+      "text": "可以閉上了你的嘴",
+      "start_seconds": 82.98,
+      "end_seconds": 85.92,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.6357
+    },
+    {
+      "line": 13,
+      "text": "無謂再會要是再會更加心碎",
+      "start_seconds": 85.92,
+      "end_seconds": 91.54,
+      "aligned_word_count": 12,
+      "average_word_probability": 0.4992
+    },
+    {
+      "line": 14,
+      "text": "要是回去沒有止痛藥水",
+      "start_seconds": 91.54,
+      "end_seconds": 98.34,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.4758
+    },
+    {
+      "line": 15,
+      "text": "拿來香檳換我半晚安睡",
+      "start_seconds": 98.34,
+      "end_seconds": 103.4,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.1402
+    },
+    {
+      "line": 16,
+      "text": "十年後或現在失去",
+      "start_seconds": 103.4,
+      "end_seconds": 107.66,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3961
+    },
+    {
+      "line": 17,
+      "text": "反正到最尾也唏噓",
+      "start_seconds": 107.66,
+      "end_seconds": 111.02,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.2519
+    },
+    {
+      "line": 18,
+      "text": "夠絕情我都趕我自己出去",
+      "start_seconds": 111.02,
+      "end_seconds": 117.46,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.4353
+    },
+    {
+      "line": 19,
+      "text": "猶如最結實的堡壘",
+      "start_seconds": 117.46,
+      "end_seconds": 127.26,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.2664
+    },
+    {
+      "line": 20,
+      "text": "原來逐點崩潰逐點粉碎",
+      "start_seconds": 127.26,
+      "end_seconds": 134.56,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.5395
+    },
+    {
+      "line": 21,
+      "text": "你話要從政擺脫過去",
+      "start_seconds": 134.56,
+      "end_seconds": 140.04,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.4209
+    },
+    {
+      "line": 22,
+      "text": "不想再做窮小子靠我繼續",
+      "start_seconds": 140.04,
+      "end_seconds": 144.28,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.5144
+    },
+    {
+      "line": 23,
+      "text": "我明白你想洗底做政客",
+      "start_seconds": 144.28,
+      "end_seconds": 151.22,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.299
+    },
+    {
+      "line": 24,
+      "text": "但為何連我都要一刀切",
+      "start_seconds": 151.22,
+      "end_seconds": 154.4,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.5617
+    },
+    {
+      "line": 25,
+      "text": "每天扮着幸福始終有些心虛",
+      "start_seconds": 154.4,
+      "end_seconds": 159.92,
+      "aligned_word_count": 12,
+      "average_word_probability": 0.2932
+    },
+    {
+      "line": 26,
+      "text": "我就回去別引出我淚水",
+      "start_seconds": 159.92,
+      "end_seconds": 166.2,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.3658
+    },
+    {
+      "line": 27,
+      "text": "尤其明知千金最愛是等待",
+      "start_seconds": 166.2,
+      "end_seconds": 169.5,
+      "aligned_word_count": 11,
+      "average_word_probability": 0.4832
+    },
+    {
+      "line": 28,
+      "text": "若然道別是下一句",
+      "start_seconds": 169.5,
+      "end_seconds": 171.9,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3873
+    },
+    {
+      "line": 29,
+      "text": "可以閉上了你的嘴",
+      "start_seconds": 171.9,
+      "end_seconds": 174.72,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.5556
+    },
+    {
+      "line": 30,
+      "text": "無謂再會要是再會更加心碎",
+      "start_seconds": 174.72,
+      "end_seconds": 180.84,
+      "aligned_word_count": 12,
+      "average_word_probability": 0.4297
+    },
+    {
+      "line": 31,
+      "text": "要是回去沒有止痛藥水",
+      "start_seconds": 180.84,
+      "end_seconds": 187.64,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.2792
+    },
+    {
+      "line": 32,
+      "text": "拿來香檳換我半晚安睡",
+      "start_seconds": 187.64,
+      "end_seconds": 191.6,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.1787
+    },
+    {
+      "line": 33,
+      "text": "反正到最尾也唏噓",
+      "start_seconds": 191.6,
+      "end_seconds": 196.16,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.3519
+    },
+    {
+      "line": 34,
+      "text": "夠絕情我都趕我自己出去",
+      "start_seconds": 196.16,
+      "end_seconds": 202.0,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.5296
+    },
+    {
+      "line": 35,
+      "text": "我以為資助你越洋留學",
+      "start_seconds": 202.0,
+      "end_seconds": 206.28,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.4253
+    },
+    {
+      "line": 36,
+      "text": "等你學成歸來就成親",
+      "start_seconds": 206.28,
+      "end_seconds": 210.76,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.4188
+    },
+    {
+      "line": 37,
+      "text": "原來你只借我錢飛黃騰達",
+      "start_seconds": 210.76,
+      "end_seconds": 214.44,
+      "aligned_word_count": 11,
+      "average_word_probability": 0.3684
+    },
+    {
+      "line": 38,
+      "text": "現在從政就不認舊情",
+      "start_seconds": 214.44,
+      "end_seconds": 218.1,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.5219
+    },
+    {
+      "line": 39,
+      "text": "我夠清醒我都笑住自己傻",
+      "start_seconds": 218.1,
+      "end_seconds": 222.94,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.3982
+    },
+    {
+      "line": 40,
+      "text": "我就回去別引出我淚水",
+      "start_seconds": 222.94,
+      "end_seconds": 230.14,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.4762
+    },
+    {
+      "line": 41,
+      "text": "尤其明知千金最愛是等待",
+      "start_seconds": 230.14,
+      "end_seconds": 233.5,
+      "aligned_word_count": 11,
+      "average_word_probability": 0.4433
+    },
+    {
+      "line": 42,
+      "text": "若然道別是下一句",
+      "start_seconds": 233.5,
+      "end_seconds": 235.82,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3747
+    },
+    {
+      "line": 43,
+      "text": "可以閉上了你的嘴",
+      "start_seconds": 236.58,
+      "end_seconds": 238.78,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.385
+    },
+    {
+      "line": 44,
+      "text": "無謂再會要是再會更加心碎",
+      "start_seconds": 238.78,
+      "end_seconds": 245.94,
+      "aligned_word_count": 12,
+      "average_word_probability": 0.4927
+    },
+    {
+      "line": 45,
+      "text": "要是回去沒有止痛藥水",
+      "start_seconds": 245.94,
+      "end_seconds": 251.44,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.2881
+    },
+    {
+      "line": 46,
+      "text": "拿來香檳換我半晚安睡",
+      "start_seconds": 251.44,
+      "end_seconds": 255.48,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.1486
+    },
+    {
+      "line": 47,
+      "text": "夠絕情我都趕我自己出去",
+      "start_seconds": 255.48,
+      "end_seconds": 263.06,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.4301
+    }
+  ],
+  "song_id": 7
+}

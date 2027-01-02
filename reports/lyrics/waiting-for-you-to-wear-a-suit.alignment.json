@@ -1,0 +1,500 @@
+{
+  "song": "等你着西装",
+  "artist": "Jensen Lone",
+  "audio": "music/waiting-for-you-to-wear-a-suit.m4a",
+  "lyrics": "data/lyrics/waiting-for-you-to-wear-a-suit.txt",
+  "audio_duration_seconds": 287.486,
+  "engine": "stable-ts 2.19.1 / Whisper base",
+  "language": "zh",
+  "alignment_method": "forced alignment using the existing TXT with original line breaks",
+  "nonspeech_skip_seconds": 3.0,
+  "gap_padding": null,
+  "alignment_text_normalized_lines": [],
+  "status": "draft_requires_human_playback_review",
+  "review_required": true,
+  "review_note": "Forced alignment can place lyric text into instrumental sections or shift sung-line starts. Verify every line against actual playback before treating this LRC as final.",
+  "line_count": 60,
+  "lines": [
+    {
+      "line": 1,
+      "text": "那陣時 你着舊衫都算好看",
+      "start_seconds": 14.98,
+      "end_seconds": 18.3,
+      "aligned_word_count": 11,
+      "average_word_probability": 0.3126
+    },
+    {
+      "line": 2,
+      "text": "企我門前 仍怕高攀這道牆",
+      "start_seconds": 18.68,
+      "end_seconds": 21.52,
+      "aligned_word_count": 11,
+      "average_word_probability": 0.436
+    },
+    {
+      "line": 3,
+      "text": "我話若你 想見天地再闊點",
+      "start_seconds": 21.52,
+      "end_seconds": 26.28,
+      "aligned_word_count": 11,
+      "average_word_probability": 0.4181
+    },
+    {
+      "line": 4,
+      "text": "我願送你 去遠方",
+      "start_seconds": 26.94,
+      "end_seconds": 28.88,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.553
+    },
+    {
+      "line": 5,
+      "text": "你亦曾 在碼頭邊輕輕哋講",
+      "start_seconds": 29.1,
+      "end_seconds": 32.16,
+      "aligned_word_count": 11,
+      "average_word_probability": 0.3385
+    },
+    {
+      "line": 6,
+      "text": "學成回來 便同我揀嫁妝",
+      "start_seconds": 32.16,
+      "end_seconds": 35.36,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.2569
+    },
+    {
+      "line": 7,
+      "text": "我信未來 總會等到嗰一晚",
+      "start_seconds": 35.36,
+      "end_seconds": 39.42,
+      "aligned_word_count": 11,
+      "average_word_probability": 0.6092
+    },
+    {
+      "line": 8,
+      "text": "連夢裡 都發光",
+      "start_seconds": 39.42,
+      "end_seconds": 42.2,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.5158
+    },
+    {
+      "line": 9,
+      "text": "誰知一等 便這麼長",
+      "start_seconds": 42.2,
+      "end_seconds": 45.0,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.1634
+    },
+    {
+      "line": 10,
+      "text": "花開幾次都照樣",
+      "start_seconds": 45.0,
+      "end_seconds": 48.44,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.6789
+    },
+    {
+      "line": 11,
+      "text": "長夜裡 我替你收好盼望",
+      "start_seconds": 48.44,
+      "end_seconds": 52.76,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.4642
+    },
+    {
+      "line": 12,
+      "text": "當你總會 返我身旁",
+      "start_seconds": 52.76,
+      "end_seconds": 58.46,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.5793
+    },
+    {
+      "line": 13,
+      "text": "等你着西裝 不是為來共我影相",
+      "start_seconds": 58.46,
+      "end_seconds": 64.7,
+      "aligned_word_count": 12,
+      "average_word_probability": 0.2196
+    },
+    {
+      "line": 14,
+      "text": "是為了站在人浪 學會怎樣體面地講",
+      "start_seconds": 64.7,
+      "end_seconds": 68.76,
+      "aligned_word_count": 14,
+      "average_word_probability": 0.3886
+    },
+    {
+      "line": 15,
+      "text": "講理想 講志向 講新境況",
+      "start_seconds": 68.76,
+      "end_seconds": 72.3,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.2786
+    },
+    {
+      "line": 16,
+      "text": "偏偏不講 當初話過娶我那一章",
+      "start_seconds": 72.3,
+      "end_seconds": 75.42,
+      "aligned_word_count": 13,
+      "average_word_probability": 0.3718
+    },
+    {
+      "line": 17,
+      "text": "等你坐包廂 不是為陪我直到天光",
+      "start_seconds": 75.42,
+      "end_seconds": 79.5,
+      "aligned_word_count": 13,
+      "average_word_probability": 0.4601
+    },
+    {
+      "line": 18,
+      "text": "是為了跟我講清 話過去最好盡量忘",
+      "start_seconds": 79.5,
+      "end_seconds": 83.52,
+      "aligned_word_count": 13,
+      "average_word_probability": 0.4829
+    },
+    {
+      "line": 19,
+      "text": "你向上 你發亮 你多風光",
+      "start_seconds": 83.52,
+      "end_seconds": 86.96,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.2402
+    },
+    {
+      "line": 20,
+      "text": "而我不過 是你未發跡那扇舊窗",
+      "start_seconds": 86.96,
+      "end_seconds": 104.0,
+      "aligned_word_count": 12,
+      "average_word_probability": 0.3663
+    },
+    {
+      "line": 21,
+      "text": "我亦曾 替你寄出一封封信",
+      "start_seconds": 104.0,
+      "end_seconds": 106.62,
+      "aligned_word_count": 11,
+      "average_word_probability": 0.6
+    },
+    {
+      "line": 22,
+      "text": "怕你異地 食不安睡得不穩",
+      "start_seconds": 106.62,
+      "end_seconds": 110.12,
+      "aligned_word_count": 11,
+      "average_word_probability": 0.5041
+    },
+    {
+      "line": 23,
+      "text": "家裡話我 再等青春都等盡",
+      "start_seconds": 110.12,
+      "end_seconds": 114.22,
+      "aligned_word_count": 11,
+      "average_word_probability": 0.4892
+    },
+    {
+      "line": 24,
+      "text": "我仍信 你會近",
+      "start_seconds": 114.22,
+      "end_seconds": 116.84,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.3041
+    },
+    {
+      "line": 25,
+      "text": "這座城 識得當初一雙腳印",
+      "start_seconds": 116.84,
+      "end_seconds": 120.26,
+      "aligned_word_count": 11,
+      "average_word_probability": 0.3299
+    },
+    {
+      "line": 26,
+      "text": "都話遲早 會見你回來成婚",
+      "start_seconds": 120.26,
+      "end_seconds": 123.64,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.4622
+    },
+    {
+      "line": 27,
+      "text": "誰料你 在酒會燈影之中講",
+      "start_seconds": 123.64,
+      "end_seconds": 128.32,
+      "aligned_word_count": 11,
+      "average_word_probability": 0.213
+    },
+    {
+      "line": 28,
+      "text": "前路要 分遠近",
+      "start_seconds": 128.32,
+      "end_seconds": 130.74,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.3185
+    },
+    {
+      "line": 29,
+      "text": "原來改變 沒有聲響",
+      "start_seconds": 130.74,
+      "end_seconds": 133.82,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5111
+    },
+    {
+      "line": 30,
+      "text": "只是語氣更漂亮",
+      "start_seconds": 133.82,
+      "end_seconds": 136.76,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.4079
+    },
+    {
+      "line": 31,
+      "text": "而我卻 仍信你心底有我",
+      "start_seconds": 136.76,
+      "end_seconds": 141.18,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.3982
+    },
+    {
+      "line": 32,
+      "text": "不過未敢 對我講真相",
+      "start_seconds": 141.18,
+      "end_seconds": 149.2,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.4436
+    },
+    {
+      "line": 33,
+      "text": "等你着西裝 不是為來共我影相",
+      "start_seconds": 149.98,
+      "end_seconds": 153.28,
+      "aligned_word_count": 12,
+      "average_word_probability": 0.2168
+    },
+    {
+      "line": 34,
+      "text": "是為了站在人浪 學會怎樣體面地講",
+      "start_seconds": 153.28,
+      "end_seconds": 157.18,
+      "aligned_word_count": 14,
+      "average_word_probability": 0.3573
+    },
+    {
+      "line": 35,
+      "text": "講理想 講志向 講新境況",
+      "start_seconds": 157.18,
+      "end_seconds": 160.96,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.2824
+    },
+    {
+      "line": 36,
+      "text": "偏偏不講 當初話過娶我那一章",
+      "start_seconds": 160.96,
+      "end_seconds": 164.06,
+      "aligned_word_count": 13,
+      "average_word_probability": 0.4391
+    },
+    {
+      "line": 37,
+      "text": "等你坐包廂 不是為陪我直到天光",
+      "start_seconds": 164.06,
+      "end_seconds": 168.08,
+      "aligned_word_count": 13,
+      "average_word_probability": 0.55
+    },
+    {
+      "line": 38,
+      "text": "是為了跟我講清 話過去最好盡量忘",
+      "start_seconds": 168.08,
+      "end_seconds": 172.34,
+      "aligned_word_count": 13,
+      "average_word_probability": 0.4482
+    },
+    {
+      "line": 39,
+      "text": "你向上 你發亮 你多風光",
+      "start_seconds": 172.34,
+      "end_seconds": 175.32,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.1813
+    },
+    {
+      "line": 40,
+      "text": "而我不過 是你未發跡那扇舊窗",
+      "start_seconds": 175.32,
+      "end_seconds": 179.9,
+      "aligned_word_count": 12,
+      "average_word_probability": 0.3273
+    },
+    {
+      "line": 41,
+      "text": "你說若要 走得更遠",
+      "start_seconds": 179.9,
+      "end_seconds": 184.18,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.5613
+    },
+    {
+      "line": 42,
+      "text": "總要跟過去割斷",
+      "start_seconds": 184.18,
+      "end_seconds": 187.4,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.5533
+    },
+    {
+      "line": 43,
+      "text": "我點點頭 連眼淚都忍到斷",
+      "start_seconds": 187.4,
+      "end_seconds": 193.6,
+      "aligned_word_count": 11,
+      "average_word_probability": 0.4902
+    },
+    {
+      "line": 44,
+      "text": "扮做明白你苦衷一端",
+      "start_seconds": 193.6,
+      "end_seconds": 198.04,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.3849
+    },
+    {
+      "line": 45,
+      "text": "你怕別人 追問從前",
+      "start_seconds": 198.04,
+      "end_seconds": 201.28,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.4727
+    },
+    {
+      "line": 46,
+      "text": "怕我令你失了體面",
+      "start_seconds": 202.24,
+      "end_seconds": 205.04,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.3633
+    },
+    {
+      "line": 47,
+      "text": "怕這段恩愛一擺上台面",
+      "start_seconds": 205.04,
+      "end_seconds": 210.04,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.2925
+    },
+    {
+      "line": 48,
+      "text": "會影響你 那張臉",
+      "start_seconds": 210.04,
+      "end_seconds": 213.82,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.6893
+    },
+    {
+      "line": 49,
+      "text": "等你着西裝 終於學會一身修養",
+      "start_seconds": 213.82,
+      "end_seconds": 219.52,
+      "aligned_word_count": 13,
+      "average_word_probability": 0.3912
+    },
+    {
+      "line": 50,
+      "text": "連說分開都斯文 句句都不失漂亮",
+      "start_seconds": 219.52,
+      "end_seconds": 222.98,
+      "aligned_word_count": 13,
+      "average_word_probability": 0.309
+    },
+    {
+      "line": 51,
+      "text": "講世故 講氣量 講得寬敞",
+      "start_seconds": 222.98,
+      "end_seconds": 226.66,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.3243
+    },
+    {
+      "line": 52,
+      "text": "卻不敢講 其實你早想將我遺忘",
+      "start_seconds": 226.66,
+      "end_seconds": 229.98,
+      "aligned_word_count": 12,
+      "average_word_probability": 0.3486
+    },
+    {
+      "line": 53,
+      "text": "等你到今天 等到舊鐘都不再響",
+      "start_seconds": 229.98,
+      "end_seconds": 233.86,
+      "aligned_word_count": 12,
+      "average_word_probability": 0.6062
+    },
+    {
+      "line": 54,
+      "text": "我先至肯承認吧 是我太相信地久天長",
+      "start_seconds": 233.86,
+      "end_seconds": 238.1,
+      "aligned_word_count": 15,
+      "average_word_probability": 0.3108
+    },
+    {
+      "line": 55,
+      "text": "你向上 你漂亮 你很中央",
+      "start_seconds": 238.1,
+      "end_seconds": 241.14,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.4637
+    },
+    {
+      "line": 56,
+      "text": "而我留在 送你登船那晚月光",
+      "start_seconds": 241.14,
+      "end_seconds": 246.0,
+      "aligned_word_count": 12,
+      "average_word_probability": 0.4766
+    },
+    {
+      "line": 57,
+      "text": "那陣時 你着舊衫都算好看",
+      "start_seconds": 246.0,
+      "end_seconds": 251.02,
+      "aligned_word_count": 11,
+      "average_word_probability": 0.2903
+    },
+    {
+      "line": 58,
+      "text": "我還當 這一生總可等你着禮服回航",
+      "start_seconds": 251.4,
+      "end_seconds": 255.32,
+      "aligned_word_count": 14,
+      "average_word_probability": 0.3741
+    },
+    {
+      "line": 59,
+      "text": "誰料你 着西裝",
+      "start_seconds": 255.54,
+      "end_seconds": 258.74,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.1342
+    },
+    {
+      "line": 60,
+      "text": "不過為同我散場",
+      "start_seconds": 258.74,
+      "end_seconds": 264.34,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3769
+    }
+  ],
+  "song_id": 5
+}

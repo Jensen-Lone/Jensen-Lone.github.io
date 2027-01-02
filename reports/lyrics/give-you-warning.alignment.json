@@ -1,0 +1,420 @@
+{
+  "song": "给你警告",
+  "artist": "Jensen Lone",
+  "audio": "music/give-you-warning.m4a",
+  "lyrics": "data/lyrics/give-you-warning.txt",
+  "audio_duration_seconds": 200.806,
+  "engine": "stable-ts 2.19.1 / Whisper base",
+  "language": "zh",
+  "alignment_method": "forced alignment using the existing TXT with original line breaks",
+  "nonspeech_skip_seconds": 3.0,
+  "gap_padding": null,
+  "alignment_text_normalized_lines": [],
+  "status": "draft_requires_human_playback_review",
+  "review_required": true,
+  "review_note": "Forced alignment can place lyric text into instrumental sections or shift sung-line starts. Verify every line against actual playback before treating this LRC as final.",
+  "line_count": 50,
+  "lines": [
+    {
+      "line": 1,
+      "text": "隨手送他車鑰匙",
+      "start_seconds": 18.54,
+      "end_seconds": 23.96,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3033
+    },
+    {
+      "line": 2,
+      "text": "兜風般慷慨",
+      "start_seconds": 23.96,
+      "end_seconds": 27.66,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.4226
+    },
+    {
+      "line": 3,
+      "text": "副駕駛",
+      "start_seconds": 27.88,
+      "end_seconds": 29.32,
+      "aligned_word_count": 3,
+      "average_word_probability": 0.3622
+    },
+    {
+      "line": 4,
+      "text": "卻帶她來",
+      "start_seconds": 29.32,
+      "end_seconds": 33.36,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.5401
+    },
+    {
+      "line": 5,
+      "text": "原來在背後",
+      "start_seconds": 33.36,
+      "end_seconds": 36.28,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.6671
+    },
+    {
+      "line": 6,
+      "text": "做下流的安排",
+      "start_seconds": 36.28,
+      "end_seconds": 39.96,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.5443
+    },
+    {
+      "line": 7,
+      "text": "令虛榮底牌",
+      "start_seconds": 39.96,
+      "end_seconds": 43.18,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.4267
+    },
+    {
+      "line": 8,
+      "text": "被揭開",
+      "start_seconds": 43.18,
+      "end_seconds": 46.34,
+      "aligned_word_count": 3,
+      "average_word_probability": 0.6083
+    },
+    {
+      "line": 9,
+      "text": "連刷兩次黑卡",
+      "start_seconds": 48.22,
+      "end_seconds": 51.06,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.4213
+    },
+    {
+      "line": 10,
+      "text": "都縱容了",
+      "start_seconds": 51.06,
+      "end_seconds": 52.44,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.3093
+    },
+    {
+      "line": 11,
+      "text": "隨他撒謊",
+      "start_seconds": 52.44,
+      "end_seconds": 53.6,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.2215
+    },
+    {
+      "line": 12,
+      "text": "幾公里",
+      "start_seconds": 53.6,
+      "end_seconds": 54.98,
+      "aligned_word_count": 3,
+      "average_word_probability": 0.4486
+    },
+    {
+      "line": 13,
+      "text": "當這假象拆穿",
+      "start_seconds": 54.98,
+      "end_seconds": 57.86,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.2503
+    },
+    {
+      "line": 14,
+      "text": "立刻分離",
+      "start_seconds": 57.86,
+      "end_seconds": 62.2,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.497
+    },
+    {
+      "line": 15,
+      "text": "憑財力",
+      "start_seconds": 62.2,
+      "end_seconds": 65.56,
+      "aligned_word_count": 3,
+      "average_word_probability": 0.1923
+    },
+    {
+      "line": 16,
+      "text": "買斷這關係",
+      "start_seconds": 65.56,
+      "end_seconds": 68.36,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.2741
+    },
+    {
+      "line": 17,
+      "text": "收回支票",
+      "start_seconds": 68.36,
+      "end_seconds": 71.0,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.5364
+    },
+    {
+      "line": 18,
+      "text": "請滾出這扇門",
+      "start_seconds": 71.0,
+      "end_seconds": 73.5,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.4641
+    },
+    {
+      "line": 19,
+      "text": "別指望我",
+      "start_seconds": 73.5,
+      "end_seconds": 74.58,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.3441
+    },
+    {
+      "line": 20,
+      "text": "還會給名份",
+      "start_seconds": 74.58,
+      "end_seconds": 76.4,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.1852
+    },
+    {
+      "line": 21,
+      "text": "原來未看透",
+      "start_seconds": 76.4,
+      "end_seconds": 78.52,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.4236
+    },
+    {
+      "line": 22,
+      "text": "這副貪婪靈魂",
+      "start_seconds": 78.52,
+      "end_seconds": 82.2,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.3642
+    },
+    {
+      "line": 23,
+      "text": "憑什麼",
+      "start_seconds": 82.2,
+      "end_seconds": 85.12,
+      "aligned_word_count": 2,
+      "average_word_probability": 0.1233
+    },
+    {
+      "line": 24,
+      "text": "惹我傷神",
+      "start_seconds": 85.12,
+      "end_seconds": 92.5,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.0885
+    },
+    {
+      "line": 25,
+      "text": "既然渣男",
+      "start_seconds": 101.06,
+      "end_seconds": 102.74,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.3799
+    },
+    {
+      "line": 26,
+      "text": "裝幾分鐘好人",
+      "start_seconds": 102.74,
+      "end_seconds": 105.04,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.3421
+    },
+    {
+      "line": 27,
+      "text": "就讓他滾回",
+      "start_seconds": 105.04,
+      "end_seconds": 106.34,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.4116
+    },
+    {
+      "line": 28,
+      "text": "去做個窮人",
+      "start_seconds": 106.34,
+      "end_seconds": 108.52,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.455
+    },
+    {
+      "line": 29,
+      "text": "我有錢",
+      "start_seconds": 108.52,
+      "end_seconds": 109.94,
+      "aligned_word_count": 3,
+      "average_word_probability": 0.5276
+    },
+    {
+      "line": 30,
+      "text": "就不必養一個閒人",
+      "start_seconds": 109.94,
+      "end_seconds": 115.8,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5362
+    },
+    {
+      "line": 31,
+      "text": "連同跑車的鑰匙",
+      "start_seconds": 115.8,
+      "end_seconds": 118.68,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.2683
+    },
+    {
+      "line": 32,
+      "text": "都一併收緊",
+      "start_seconds": 118.68,
+      "end_seconds": 127.44,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.2054
+    },
+    {
+      "line": 33,
+      "text": "曾為他",
+      "start_seconds": 127.44,
+      "end_seconds": 127.78,
+      "aligned_word_count": 3,
+      "average_word_probability": 0.2201
+    },
+    {
+      "line": 34,
+      "text": "不屑計較",
+      "start_seconds": 127.78,
+      "end_seconds": 129.4,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.0808
+    },
+    {
+      "line": 35,
+      "text": "都不計較",
+      "start_seconds": 129.4,
+      "end_seconds": 131.42,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.8823
+    },
+    {
+      "line": 36,
+      "text": "誰知餵飽",
+      "start_seconds": 131.42,
+      "end_seconds": 135.02,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.3379
+    },
+    {
+      "line": 37,
+      "text": "這種強盜",
+      "start_seconds": 135.02,
+      "end_seconds": 138.54,
+      "aligned_word_count": 3,
+      "average_word_probability": 0.1883
+    },
+    {
+      "line": 38,
+      "text": "慣著他哪會料到",
+      "start_seconds": 138.54,
+      "end_seconds": 143.58,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.2866
+    },
+    {
+      "line": 39,
+      "text": "這般地步",
+      "start_seconds": 143.58,
+      "end_seconds": 145.68,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.1271
+    },
+    {
+      "line": 40,
+      "text": "看清他",
+      "start_seconds": 145.68,
+      "end_seconds": 147.44,
+      "aligned_word_count": 3,
+      "average_word_probability": 0.3985
+    },
+    {
+      "line": 41,
+      "text": "不必再哀訴",
+      "start_seconds": 147.44,
+      "end_seconds": 152.44,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.2968
+    },
+    {
+      "line": 42,
+      "text": "從來本小姐",
+      "start_seconds": 157.24,
+      "end_seconds": 159.0,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.3028
+    },
+    {
+      "line": 43,
+      "text": "無須體恤爛人",
+      "start_seconds": 159.0,
+      "end_seconds": 161.2,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.2966
+    },
+    {
+      "line": 44,
+      "text": "當我看穿他",
+      "start_seconds": 161.2,
+      "end_seconds": 162.54,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.309
+    },
+    {
+      "line": 45,
+      "text": "絕不留餘溫",
+      "start_seconds": 162.54,
+      "end_seconds": 165.0,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.3276
+    },
+    {
+      "line": 46,
+      "text": "我攤牌",
+      "start_seconds": 165.0,
+      "end_seconds": 166.08,
+      "aligned_word_count": 3,
+      "average_word_probability": 0.4888
+    },
+    {
+      "line": 47,
+      "text": "立刻斷供",
+      "start_seconds": 166.08,
+      "end_seconds": 167.52,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.3743
+    },
+    {
+      "line": 48,
+      "text": "這個負心人",
+      "start_seconds": 167.52,
+      "end_seconds": 170.96,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.312
+    },
+    {
+      "line": 49,
+      "text": "拿回車鑰匙下車",
+      "start_seconds": 170.96,
+      "end_seconds": 185.08,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.2756
+    },
+    {
+      "line": 50,
+      "text": "再沒有下文",
+      "start_seconds": 185.08,
+      "end_seconds": 187.66,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.0086
+    }
+  ],
+  "song_id": 13
+}

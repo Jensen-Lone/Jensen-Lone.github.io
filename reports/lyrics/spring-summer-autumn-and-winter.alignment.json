@@ -1,0 +1,468 @@
+{
+  "song": "春夏秋冬",
+  "artist": "Jensen Lone",
+  "audio": "music/spring-summer-autumn-and-winter.m4a",
+  "lyrics": "data/lyrics/spring-summer-autumn-and-winter.txt",
+  "audio_duration_seconds": 308.082,
+  "engine": "stable-ts 2.19.1 / Whisper base",
+  "language": "zh",
+  "alignment_method": "forced alignment using the existing TXT with original line breaks",
+  "nonspeech_skip_seconds": 3.0,
+  "gap_padding": null,
+  "alignment_text_normalized_lines": [],
+  "status": "draft_requires_human_playback_review",
+  "review_required": true,
+  "review_note": "Forced alignment can place lyric text into instrumental sections or shift sung-line starts. Verify every line against actual playback before treating this LRC as final.",
+  "line_count": 56,
+  "lines": [
+    {
+      "line": 1,
+      "text": "活著是否難敵歲月如流",
+      "start_seconds": 17.0,
+      "end_seconds": 21.66,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.4436
+    },
+    {
+      "line": 2,
+      "text": "呼吸之間似沙漏",
+      "start_seconds": 22.0,
+      "end_seconds": 30.96,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5409
+    },
+    {
+      "line": 3,
+      "text": "你我在這都市擦身之後",
+      "start_seconds": 30.96,
+      "end_seconds": 35.68,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.3598
+    },
+    {
+      "line": 4,
+      "text": "燈影之中像從未停留",
+      "start_seconds": 35.68,
+      "end_seconds": 41.68,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.3469
+    },
+    {
+      "line": 5,
+      "text": "沿路人潮來回碰頭",
+      "start_seconds": 41.88,
+      "end_seconds": 46.88,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.4723
+    },
+    {
+      "line": 6,
+      "text": "誰會先放手 誰又能看透",
+      "start_seconds": 46.88,
+      "end_seconds": 54.34,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.5845
+    },
+    {
+      "line": 7,
+      "text": "然後四季靜靜流走",
+      "start_seconds": 54.34,
+      "end_seconds": 58.78,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3255
+    },
+    {
+      "line": 8,
+      "text": "時間像個小偷",
+      "start_seconds": 58.86,
+      "end_seconds": 63.04,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.3361
+    },
+    {
+      "line": 9,
+      "text": "春 夏 秋 冬",
+      "start_seconds": 63.04,
+      "end_seconds": 66.92,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.1155
+    },
+    {
+      "line": 10,
+      "text": "偷走歡笑與痛",
+      "start_seconds": 66.92,
+      "end_seconds": 71.14,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.3676
+    },
+    {
+      "line": 11,
+      "text": "留下空空的街中",
+      "start_seconds": 71.14,
+      "end_seconds": 73.88,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3968
+    },
+    {
+      "line": 12,
+      "text": "我與回憶對望太久",
+      "start_seconds": 73.88,
+      "end_seconds": 77.08,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.3635
+    },
+    {
+      "line": 13,
+      "text": "卻未夠懂放手",
+      "start_seconds": 77.08,
+      "end_seconds": 81.32,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.4607
+    },
+    {
+      "line": 14,
+      "text": "春 夏 秋 冬",
+      "start_seconds": 81.32,
+      "end_seconds": 85.5,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.865
+    },
+    {
+      "line": 15,
+      "text": "一切終歸虛空",
+      "start_seconds": 85.5,
+      "end_seconds": 89.3,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.2321
+    },
+    {
+      "line": 16,
+      "text": "仍然相信會重逢",
+      "start_seconds": 89.3,
+      "end_seconds": 92.38,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.4533
+    },
+    {
+      "line": 17,
+      "text": "若這一生注定平庸",
+      "start_seconds": 92.38,
+      "end_seconds": 95.92,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5097
+    },
+    {
+      "line": 18,
+      "text": "也願意被你觸動",
+      "start_seconds": 95.92,
+      "end_seconds": 112.06,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5546
+    },
+    {
+      "line": 19,
+      "text": "回望那些不早不晚邂逅",
+      "start_seconds": 112.06,
+      "end_seconds": 118.52,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.0965
+    },
+    {
+      "line": 20,
+      "text": "悲喜之中找不到理由",
+      "start_seconds": 118.52,
+      "end_seconds": 124.88,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.4333
+    },
+    {
+      "line": 21,
+      "text": "順著命運無聲漂流",
+      "start_seconds": 124.88,
+      "end_seconds": 131.16,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.4914
+    },
+    {
+      "line": 22,
+      "text": "若是天不留 又何必強求",
+      "start_seconds": 131.16,
+      "end_seconds": 137.88,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.4927
+    },
+    {
+      "line": 23,
+      "text": "然後安於冷暖氣候",
+      "start_seconds": 137.88,
+      "end_seconds": 144.7,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3917
+    },
+    {
+      "line": 24,
+      "text": "靜看雲彩遠走",
+      "start_seconds": 144.7,
+      "end_seconds": 150.96,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.2376
+    },
+    {
+      "line": 25,
+      "text": "春 夏 秋 冬",
+      "start_seconds": 150.96,
+      "end_seconds": 155.32,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.2278
+    },
+    {
+      "line": 26,
+      "text": "偷走期待內容",
+      "start_seconds": 155.32,
+      "end_seconds": 159.54,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.5577
+    },
+    {
+      "line": 27,
+      "text": "剩下孤單的晚風",
+      "start_seconds": 159.54,
+      "end_seconds": 162.28,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5257
+    },
+    {
+      "line": 28,
+      "text": "我在城市角落之中",
+      "start_seconds": 162.28,
+      "end_seconds": 165.76,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.5355
+    },
+    {
+      "line": 29,
+      "text": "學會與影共融",
+      "start_seconds": 165.76,
+      "end_seconds": 170.82,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.1352
+    },
+    {
+      "line": 30,
+      "text": "春 夏 秋 冬",
+      "start_seconds": 170.82,
+      "end_seconds": 173.64,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.25
+    },
+    {
+      "line": 31,
+      "text": "一切輕於微風",
+      "start_seconds": 173.64,
+      "end_seconds": 177.9,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.086
+    },
+    {
+      "line": 32,
+      "text": "舊日故事太朦朧",
+      "start_seconds": 177.9,
+      "end_seconds": 180.56,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5347
+    },
+    {
+      "line": 33,
+      "text": "若這一刻仍然心痛",
+      "start_seconds": 180.56,
+      "end_seconds": 184.42,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.437
+    },
+    {
+      "line": 34,
+      "text": "也當作一種寬容",
+      "start_seconds": 184.42,
+      "end_seconds": 189.52,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4523
+    },
+    {
+      "line": 35,
+      "text": "時間是個騙子",
+      "start_seconds": 189.52,
+      "end_seconds": 194.76,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.4081
+    },
+    {
+      "line": 36,
+      "text": "騙走將要發生的事",
+      "start_seconds": 194.76,
+      "end_seconds": 196.72,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.3827
+    },
+    {
+      "line": 37,
+      "text": "眼眸未曾閃避",
+      "start_seconds": 196.72,
+      "end_seconds": 199.42,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.3364
+    },
+    {
+      "line": 38,
+      "text": "卻看不清終點位置",
+      "start_seconds": 199.42,
+      "end_seconds": 203.06,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.4948
+    },
+    {
+      "line": 39,
+      "text": "自遠而近的影子",
+      "start_seconds": 203.06,
+      "end_seconds": 208.22,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.2202
+    },
+    {
+      "line": 40,
+      "text": "掩飾俗世的諷刺",
+      "start_seconds": 208.22,
+      "end_seconds": 210.62,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4965
+    },
+    {
+      "line": 41,
+      "text": "滿意與失意之間",
+      "start_seconds": 210.62,
+      "end_seconds": 214.32,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.372
+    },
+    {
+      "line": 42,
+      "text": "誰又真的可以終止",
+      "start_seconds": 214.32,
+      "end_seconds": 221.88,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.3375
+    },
+    {
+      "line": 43,
+      "text": "然後發現宇宙不增不減",
+      "start_seconds": 221.88,
+      "end_seconds": 225.58,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.278
+    },
+    {
+      "line": 44,
+      "text": "人海之中逐漸走遠",
+      "start_seconds": 226.58,
+      "end_seconds": 233.44,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.2983
+    },
+    {
+      "line": 45,
+      "text": "春 夏 秋 冬",
+      "start_seconds": 233.44,
+      "end_seconds": 236.82,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.1551
+    },
+    {
+      "line": 46,
+      "text": "終於不再追問",
+      "start_seconds": 236.82,
+      "end_seconds": 240.44,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.4952
+    },
+    {
+      "line": 47,
+      "text": "讓那傷口變餘溫",
+      "start_seconds": 240.44,
+      "end_seconds": 243.78,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.2752
+    },
+    {
+      "line": 48,
+      "text": "人隨浪潮輕輕飄動",
+      "start_seconds": 243.78,
+      "end_seconds": 246.86,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.3049
+    },
+    {
+      "line": 49,
+      "text": "不必再問為甚麼等",
+      "start_seconds": 246.86,
+      "end_seconds": 253.6,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.2769
+    },
+    {
+      "line": 50,
+      "text": "春 夏 秋 冬",
+      "start_seconds": 253.6,
+      "end_seconds": 255.34,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.2103
+    },
+    {
+      "line": 51,
+      "text": "當作一場美夢",
+      "start_seconds": 255.34,
+      "end_seconds": 259.48,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.3604
+    },
+    {
+      "line": 52,
+      "text": "在這灰色天空",
+      "start_seconds": 259.48,
+      "end_seconds": 262.78,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.3244
+    },
+    {
+      "line": 53,
+      "text": "若我最終化作微塵",
+      "start_seconds": 262.78,
+      "end_seconds": 266.08,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.4401
+    },
+    {
+      "line": 54,
+      "text": "也曾經為你心動",
+      "start_seconds": 266.08,
+      "end_seconds": 274.42,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3085
+    },
+    {
+      "line": 55,
+      "text": "活著難免隨時光流逝",
+      "start_seconds": 274.72,
+      "end_seconds": 280.62,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.3907
+    },
+    {
+      "line": 56,
+      "text": "最後歸於一縷青煙",
+      "start_seconds": 280.62,
+      "end_seconds": 286.9,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.399
+    }
+  ],
+  "song_id": 4
+}

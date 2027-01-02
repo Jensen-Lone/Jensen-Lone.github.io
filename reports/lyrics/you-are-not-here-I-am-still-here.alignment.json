@@ -1,0 +1,468 @@
+{
+  "song": "你唔喺度 我仲喺度",
+  "artist": "Jensen Lone",
+  "audio": "music/you-are-not-here-I-am-still-here.m4a",
+  "lyrics": "data/lyrics/you-are-not-here-I-am-still-here.txt",
+  "audio_duration_seconds": 279.266,
+  "engine": "stable-ts 2.19.1 / Whisper base",
+  "language": "zh",
+  "alignment_method": "forced alignment using the existing TXT with original line breaks",
+  "nonspeech_skip_seconds": 3.0,
+  "gap_padding": null,
+  "alignment_text_normalized_lines": [],
+  "status": "draft_requires_human_playback_review",
+  "review_required": true,
+  "review_note": "Forced alignment can place lyric text into instrumental sections or shift sung-line starts. Verify every line against actual playback before treating this LRC as final.",
+  "line_count": 56,
+  "lines": [
+    {
+      "line": 1,
+      "text": "雨停喺未完成嘅句子",
+      "start_seconds": 12.66,
+      "end_seconds": 19.2,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.4026
+    },
+    {
+      "line": 2,
+      "text": "停喺窗邊 冇再落嚟",
+      "start_seconds": 19.2,
+      "end_seconds": 23.8,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.664
+    },
+    {
+      "line": 3,
+      "text": "你嘅名字 太輕",
+      "start_seconds": 23.84,
+      "end_seconds": 26.6,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.6505
+    },
+    {
+      "line": 4,
+      "text": "輕到一碰就散開",
+      "start_seconds": 26.6,
+      "end_seconds": 30.42,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.6806
+    },
+    {
+      "line": 5,
+      "text": "空氣裡 有啲聲音",
+      "start_seconds": 30.42,
+      "end_seconds": 34.54,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4678
+    },
+    {
+      "line": 6,
+      "text": "似靠近 又似遠離",
+      "start_seconds": 34.54,
+      "end_seconds": 38.12,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5717
+    },
+    {
+      "line": 7,
+      "text": "我試過捉緊一切",
+      "start_seconds": 38.12,
+      "end_seconds": 41.52,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5747
+    },
+    {
+      "line": 8,
+      "text": "最後只剩低距離",
+      "start_seconds": 41.52,
+      "end_seconds": 45.78,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.5257
+    },
+    {
+      "line": 9,
+      "text": "時間慢慢變輕",
+      "start_seconds": 45.84,
+      "end_seconds": 49.84,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.4992
+    },
+    {
+      "line": 10,
+      "text": "記憶開始無聲",
+      "start_seconds": 49.84,
+      "end_seconds": 56.46,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.3695
+    },
+    {
+      "line": 11,
+      "text": "你唔喺度 我仲喺度",
+      "start_seconds": 56.46,
+      "end_seconds": 59.38,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.5318
+    },
+    {
+      "line": 12,
+      "text": "你走咗未算走",
+      "start_seconds": 59.4,
+      "end_seconds": 62.66,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.3433
+    },
+    {
+      "line": 13,
+      "text": "我記住你 忘記你",
+      "start_seconds": 62.66,
+      "end_seconds": 65.3,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5741
+    },
+    {
+      "line": 14,
+      "text": "原來都一樣痛",
+      "start_seconds": 65.3,
+      "end_seconds": 69.04,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.3863
+    },
+    {
+      "line": 15,
+      "text": "你唔喺度 我仲喺度",
+      "start_seconds": 69.04,
+      "end_seconds": 74.46,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.8713
+    },
+    {
+      "line": 16,
+      "text": "世界照樣轉動",
+      "start_seconds": 74.46,
+      "end_seconds": 77.58,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.4869
+    },
+    {
+      "line": 17,
+      "text": "我越想放 越放唔低",
+      "start_seconds": 77.58,
+      "end_seconds": 80.58,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.2996
+    },
+    {
+      "line": 18,
+      "text": "越放唔低 越心痛",
+      "start_seconds": 80.58,
+      "end_seconds": 98.54,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5844
+    },
+    {
+      "line": 19,
+      "text": "光落喺一半嘅影子",
+      "start_seconds": 98.54,
+      "end_seconds": 103.92,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.4449
+    },
+    {
+      "line": 20,
+      "text": "另一半 冇人認領",
+      "start_seconds": 103.92,
+      "end_seconds": 107.12,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4953
+    },
+    {
+      "line": 21,
+      "text": "我哋之間 嘅空白",
+      "start_seconds": 107.12,
+      "end_seconds": 111.1,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5924
+    },
+    {
+      "line": 22,
+      "text": "慢慢長成風景",
+      "start_seconds": 111.1,
+      "end_seconds": 114.5,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.4652
+    },
+    {
+      "line": 23,
+      "text": "你冇留下 說話",
+      "start_seconds": 114.5,
+      "end_seconds": 118.66,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.3859
+    },
+    {
+      "line": 24,
+      "text": "只留低一種重量",
+      "start_seconds": 118.66,
+      "end_seconds": 122.56,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3306
+    },
+    {
+      "line": 25,
+      "text": "壓喺心入面",
+      "start_seconds": 122.56,
+      "end_seconds": 125.84,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.4682
+    },
+    {
+      "line": 26,
+      "text": "變成無聲震盪",
+      "start_seconds": 125.84,
+      "end_seconds": 130.06,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.5539
+    },
+    {
+      "line": 27,
+      "text": "當一切變淡",
+      "start_seconds": 130.06,
+      "end_seconds": 134.12,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.4998
+    },
+    {
+      "line": 28,
+      "text": "我先開始習慣",
+      "start_seconds": 134.12,
+      "end_seconds": 140.82,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.3864
+    },
+    {
+      "line": 29,
+      "text": "你唔喺度 我仲喺度",
+      "start_seconds": 140.82,
+      "end_seconds": 143.76,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.3727
+    },
+    {
+      "line": 30,
+      "text": "你走咗未算走",
+      "start_seconds": 143.76,
+      "end_seconds": 146.78,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.1501
+    },
+    {
+      "line": 31,
+      "text": "我記住你 忘記你",
+      "start_seconds": 146.78,
+      "end_seconds": 149.52,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5256
+    },
+    {
+      "line": 32,
+      "text": "原來都一樣痛",
+      "start_seconds": 149.52,
+      "end_seconds": 152.98,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.3927
+    },
+    {
+      "line": 33,
+      "text": "你唔喺度 我仲喺度",
+      "start_seconds": 152.98,
+      "end_seconds": 159.64,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.8684
+    },
+    {
+      "line": 34,
+      "text": "世界照樣轉動",
+      "start_seconds": 159.64,
+      "end_seconds": 161.9,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.3686
+    },
+    {
+      "line": 35,
+      "text": "我越想放 越放唔低",
+      "start_seconds": 161.9,
+      "end_seconds": 165.02,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.2249
+    },
+    {
+      "line": 36,
+      "text": "越放唔低 越心痛",
+      "start_seconds": 165.02,
+      "end_seconds": 171.24,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5536
+    },
+    {
+      "line": 37,
+      "text": "如果愛 只係一種回聲",
+      "start_seconds": 171.24,
+      "end_seconds": 176.88,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.0648
+    },
+    {
+      "line": 38,
+      "text": "點解仲有回音",
+      "start_seconds": 176.88,
+      "end_seconds": 180.94,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.3679
+    },
+    {
+      "line": 39,
+      "text": "如果你 已經無影無蹤",
+      "start_seconds": 180.94,
+      "end_seconds": 183.76,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.2369
+    },
+    {
+      "line": 40,
+      "text": "點解仲會靠近",
+      "start_seconds": 183.76,
+      "end_seconds": 187.92,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.593
+    },
+    {
+      "line": 41,
+      "text": "或者我從未擁有",
+      "start_seconds": 187.92,
+      "end_seconds": 191.9,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.492
+    },
+    {
+      "line": 42,
+      "text": "所以一直失重",
+      "start_seconds": 191.9,
+      "end_seconds": 195.66,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.162
+    },
+    {
+      "line": 43,
+      "text": "越想清醒",
+      "start_seconds": 195.66,
+      "end_seconds": 199.06,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.2453
+    },
+    {
+      "line": 44,
+      "text": "越陷越深",
+      "start_seconds": 199.14,
+      "end_seconds": 205.36,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.0131
+    },
+    {
+      "line": 45,
+      "text": "你唔喺度 我仲喺度",
+      "start_seconds": 205.36,
+      "end_seconds": 211.26,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.3474
+    },
+    {
+      "line": 46,
+      "text": "你走咗未算走",
+      "start_seconds": 211.26,
+      "end_seconds": 214.54,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.4074
+    },
+    {
+      "line": 47,
+      "text": "我記住你 忘記你",
+      "start_seconds": 214.56,
+      "end_seconds": 217.22,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.6196
+    },
+    {
+      "line": 48,
+      "text": "原來都一樣痛",
+      "start_seconds": 217.22,
+      "end_seconds": 221.16,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.4835
+    },
+    {
+      "line": 49,
+      "text": "你唔喺度 我仲喺度",
+      "start_seconds": 221.16,
+      "end_seconds": 226.52,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.8904
+    },
+    {
+      "line": 50,
+      "text": "心仲繼續震動",
+      "start_seconds": 226.52,
+      "end_seconds": 229.22,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.3878
+    },
+    {
+      "line": 51,
+      "text": "我越想放 越放唔低",
+      "start_seconds": 229.22,
+      "end_seconds": 232.46,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.4828
+    },
+    {
+      "line": 52,
+      "text": "越放唔低 越失控",
+      "start_seconds": 232.46,
+      "end_seconds": 244.2,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.689
+    },
+    {
+      "line": 53,
+      "text": "你唔喺度 我仲喺度",
+      "start_seconds": 244.2,
+      "end_seconds": 249.92,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.4121
+    },
+    {
+      "line": 54,
+      "text": "你唔喺度 我仲喺度",
+      "start_seconds": 250.74,
+      "end_seconds": 257.86,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.6564
+    },
+    {
+      "line": 55,
+      "text": "雨停喺嗰一秒",
+      "start_seconds": 257.9,
+      "end_seconds": 262.6,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.5142
+    },
+    {
+      "line": 56,
+      "text": "我卻冇再離開",
+      "start_seconds": 263.4,
+      "end_seconds": 266.5,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.4206
+    }
+  ],
+  "song_id": 9
+}

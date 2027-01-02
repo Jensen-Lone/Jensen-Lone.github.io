@@ -1,0 +1,252 @@
+{
+  "song": "小小的世界",
+  "artist": "Jensen Lone",
+  "audio": "music/small-world.m4a",
+  "lyrics": "data/lyrics/small-world.txt",
+  "audio_duration_seconds": 235.683,
+  "engine": "stable-ts 2.19.1 / Whisper base",
+  "language": "zh",
+  "alignment_method": "forced alignment using the existing TXT with original line breaks",
+  "nonspeech_skip_seconds": 3.0,
+  "gap_padding": null,
+  "alignment_text_normalized_lines": [],
+  "status": "draft_requires_human_playback_review",
+  "review_required": true,
+  "review_note": "Forced alignment can place lyric text into instrumental sections or shift sung-line starts. Verify every line against actual playback before treating this LRC as final.",
+  "line_count": 29,
+  "lines": [
+    {
+      "line": 1,
+      "text": "彩虹邨的楼宇像彩色积木",
+      "start_seconds": 13.76,
+      "end_seconds": 18.94,
+      "aligned_word_count": 11,
+      "average_word_probability": 0.3873
+    },
+    {
+      "line": 2,
+      "text": "我同你细路时喺天台追逐",
+      "start_seconds": 18.94,
+      "end_seconds": 26.38,
+      "aligned_word_count": 11,
+      "average_word_probability": 0.3224
+    },
+    {
+      "line": 3,
+      "text": "风吹乱你刘海 你笑得几甜",
+      "start_seconds": 26.48,
+      "end_seconds": 32.62,
+      "aligned_word_count": 11,
+      "average_word_probability": 0.4625
+    },
+    {
+      "line": 4,
+      "text": "讲好以后一齐去睇维港烟花",
+      "start_seconds": 32.62,
+      "end_seconds": 38.58,
+      "aligned_word_count": 12,
+      "average_word_probability": 0.4367
+    },
+    {
+      "line": 5,
+      "text": "但命运总系咁残忍",
+      "start_seconds": 38.58,
+      "end_seconds": 42.22,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.4229
+    },
+    {
+      "line": 6,
+      "text": "少年你突然搬走 留低我一个人",
+      "start_seconds": 42.48,
+      "end_seconds": 48.3,
+      "aligned_word_count": 12,
+      "average_word_probability": 0.4413
+    },
+    {
+      "line": 7,
+      "text": "我每日喺彩虹下等 你嘅身影",
+      "start_seconds": 48.3,
+      "end_seconds": 52.94,
+      "aligned_word_count": 12,
+      "average_word_probability": 0.4828
+    },
+    {
+      "line": 8,
+      "text": "小小的世界 原来系你同我",
+      "start_seconds": 52.94,
+      "end_seconds": 60.12,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.4956
+    },
+    {
+      "line": 9,
+      "text": "分开廿年 今日喺纽约街头重遇",
+      "start_seconds": 60.12,
+      "end_seconds": 67.68,
+      "aligned_word_count": 12,
+      "average_word_probability": 0.297
+    },
+    {
+      "line": 10,
+      "text": "霓虹灯下 你眼神仲系当年",
+      "start_seconds": 67.68,
+      "end_seconds": 73.52,
+      "aligned_word_count": 11,
+      "average_word_probability": 0.3058
+    },
+    {
+      "line": 11,
+      "text": "我心跳得似彩虹邨嘅日落",
+      "start_seconds": 73.52,
+      "end_seconds": 80.24,
+      "aligned_word_count": 11,
+      "average_word_probability": 0.4328
+    },
+    {
+      "line": 12,
+      "text": "纽约地铁好似彩虹邨嘅电梯",
+      "start_seconds": 88.14,
+      "end_seconds": 94.58,
+      "aligned_word_count": 12,
+      "average_word_probability": 0.3984
+    },
+    {
+      "line": 13,
+      "text": "你西装笔挺 我依然系旧衫",
+      "start_seconds": 94.58,
+      "end_seconds": 100.88,
+      "aligned_word_count": 11,
+      "average_word_probability": 0.2178
+    },
+    {
+      "line": 14,
+      "text": "咖啡店里讲起当年鱼蛋粉",
+      "start_seconds": 100.88,
+      "end_seconds": 108.64,
+      "aligned_word_count": 11,
+      "average_word_probability": 0.2994
+    },
+    {
+      "line": 15,
+      "text": "眼泪混住笑声 讲唔完嘅故事",
+      "start_seconds": 108.64,
+      "end_seconds": 112.96,
+      "aligned_word_count": 12,
+      "average_word_probability": 0.2527
+    },
+    {
+      "line": 16,
+      "text": "世界好大 却偏偏喺呢度相逢",
+      "start_seconds": 112.96,
+      "end_seconds": 121.16,
+      "aligned_word_count": 11,
+      "average_word_probability": 0.4907
+    },
+    {
+      "line": 17,
+      "text": "但我知呢次重遇 只系短暂梦",
+      "start_seconds": 121.16,
+      "end_seconds": 126.4,
+      "aligned_word_count": 12,
+      "average_word_probability": 0.1986
+    },
+    {
+      "line": 18,
+      "text": "小小的世界 原来系你同我",
+      "start_seconds": 126.4,
+      "end_seconds": 134.06,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.1862
+    },
+    {
+      "line": 19,
+      "text": "分开廿年 今日喺纽约街头重遇",
+      "start_seconds": 134.06,
+      "end_seconds": 141.44,
+      "aligned_word_count": 12,
+      "average_word_probability": 0.2403
+    },
+    {
+      "line": 20,
+      "text": "你讲要返香港 我讲要留低",
+      "start_seconds": 141.44,
+      "end_seconds": 147.22,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.2737
+    },
+    {
+      "line": 21,
+      "text": "雨点打落中央公园 似彩虹邨嘅雨",
+      "start_seconds": 147.22,
+      "end_seconds": 154.68,
+      "aligned_word_count": 14,
+      "average_word_probability": 0.4127
+    },
+    {
+      "line": 22,
+      "text": "假如时光可以倒流",
+      "start_seconds": 154.68,
+      "end_seconds": 160.1,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.2164
+    },
+    {
+      "line": 23,
+      "text": "我宁愿一世留喺彩虹邨天台",
+      "start_seconds": 160.1,
+      "end_seconds": 168.94,
+      "aligned_word_count": 12,
+      "average_word_probability": 0.4624
+    },
+    {
+      "line": 24,
+      "text": "唔想再经历今次嘅不舍",
+      "start_seconds": 168.94,
+      "end_seconds": 174.5,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.3689
+    },
+    {
+      "line": 25,
+      "text": "但命运总系咁爱开玩笑",
+      "start_seconds": 174.5,
+      "end_seconds": 175.92,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.0618
+    },
+    {
+      "line": 26,
+      "text": "小小的世界 系你同我嘅故事",
+      "start_seconds": 175.92,
+      "end_seconds": 186.56,
+      "aligned_word_count": 11,
+      "average_word_probability": 0.0904
+    },
+    {
+      "line": 27,
+      "text": "纽约再见 彩虹邨永远喺心底",
+      "start_seconds": 187.48,
+      "end_seconds": 197.32,
+      "aligned_word_count": 11,
+      "average_word_probability": 0.1586
+    },
+    {
+      "line": 28,
+      "text": "你转身嘅那一刻 我忍住眼泪",
+      "start_seconds": 197.32,
+      "end_seconds": 206.38,
+      "aligned_word_count": 12,
+      "average_word_probability": 0.1676
+    },
+    {
+      "line": 29,
+      "text": "讲一句「保重」 心却碎晒",
+      "start_seconds": 206.82,
+      "end_seconds": 211.72,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.2196
+    }
+  ],
+  "song_id": 10
+}

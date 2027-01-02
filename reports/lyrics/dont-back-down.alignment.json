@@ -1,0 +1,436 @@
+{
+  "song": "不退縮",
+  "artist": "Jensen Lone",
+  "audio": "music/dont-back-down.m4a",
+  "lyrics": "data/lyrics/dont-back-down.txt",
+  "audio_duration_seconds": 281.565,
+  "engine": "stable-ts 2.19.1 / Whisper base",
+  "language": "zh",
+  "alignment_method": "forced alignment using the existing TXT with original line breaks",
+  "nonspeech_skip_seconds": 3.0,
+  "gap_padding": null,
+  "alignment_text_normalized_lines": [],
+  "status": "draft_requires_human_playback_review",
+  "review_required": true,
+  "review_note": "Forced alignment can place lyric text into instrumental sections or shift sung-line starts. Verify every line against actual playback before treating this LRC as final.",
+  "line_count": 52,
+  "lines": [
+    {
+      "line": 1,
+      "text": "夜風急促 吹散呢一身白紗",
+      "start_seconds": 13.34,
+      "end_seconds": 18.38,
+      "aligned_word_count": 11,
+      "average_word_probability": 0.278
+    },
+    {
+      "line": 2,
+      "text": "霓虹掠過 像命運在講假話",
+      "start_seconds": 20.2,
+      "end_seconds": 26.26,
+      "aligned_word_count": 11,
+      "average_word_probability": 0.3271
+    },
+    {
+      "line": 3,
+      "text": "坐喺你身後 貼住你心跳聲",
+      "start_seconds": 26.68,
+      "end_seconds": 30.6,
+      "aligned_word_count": 11,
+      "average_word_probability": 0.5137
+    },
+    {
+      "line": 4,
+      "text": "引擎轟鳴 掩蓋世界冷靜",
+      "start_seconds": 30.6,
+      "end_seconds": 33.9,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.5403
+    },
+    {
+      "line": 5,
+      "text": "城市燈火 一格格向後退",
+      "start_seconds": 33.9,
+      "end_seconds": 38.64,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.3808
+    },
+    {
+      "line": 6,
+      "text": "似我舊日 安穩逐寸粉碎",
+      "start_seconds": 38.64,
+      "end_seconds": 44.86,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.2912
+    },
+    {
+      "line": 7,
+      "text": "你嘅白衫 染上少少血紅",
+      "start_seconds": 44.86,
+      "end_seconds": 50.84,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.1784
+    },
+    {
+      "line": 8,
+      "text": "我嘅婚紗 飄進失控夜空",
+      "start_seconds": 50.84,
+      "end_seconds": 53.78,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.21
+    },
+    {
+      "line": 9,
+      "text": "誰話愛情 應該溫柔似水",
+      "start_seconds": 53.78,
+      "end_seconds": 57.68,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.4056
+    },
+    {
+      "line": 10,
+      "text": "今夜偏偏 要與命運對賭",
+      "start_seconds": 57.68,
+      "end_seconds": 61.92,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.445
+    },
+    {
+      "line": 11,
+      "text": "如果天光 會將我哋分開",
+      "start_seconds": 61.92,
+      "end_seconds": 68.68,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.5418
+    },
+    {
+      "line": 12,
+      "text": "寧願此刻 一切燒到盡頭",
+      "start_seconds": 70.88,
+      "end_seconds": 75.74,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.4872
+    },
+    {
+      "line": 13,
+      "text": "就算跌落萬丈深淵都不退",
+      "start_seconds": 75.74,
+      "end_seconds": 80.5,
+      "aligned_word_count": 11,
+      "average_word_probability": 0.2503
+    },
+    {
+      "line": 14,
+      "text": "陪你狂奔 命運亦要粉碎",
+      "start_seconds": 80.5,
+      "end_seconds": 84.06,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.4222
+    },
+    {
+      "line": 15,
+      "text": "白色婚紗 沾滿風中塵埃",
+      "start_seconds": 84.06,
+      "end_seconds": 87.66,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.3031
+    },
+    {
+      "line": 16,
+      "text": "仍然緊抱你 不肯放開",
+      "start_seconds": 87.66,
+      "end_seconds": 90.78,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.4422
+    },
+    {
+      "line": 17,
+      "text": "若這一生 注定只得一回",
+      "start_seconds": 90.78,
+      "end_seconds": 93.92,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.4317
+    },
+    {
+      "line": 18,
+      "text": "讓我任性 愛到無法後退",
+      "start_seconds": 93.92,
+      "end_seconds": 97.52,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.4611
+    },
+    {
+      "line": 19,
+      "text": "世界崩壞 亦未曾後悔",
+      "start_seconds": 97.52,
+      "end_seconds": 100.7,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.601
+    },
+    {
+      "line": 20,
+      "text": "今夜同你 墜落亦壯麗",
+      "start_seconds": 100.7,
+      "end_seconds": 120.12,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.4224
+    },
+    {
+      "line": 21,
+      "text": "後視鏡中 過去追趕不休",
+      "start_seconds": 120.12,
+      "end_seconds": 125.32,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.3114
+    },
+    {
+      "line": 22,
+      "text": "警笛聲聲 像審判未放手",
+      "start_seconds": 125.32,
+      "end_seconds": 132.56,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.4278
+    },
+    {
+      "line": 23,
+      "text": "但你眼中 只有遠方盡頭",
+      "start_seconds": 132.56,
+      "end_seconds": 138.16,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.304
+    },
+    {
+      "line": 24,
+      "text": "似早知道 再沒有回頭路",
+      "start_seconds": 138.16,
+      "end_seconds": 145.32,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.3246
+    },
+    {
+      "line": 25,
+      "text": "我未驚過 命運點樣收場",
+      "start_seconds": 145.32,
+      "end_seconds": 150.82,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.4464
+    },
+    {
+      "line": 26,
+      "text": "只怕分開 比死更荒涼",
+      "start_seconds": 150.82,
+      "end_seconds": 154.46,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.629
+    },
+    {
+      "line": 27,
+      "text": "如果結局 注定寫滿悲傷",
+      "start_seconds": 154.46,
+      "end_seconds": 158.34,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.5689
+    },
+    {
+      "line": 28,
+      "text": "至少此刻 我哋仲在飛翔",
+      "start_seconds": 158.34,
+      "end_seconds": 161.96,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.2582
+    },
+    {
+      "line": 29,
+      "text": "風聲之中 聽見心跳失控",
+      "start_seconds": 161.96,
+      "end_seconds": 169.38,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.4519
+    },
+    {
+      "line": 30,
+      "text": "越接近終點 越覺得自由",
+      "start_seconds": 169.38,
+      "end_seconds": 177.28,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.5163
+    },
+    {
+      "line": 31,
+      "text": "就算世界 將我哋都擊碎",
+      "start_seconds": 177.28,
+      "end_seconds": 182.62,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.4383
+    },
+    {
+      "line": 32,
+      "text": "仍願同你 逆著命運遠去",
+      "start_seconds": 182.62,
+      "end_seconds": 186.06,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.4514
+    },
+    {
+      "line": 33,
+      "text": "白色婚紗 劃破黑色夜裡",
+      "start_seconds": 186.06,
+      "end_seconds": 189.74,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.4802
+    },
+    {
+      "line": 34,
+      "text": "如同火光般 短暫卻美麗",
+      "start_seconds": 189.74,
+      "end_seconds": 192.76,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.3508
+    },
+    {
+      "line": 35,
+      "text": "若要選擇 平凡或是心碎",
+      "start_seconds": 192.76,
+      "end_seconds": 196.02,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.3281
+    },
+    {
+      "line": 36,
+      "text": "我願陪你 走向無盡絕對",
+      "start_seconds": 196.02,
+      "end_seconds": 199.44,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.6161
+    },
+    {
+      "line": 37,
+      "text": "當愛燃燒 成最後證據",
+      "start_seconds": 199.44,
+      "end_seconds": 202.9,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.2671
+    },
+    {
+      "line": 38,
+      "text": "一切代價 都不算罪",
+      "start_seconds": 202.9,
+      "end_seconds": 209.22,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.3529
+    },
+    {
+      "line": 39,
+      "text": "若然明日 再沒有我與你",
+      "start_seconds": 209.22,
+      "end_seconds": 212.88,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.2827
+    },
+    {
+      "line": 40,
+      "text": "讓風記住 呢一段傳奇",
+      "start_seconds": 212.88,
+      "end_seconds": 216.26,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.5459
+    },
+    {
+      "line": 41,
+      "text": "血與白紗 交織的距離",
+      "start_seconds": 216.26,
+      "end_seconds": 219.46,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.3602
+    },
+    {
+      "line": 42,
+      "text": "是我一生 最真嘅自己",
+      "start_seconds": 219.46,
+      "end_seconds": 226.68,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.3588
+    },
+    {
+      "line": 43,
+      "text": "就算跌落萬丈深淵都不退",
+      "start_seconds": 226.68,
+      "end_seconds": 229.98,
+      "aligned_word_count": 11,
+      "average_word_probability": 0.3361
+    },
+    {
+      "line": 44,
+      "text": "陪你狂奔 命運亦要粉碎",
+      "start_seconds": 229.98,
+      "end_seconds": 233.38,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.3682
+    },
+    {
+      "line": 45,
+      "text": "白色婚紗 在風中破碎",
+      "start_seconds": 233.38,
+      "end_seconds": 237.22,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.3601
+    },
+    {
+      "line": 46,
+      "text": "仍然相信愛 不會枯萎",
+      "start_seconds": 237.22,
+      "end_seconds": 240.14,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.32
+    },
+    {
+      "line": 47,
+      "text": "若這一刻 就是最後一秒",
+      "start_seconds": 240.14,
+      "end_seconds": 243.34,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4622
+    },
+    {
+      "line": 48,
+      "text": "讓我望你 記住呢種心跳",
+      "start_seconds": 243.34,
+      "end_seconds": 246.66,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.4694
+    },
+    {
+      "line": 49,
+      "text": "世界盡頭 我仍然微笑",
+      "start_seconds": 246.66,
+      "end_seconds": 250.2,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.3819
+    },
+    {
+      "line": 50,
+      "text": "未曾後悔 與你共燃燒",
+      "start_seconds": 250.2,
+      "end_seconds": 259.25,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.2916
+    },
+    {
+      "line": 51,
+      "text": "夜風之中 婚紗早已撕裂",
+      "start_seconds": 259.25,
+      "end_seconds": 264.76,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.4973
+    },
+    {
+      "line": 52,
+      "text": "但我眼中 只有你嘅側面",
+      "start_seconds": 266.89,
+      "end_seconds": 272.07,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.5488
+    }
+  ],
+  "song_id": 3
+}

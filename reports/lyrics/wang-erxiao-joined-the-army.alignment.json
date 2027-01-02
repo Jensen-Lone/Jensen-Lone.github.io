@@ -1,0 +1,292 @@
+{
+  "song": "王二小当兵",
+  "artist": "Jensen Lone",
+  "audio": "music/wang-erxiao-joined-the-army.m4a",
+  "lyrics": "data/lyrics/wang-erxiao-joined-the-army.txt",
+  "audio_duration_seconds": 144.753,
+  "engine": "stable-ts 2.19.1 / Whisper base",
+  "language": "zh",
+  "alignment_method": "forced alignment using the existing TXT with original line breaks",
+  "nonspeech_skip_seconds": 3.0,
+  "gap_padding": null,
+  "alignment_text_normalized_lines": [],
+  "status": "draft_requires_human_playback_review",
+  "review_required": true,
+  "review_note": "Forced alignment can place lyric text into instrumental sections or shift sung-line starts. Verify every line against actual playback before treating this LRC as final.",
+  "line_count": 34,
+  "lines": [
+    {
+      "line": 1,
+      "text": "今朝有酒今朝醉",
+      "start_seconds": 12.14,
+      "end_seconds": 16.56,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4089
+    },
+    {
+      "line": 2,
+      "text": "给个皇帝都不干",
+      "start_seconds": 16.56,
+      "end_seconds": 18.84,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5735
+    },
+    {
+      "line": 3,
+      "text": "烂甲破刀挂腰间",
+      "start_seconds": 18.84,
+      "end_seconds": 22.44,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.2502
+    },
+    {
+      "line": 4,
+      "text": "点卯一到就装癫",
+      "start_seconds": 22.44,
+      "end_seconds": 24.86,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3364
+    },
+    {
+      "line": 5,
+      "text": "能躲就躲装死人",
+      "start_seconds": 24.86,
+      "end_seconds": 28.52,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5312
+    },
+    {
+      "line": 6,
+      "text": "混口军粮过今天",
+      "start_seconds": 28.52,
+      "end_seconds": 38.22,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.2903
+    },
+    {
+      "line": 7,
+      "text": "装病三年不见刀",
+      "start_seconds": 38.22,
+      "end_seconds": 40.56,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5037
+    },
+    {
+      "line": 8,
+      "text": "战场一到就躺倒",
+      "start_seconds": 40.56,
+      "end_seconds": 43.82,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4025
+    },
+    {
+      "line": 9,
+      "text": "官爷骂我没骨头",
+      "start_seconds": 43.82,
+      "end_seconds": 46.46,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4702
+    },
+    {
+      "line": 10,
+      "text": "我笑骨头换酒烧",
+      "start_seconds": 46.46,
+      "end_seconds": 49.22,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4472
+    },
+    {
+      "line": 11,
+      "text": "打仗谁赢我不管",
+      "start_seconds": 49.22,
+      "end_seconds": 52.48,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.5114
+    },
+    {
+      "line": 12,
+      "text": "活着回村最心安",
+      "start_seconds": 52.48,
+      "end_seconds": 55.24,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4609
+    },
+    {
+      "line": 13,
+      "text": "天塌自有高个顶",
+      "start_seconds": 55.24,
+      "end_seconds": 57.56,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3895
+    },
+    {
+      "line": 14,
+      "text": "小命揣紧最划算",
+      "start_seconds": 57.56,
+      "end_seconds": 64.54,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.2753
+    },
+    {
+      "line": 15,
+      "text": "不求封侯不求官",
+      "start_seconds": 64.54,
+      "end_seconds": 66.92,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3459
+    },
+    {
+      "line": 16,
+      "text": "只求今晚有口饭",
+      "start_seconds": 66.92,
+      "end_seconds": 69.84,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4333
+    },
+    {
+      "line": 17,
+      "text": "大旗谁插谁去扛",
+      "start_seconds": 69.84,
+      "end_seconds": 72.78,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3187
+    },
+    {
+      "line": 18,
+      "text": "老子先睡一觉安",
+      "start_seconds": 72.78,
+      "end_seconds": 76.02,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3334
+    },
+    {
+      "line": 19,
+      "text": "鞑靼夜火烧村关",
+      "start_seconds": 76.02,
+      "end_seconds": 78.88,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.1249
+    },
+    {
+      "line": 20,
+      "text": "哭声震碎旧河山",
+      "start_seconds": 78.88,
+      "end_seconds": 81.7,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4337
+    },
+    {
+      "line": 21,
+      "text": "昨日装死还在笑",
+      "start_seconds": 81.7,
+      "end_seconds": 85.34,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3978
+    },
+    {
+      "line": 22,
+      "text": "今朝血热握刀寒",
+      "start_seconds": 85.34,
+      "end_seconds": 88.12,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3715
+    },
+    {
+      "line": 23,
+      "text": "躲了一生躲不过",
+      "start_seconds": 88.12,
+      "end_seconds": 92.82,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5832
+    },
+    {
+      "line": 24,
+      "text": "这把刀认得我",
+      "start_seconds": 92.82,
+      "end_seconds": 96.72,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.5625
+    },
+    {
+      "line": 25,
+      "text": "若再退一步",
+      "start_seconds": 96.72,
+      "end_seconds": 98.94,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.5162
+    },
+    {
+      "line": 26,
+      "text": "身后便是家",
+      "start_seconds": 98.94,
+      "end_seconds": 103.56,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.5013
+    },
+    {
+      "line": 27,
+      "text": "今日不装不再逃",
+      "start_seconds": 103.56,
+      "end_seconds": 108.92,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.4689
+    },
+    {
+      "line": 28,
+      "text": "这条命我自己交",
+      "start_seconds": 108.92,
+      "end_seconds": 111.88,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.6518
+    },
+    {
+      "line": 29,
+      "text": "若教妻儿再受难",
+      "start_seconds": 111.88,
+      "end_seconds": 114.7,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3308
+    },
+    {
+      "line": 30,
+      "text": "先拿我血祭战刀",
+      "start_seconds": 114.7,
+      "end_seconds": 118.18,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.2736
+    },
+    {
+      "line": 31,
+      "text": "酒我不喝刀不藏",
+      "start_seconds": 118.18,
+      "end_seconds": 122.28,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.4932
+    },
+    {
+      "line": 32,
+      "text": "此身只护这一乡",
+      "start_seconds": 122.28,
+      "end_seconds": 125.26,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3925
+    },
+    {
+      "line": 33,
+      "text": "不为皇恩不为赏",
+      "start_seconds": 125.26,
+      "end_seconds": 128.06,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5212
+    },
+    {
+      "line": 34,
+      "text": "只教人间不再亡",
+      "start_seconds": 128.06,
+      "end_seconds": 131.28,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.543
+    }
+  ],
+  "song_id": 20
+}

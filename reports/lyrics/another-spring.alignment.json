@@ -1,0 +1,500 @@
+{
+  "song": "又一春",
+  "artist": "Jensen Lone",
+  "audio": "music/another-spring.m4a",
+  "lyrics": "data/lyrics/another-spring.txt",
+  "audio_duration_seconds": 270.025,
+  "engine": "stable-ts 2.19.1 / Whisper base",
+  "language": "zh",
+  "alignment_method": "forced alignment using the existing TXT with original line breaks",
+  "nonspeech_skip_seconds": 3.0,
+  "gap_padding": null,
+  "alignment_text_normalized_lines": [],
+  "status": "draft_requires_human_playback_review",
+  "review_required": true,
+  "review_note": "Forced alignment can place lyric text into instrumental sections or shift sung-line starts. Verify every line against actual playback before treating this LRC as final.",
+  "line_count": 60,
+  "lines": [
+    {
+      "line": 1,
+      "text": "春天嗰陣你話要走",
+      "start_seconds": 15.8,
+      "end_seconds": 20.56,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.4829
+    },
+    {
+      "line": 2,
+      "text": "話世界太闊未夠",
+      "start_seconds": 20.56,
+      "end_seconds": 23.62,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.6443
+    },
+    {
+      "line": 3,
+      "text": "我送你去車站門口",
+      "start_seconds": 23.62,
+      "end_seconds": 27.5,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.5966
+    },
+    {
+      "line": 4,
+      "text": "冇講出口已經淚流",
+      "start_seconds": 27.5,
+      "end_seconds": 31.02,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5949
+    },
+    {
+      "line": 5,
+      "text": "夏天一個人行街",
+      "start_seconds": 31.9,
+      "end_seconds": 34.36,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.566
+    },
+    {
+      "line": 6,
+      "text": "熟悉嘅街角仍在",
+      "start_seconds": 34.36,
+      "end_seconds": 37.44,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4188
+    },
+    {
+      "line": 7,
+      "text": "風扇聲轉到好耐",
+      "start_seconds": 37.44,
+      "end_seconds": 41.12,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4672
+    },
+    {
+      "line": 8,
+      "text": "都吹唔散你嘅存在",
+      "start_seconds": 41.12,
+      "end_seconds": 44.42,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.6309
+    },
+    {
+      "line": 9,
+      "text": "秋風起又再記起",
+      "start_seconds": 44.76,
+      "end_seconds": 48.8,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.403
+    },
+    {
+      "line": 10,
+      "text": "你笑聲仲喺耳邊",
+      "start_seconds": 48.8,
+      "end_seconds": 51.76,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.2965
+    },
+    {
+      "line": 11,
+      "text": "冬天過咗幾多次",
+      "start_seconds": 51.76,
+      "end_seconds": 54.84,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.8413
+    },
+    {
+      "line": 12,
+      "text": "都未學識點樣忘記",
+      "start_seconds": 54.84,
+      "end_seconds": 59.98,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.7322
+    },
+    {
+      "line": 13,
+      "text": "春夏秋冬又一春",
+      "start_seconds": 59.98,
+      "end_seconds": 63.02,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.6172
+    },
+    {
+      "line": 14,
+      "text": "兜兜轉轉又遇見你",
+      "start_seconds": 63.02,
+      "end_seconds": 67.44,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.5235
+    },
+    {
+      "line": 15,
+      "text": "人海之中再行近",
+      "start_seconds": 67.44,
+      "end_seconds": 70.46,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3846
+    },
+    {
+      "line": 16,
+      "text": "好似從來冇分開過咁",
+      "start_seconds": 70.46,
+      "end_seconds": 73.82,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.4891
+    },
+    {
+      "line": 17,
+      "text": "原來時間會轉彎",
+      "start_seconds": 74.36,
+      "end_seconds": 77.16,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.6793
+    },
+    {
+      "line": 18,
+      "text": "帶我返去你身邊",
+      "start_seconds": 77.16,
+      "end_seconds": 80.54,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4384
+    },
+    {
+      "line": 19,
+      "text": "如果呢一刻叫緣份",
+      "start_seconds": 80.54,
+      "end_seconds": 84.08,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3929
+    },
+    {
+      "line": 20,
+      "text": "我想再信多一次真",
+      "start_seconds": 84.08,
+      "end_seconds": 88.22,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5311
+    },
+    {
+      "line": 21,
+      "text": "嗰日喺舊咖啡店",
+      "start_seconds": 93.42,
+      "end_seconds": 96.62,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.503
+    },
+    {
+      "line": 22,
+      "text": "你坐喺窗邊望天",
+      "start_seconds": 96.62,
+      "end_seconds": 99.52,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4546
+    },
+    {
+      "line": 23,
+      "text": "我行過忍唔住望",
+      "start_seconds": 99.52,
+      "end_seconds": 103.26,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5889
+    },
+    {
+      "line": 24,
+      "text": "你轉頭嗰一秒相見",
+      "start_seconds": 103.26,
+      "end_seconds": 106.52,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.4573
+    },
+    {
+      "line": 25,
+      "text": "冇講對白都識笑",
+      "start_seconds": 106.52,
+      "end_seconds": 110.38,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4033
+    },
+    {
+      "line": 26,
+      "text": "好似一切冇改變",
+      "start_seconds": 110.38,
+      "end_seconds": 113.5,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.6947
+    },
+    {
+      "line": 27,
+      "text": "你話其實兜咗一圈",
+      "start_seconds": 113.5,
+      "end_seconds": 116.74,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.6907
+    },
+    {
+      "line": 28,
+      "text": "先知邊個最重要",
+      "start_seconds": 116.74,
+      "end_seconds": 119.88,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.471
+    },
+    {
+      "line": 29,
+      "text": "風吹過舊日街角",
+      "start_seconds": 119.88,
+      "end_seconds": 124.46,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4342
+    },
+    {
+      "line": 30,
+      "text": "連回憶都變溫暖",
+      "start_seconds": 124.46,
+      "end_seconds": 127.96,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5901
+    },
+    {
+      "line": 31,
+      "text": "嗰啲錯過嘅時間",
+      "start_seconds": 127.96,
+      "end_seconds": 130.7,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.7149
+    },
+    {
+      "line": 32,
+      "text": "原來只係繞遠一點",
+      "start_seconds": 130.7,
+      "end_seconds": 134.34,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5585
+    },
+    {
+      "line": 33,
+      "text": "春夏秋冬又一春",
+      "start_seconds": 134.34,
+      "end_seconds": 138.94,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5142
+    },
+    {
+      "line": 34,
+      "text": "兜兜轉轉又遇見你",
+      "start_seconds": 138.94,
+      "end_seconds": 143.08,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.603
+    },
+    {
+      "line": 35,
+      "text": "人海之中再行近",
+      "start_seconds": 143.08,
+      "end_seconds": 146.36,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3199
+    },
+    {
+      "line": 36,
+      "text": "好似從來冇分開過咁",
+      "start_seconds": 146.36,
+      "end_seconds": 149.8,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.4423
+    },
+    {
+      "line": 37,
+      "text": "原來時間會轉彎",
+      "start_seconds": 149.8,
+      "end_seconds": 152.94,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.7401
+    },
+    {
+      "line": 38,
+      "text": "帶我返去你身邊",
+      "start_seconds": 153.12,
+      "end_seconds": 156.84,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4795
+    },
+    {
+      "line": 39,
+      "text": "如果呢一刻叫緣份",
+      "start_seconds": 156.84,
+      "end_seconds": 159.9,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3379
+    },
+    {
+      "line": 40,
+      "text": "我想再信多一次真",
+      "start_seconds": 159.9,
+      "end_seconds": 164.56,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4476
+    },
+    {
+      "line": 41,
+      "text": "如果當初冇分開",
+      "start_seconds": 164.56,
+      "end_seconds": 169.02,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.3719
+    },
+    {
+      "line": 42,
+      "text": "或者唔會識珍惜",
+      "start_seconds": 169.02,
+      "end_seconds": 172.24,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.4189
+    },
+    {
+      "line": 43,
+      "text": "兜過一個四季之後",
+      "start_seconds": 172.24,
+      "end_seconds": 175.88,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.6996
+    },
+    {
+      "line": 44,
+      "text": "先學識點樣去愛",
+      "start_seconds": 175.88,
+      "end_seconds": 179.08,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.547
+    },
+    {
+      "line": 45,
+      "text": "你輕輕拖我隻手",
+      "start_seconds": 179.08,
+      "end_seconds": 182.58,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.2486
+    },
+    {
+      "line": 46,
+      "text": "我冇再問點解",
+      "start_seconds": 182.7,
+      "end_seconds": 186.02,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.442
+    },
+    {
+      "line": 47,
+      "text": "只知道呢一刻開始",
+      "start_seconds": 186.02,
+      "end_seconds": 189.12,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.5197
+    },
+    {
+      "line": 48,
+      "text": "我唔想再放開",
+      "start_seconds": 189.12,
+      "end_seconds": 195.98,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.4874
+    },
+    {
+      "line": 49,
+      "text": "春夏秋冬又一春",
+      "start_seconds": 195.98,
+      "end_seconds": 199.02,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4867
+    },
+    {
+      "line": 50,
+      "text": "今次終於冇再走散",
+      "start_seconds": 199.36,
+      "end_seconds": 203.32,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.5749
+    },
+    {
+      "line": 51,
+      "text": "人海之中再行近",
+      "start_seconds": 204.08,
+      "end_seconds": 206.74,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3297
+    },
+    {
+      "line": 52,
+      "text": "呢段路一齊去行",
+      "start_seconds": 207.08,
+      "end_seconds": 210.38,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.355
+    },
+    {
+      "line": 53,
+      "text": "原來世界再大都好",
+      "start_seconds": 210.38,
+      "end_seconds": 213.94,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.631
+    },
+    {
+      "line": 54,
+      "text": "都會帶我返嚟呢度",
+      "start_seconds": 213.94,
+      "end_seconds": 217.16,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.3785
+    },
+    {
+      "line": 55,
+      "text": "如果呢一次叫以後",
+      "start_seconds": 217.16,
+      "end_seconds": 220.5,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.4656
+    },
+    {
+      "line": 56,
+      "text": "我想同你慢慢行",
+      "start_seconds": 220.5,
+      "end_seconds": 228.54,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.4681
+    },
+    {
+      "line": 57,
+      "text": "春風吹過你同我",
+      "start_seconds": 228.54,
+      "end_seconds": 234.3,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5826
+    },
+    {
+      "line": 58,
+      "text": "笑住講返當初",
+      "start_seconds": 234.76,
+      "end_seconds": 237.76,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.2296
+    },
+    {
+      "line": 59,
+      "text": "原來兜咗一個圈",
+      "start_seconds": 238.36,
+      "end_seconds": 240.94,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.6304
+    },
+    {
+      "line": 60,
+      "text": "只為再次愛過",
+      "start_seconds": 242.08,
+      "end_seconds": 246.24,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.618
+    }
+  ],
+  "song_id": 11
+}

@@ -1,0 +1,316 @@
+{
+  "song": "继续爱",
+  "artist": "Jensen Lone",
+  "audio": "music/continue-to-love.m4a",
+  "lyrics": "data/lyrics/continue-to-love.txt",
+  "audio_duration_seconds": 168.391,
+  "engine": "stable-ts 2.19.1 / Whisper base",
+  "language": "zh",
+  "alignment_method": "forced alignment using the existing TXT with original line breaks",
+  "nonspeech_skip_seconds": 3.0,
+  "gap_padding": null,
+  "alignment_text_normalized_lines": [],
+  "status": "draft_requires_human_playback_review",
+  "review_required": true,
+  "review_note": "Forced alignment can place lyric text into instrumental sections or shift sung-line starts. Verify every line against actual playback before treating this LRC as final.",
+  "line_count": 37,
+  "lines": [
+    {
+      "line": 1,
+      "text": "夜雨轻轻落",
+      "start_seconds": 13.98,
+      "end_seconds": 17.68,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.2655
+    },
+    {
+      "line": 2,
+      "text": "街灯映海角",
+      "start_seconds": 19.0,
+      "end_seconds": 21.12,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.5031
+    },
+    {
+      "line": 3,
+      "text": "霓虹像旧梦",
+      "start_seconds": 21.12,
+      "end_seconds": 22.94,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.3593
+    },
+    {
+      "line": 4,
+      "text": "闪过这一刻",
+      "start_seconds": 22.94,
+      "end_seconds": 27.44,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.6808
+    },
+    {
+      "line": 5,
+      "text": "细路嗰阵讲过要飞",
+      "start_seconds": 27.5,
+      "end_seconds": 30.68,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.4236
+    },
+    {
+      "line": 6,
+      "text": "以为世界会等我起飞",
+      "start_seconds": 30.68,
+      "end_seconds": 34.06,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.8073
+    },
+    {
+      "line": 7,
+      "text": "城市节奏太快太急",
+      "start_seconds": 34.06,
+      "end_seconds": 37.3,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.5102
+    },
+    {
+      "line": 8,
+      "text": "理想却未曾退色",
+      "start_seconds": 37.3,
+      "end_seconds": 40.68,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5278
+    },
+    {
+      "line": 9,
+      "text": "风吹过天台",
+      "start_seconds": 40.68,
+      "end_seconds": 43.2,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.5309
+    },
+    {
+      "line": 10,
+      "text": "星光照落嚟",
+      "start_seconds": 43.26,
+      "end_seconds": 46.52,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.5113
+    },
+    {
+      "line": 11,
+      "text": "就算跌过几多次",
+      "start_seconds": 46.52,
+      "end_seconds": 49.82,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.6011
+    },
+    {
+      "line": 12,
+      "text": "仲要向前行",
+      "start_seconds": 49.82,
+      "end_seconds": 53.32,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.746
+    },
+    {
+      "line": 13,
+      "text": "我哋追逐霓虹天空",
+      "start_seconds": 53.32,
+      "end_seconds": 56.96,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.2754
+    },
+    {
+      "line": 14,
+      "text": "夜风之中唱我梦",
+      "start_seconds": 56.96,
+      "end_seconds": 60.7,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3124
+    },
+    {
+      "line": 15,
+      "text": "就算世界几多冷风",
+      "start_seconds": 60.7,
+      "end_seconds": 63.66,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.659
+    },
+    {
+      "line": 16,
+      "text": "心中火仍未冻",
+      "start_seconds": 63.66,
+      "end_seconds": 67.0,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.4855
+    },
+    {
+      "line": 17,
+      "text": "霓虹照住旧街小店",
+      "start_seconds": 67.0,
+      "end_seconds": 76.5,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.2813
+    },
+    {
+      "line": 18,
+      "text": "收音机仲播紧旧歌",
+      "start_seconds": 76.5,
+      "end_seconds": 80.02,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.2829
+    },
+    {
+      "line": 19,
+      "text": "青春有时跌跌碰碰",
+      "start_seconds": 80.02,
+      "end_seconds": 83.26,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.7235
+    },
+    {
+      "line": 20,
+      "text": "但脚步未曾停过",
+      "start_seconds": 83.26,
+      "end_seconds": 85.88,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.2752
+    },
+    {
+      "line": 21,
+      "text": "灯火满长街",
+      "start_seconds": 85.88,
+      "end_seconds": 89.24,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.3399
+    },
+    {
+      "line": 22,
+      "text": "心声未曾改",
+      "start_seconds": 89.24,
+      "end_seconds": 92.68,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.421
+    },
+    {
+      "line": 23,
+      "text": "就算天边乌云再来",
+      "start_seconds": 92.68,
+      "end_seconds": 96.88,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.4908
+    },
+    {
+      "line": 24,
+      "text": "仍然继续爱",
+      "start_seconds": 96.88,
+      "end_seconds": 99.96,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.5933
+    },
+    {
+      "line": 25,
+      "text": "我哋追逐霓虹天空",
+      "start_seconds": 99.96,
+      "end_seconds": 106.34,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.2566
+    },
+    {
+      "line": 26,
+      "text": "夜风之中唱我梦",
+      "start_seconds": 106.34,
+      "end_seconds": 110.06,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3065
+    },
+    {
+      "line": 27,
+      "text": "就算世界几多冷风",
+      "start_seconds": 110.06,
+      "end_seconds": 113.06,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5718
+    },
+    {
+      "line": 28,
+      "text": "心中火仍未冻",
+      "start_seconds": 113.06,
+      "end_seconds": 117.9,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.4829
+    },
+    {
+      "line": 29,
+      "text": "若有一日星光散落",
+      "start_seconds": 117.9,
+      "end_seconds": 122.38,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4484
+    },
+    {
+      "line": 30,
+      "text": "城市仍然闪烁",
+      "start_seconds": 122.38,
+      "end_seconds": 125.56,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.3235
+    },
+    {
+      "line": 31,
+      "text": "只要歌声仲响起",
+      "start_seconds": 125.56,
+      "end_seconds": 127.82,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4608
+    },
+    {
+      "line": 32,
+      "text": "希望未曾落",
+      "start_seconds": 127.82,
+      "end_seconds": 129.68,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.3367
+    },
+    {
+      "line": 33,
+      "text": "我哋追逐霓虹天空",
+      "start_seconds": 130.12,
+      "end_seconds": 134.92,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.3805
+    },
+    {
+      "line": 34,
+      "text": "自由写进晚风",
+      "start_seconds": 134.92,
+      "end_seconds": 138.9,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.2547
+    },
+    {
+      "line": 35,
+      "text": "若你听见这首歌",
+      "start_seconds": 138.9,
+      "end_seconds": 141.74,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5418
+    },
+    {
+      "line": 36,
+      "text": "同我继续做梦",
+      "start_seconds": 141.74,
+      "end_seconds": 148.1,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.4269
+    },
+    {
+      "line": 37,
+      "text": "霓虹照亮天空",
+      "start_seconds": 148.1,
+      "end_seconds": 154.22,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.6388
+    }
+  ],
+  "song_id": 14
+}

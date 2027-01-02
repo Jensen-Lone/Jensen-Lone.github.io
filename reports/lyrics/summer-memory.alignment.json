@@ -1,0 +1,284 @@
+{
+  "song": "サマー・メモリー",
+  "artist": "Jensen Lone",
+  "audio": "music/summer-memory.m4a",
+  "lyrics": "data/lyrics/summer-memory.txt",
+  "audio_duration_seconds": 170.295,
+  "engine": "stable-ts 2.19.1 / Whisper base",
+  "language": "ja",
+  "alignment_method": "forced alignment using the existing TXT with original line breaks",
+  "nonspeech_skip_seconds": 3.0,
+  "gap_padding": null,
+  "alignment_text_normalized_lines": [],
+  "status": "draft_requires_human_playback_review",
+  "review_required": true,
+  "review_note": "Forced alignment can place lyric text into instrumental sections or shift sung-line starts. Verify every line against actual playback before treating this LRC as final.",
+  "line_count": 33,
+  "lines": [
+    {
+      "line": 1,
+      "text": "夕焼け　バス停で",
+      "start_seconds": 14.06,
+      "end_seconds": 16.8,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5446
+    },
+    {
+      "line": 2,
+      "text": "風がシャツを揺らした",
+      "start_seconds": 16.8,
+      "end_seconds": 19.76,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.7601
+    },
+    {
+      "line": 3,
+      "text": "君の横顔だけ",
+      "start_seconds": 19.76,
+      "end_seconds": 22.78,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.7882
+    },
+    {
+      "line": 4,
+      "text": "なぜか見れなかった",
+      "start_seconds": 22.78,
+      "end_seconds": 25.74,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.6366
+    },
+    {
+      "line": 5,
+      "text": "ラジオから流れる",
+      "start_seconds": 25.74,
+      "end_seconds": 28.44,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.6689
+    },
+    {
+      "line": 6,
+      "text": "少し古いラブソング",
+      "start_seconds": 28.44,
+      "end_seconds": 31.82,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.5156
+    },
+    {
+      "line": 7,
+      "text": "胸の奥でそっと",
+      "start_seconds": 31.82,
+      "end_seconds": 34.98,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.7754
+    },
+    {
+      "line": 8,
+      "text": "リズムが跳ねたの",
+      "start_seconds": 34.98,
+      "end_seconds": 36.94,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.7508
+    },
+    {
+      "line": 9,
+      "text": "好きって言えないまま",
+      "start_seconds": 36.94,
+      "end_seconds": 42.14,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.674
+    },
+    {
+      "line": 10,
+      "text": "夏がまた過ぎてく",
+      "start_seconds": 42.14,
+      "end_seconds": 45.1,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.7005
+    },
+    {
+      "line": 11,
+      "text": "君の名前　心で",
+      "start_seconds": 45.1,
+      "end_seconds": 48.1,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.7307
+    },
+    {
+      "line": 12,
+      "text": "何度も呼んでた",
+      "start_seconds": 48.1,
+      "end_seconds": 50.84,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.7673
+    },
+    {
+      "line": 13,
+      "text": "アイスが溶けるほど",
+      "start_seconds": 50.84,
+      "end_seconds": 53.88,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.64
+    },
+    {
+      "line": 14,
+      "text": "時間はゆっくりで",
+      "start_seconds": 53.88,
+      "end_seconds": 57.32,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.6981
+    },
+    {
+      "line": 15,
+      "text": "他愛ないその笑顔",
+      "start_seconds": 57.32,
+      "end_seconds": 59.96,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.2388
+    },
+    {
+      "line": 16,
+      "text": "ずっと覚えてる",
+      "start_seconds": 59.96,
+      "end_seconds": 76.08,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.534
+    },
+    {
+      "line": 17,
+      "text": "帰り道　影二つ",
+      "start_seconds": 76.08,
+      "end_seconds": 78.3,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.3377
+    },
+    {
+      "line": 18,
+      "text": "少し近づいて",
+      "start_seconds": 78.3,
+      "end_seconds": 81.24,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.8287
+    },
+    {
+      "line": 19,
+      "text": "言葉より先に",
+      "start_seconds": 81.24,
+      "end_seconds": 83.82,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.6977
+    },
+    {
+      "line": 20,
+      "text": "鼓動が騒いだ",
+      "start_seconds": 84.02,
+      "end_seconds": 89.78,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.4792
+    },
+    {
+      "line": 21,
+      "text": "好きって言えないまま",
+      "start_seconds": 89.78,
+      "end_seconds": 93.12,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.5978
+    },
+    {
+      "line": 22,
+      "text": "夜風に連れられて",
+      "start_seconds": 93.12,
+      "end_seconds": 96.3,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5218
+    },
+    {
+      "line": 23,
+      "text": "街のネオンに",
+      "start_seconds": 96.3,
+      "end_seconds": 98.04,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.5952
+    },
+    {
+      "line": 24,
+      "text": "夢を預けた",
+      "start_seconds": 98.04,
+      "end_seconds": 101.56,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.6401
+    },
+    {
+      "line": 25,
+      "text": "もしも　あの夏に",
+      "start_seconds": 101.56,
+      "end_seconds": 104.94,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3277
+    },
+    {
+      "line": 26,
+      "text": "少し勇気があれば",
+      "start_seconds": 104.94,
+      "end_seconds": 108.18,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.8215
+    },
+    {
+      "line": 27,
+      "text": "違う景色を",
+      "start_seconds": 108.18,
+      "end_seconds": 111.04,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.7853
+    },
+    {
+      "line": 28,
+      "text": "見てたのかな",
+      "start_seconds": 111.04,
+      "end_seconds": 114.9,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.7527
+    },
+    {
+      "line": 29,
+      "text": "好きって言えないまま",
+      "start_seconds": 125.68,
+      "end_seconds": 129.0,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.7003
+    },
+    {
+      "line": 30,
+      "text": "今も胸の奥で",
+      "start_seconds": 129.0,
+      "end_seconds": 132.14,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.853
+    },
+    {
+      "line": 31,
+      "text": "色褪せない",
+      "start_seconds": 132.14,
+      "end_seconds": 134.12,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.7236
+    },
+    {
+      "line": 32,
+      "text": "サマー・メモリー",
+      "start_seconds": 134.12,
+      "end_seconds": 139.66,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.5109
+    },
+    {
+      "line": 33,
+      "text": "ラジオはまだ鳴ってる",
+      "start_seconds": 139.66,
+      "end_seconds": 143.26,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5718
+    }
+  ],
+  "song_id": 22
+}
