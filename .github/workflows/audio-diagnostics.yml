@@ -15,10 +15,10 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  diagnose-first-track:
-    name: Diagnose first track only (read-only)
+  diagnose-audio:
+    name: Inspect all tracks and test first-track delivery
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - name: Check out main
         uses: actions/checkout@v4
@@ -28,18 +28,72 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y ffmpeg curl
 
-      - name: Inspect first playlist track
+      - name: Probe all playlist audio files (read-only)
         shell: bash
         run: |
+          mkdir -p diagnostic-report
+          python3 - <<'PY'
+          import json, pathlib, subprocess
+          playlist = json.loads(pathlib.Path("data/playlist.json").read_text(encoding="utf-8"))
+          songs = playlist["songs"]
+          results = []
+          for song in songs:
+              rel = song["src"].removeprefix("./")
+              path = pathlib.Path(rel)
+              item = {"id": song.get("id"), "title": song.get("title"), "path": rel, "exists": path.is_file()}
+              if path.is_file():
+                  item["file_size_bytes"] = path.stat().st_size
+                  probe = subprocess.run([
+                      "ffprobe", "-v", "error", "-show_entries",
+                      "format=format_name,duration,size,bit_rate:stream=index,codec_type,codec_name,profile,sample_rate,channels,channel_layout,bit_rate",
+                      "-of", "json", str(path)
+                  ], capture_output=True, text=True)
+                  item["ffprobe_exit_code"] = probe.returncode
+                  if probe.returncode == 0:
+                      try:
+                          item["probe"] = json.loads(probe.stdout)
+                      except json.JSONDecodeError as exc:
+                          item["probe_error"] = str(exc)
+                  else:
+                      item["probe_error"] = probe.stderr.strip()
+              results.append(item)
+          pathlib.Path("diagnostic-report/ffprobe-all.json").write_text(
+              json.dumps(results, ensure_ascii=False, indent=2), encoding="utf-8"
+          )
+          codecs, rates, channels, errors = set(), set(), set(), []
+          for item in results:
+              if not item["exists"] or item.get("ffprobe_exit_code") != 0:
+                  errors.append(item["title"] + ": " + item.get("probe_error", "file missing or ffprobe failed"))
+                  continue
+              for stream in item.get("probe", {}).get("streams", []):
+                  codecs.add(stream.get("codec_name", "unknown"))
+                  rates.add(stream.get("sample_rate", "unknown"))
+                  channels.add(str(stream.get("channels", "unknown")))
+          summary = [
+              "# Playlist audio metadata scan",
+              "",
+              f"- Playlist entries: {len(songs)}",
+              f"- Files present: {sum(bool(x['exists']) for x in results)}",
+              f"- FFprobe successes: {sum(x.get('ffprobe_exit_code') == 0 for x in results)}",
+              f"- FFprobe/file errors: {len(errors)}",
+              f"- Audio codecs: {', '.join(sorted(codecs)) or 'none'}",
+              f"- Sample rates: {', '.join(sorted(rates)) or 'none'}",
+              f"- Channel counts: {', '.join(sorted(channels)) or 'none'}",
+              "",
+              "## Exceptions",
+              *([f"- {x}" for x in errors] or ["- None"]),
+          ]
+          pathlib.Path("diagnostic-report/metadata-summary.md").write_text("\n".join(summary) + "\n", encoding="utf-8")
+          print("\n".join(summary))
+          if len(songs) != 62:
+              raise SystemExit(f"Expected 62 playlist entries, found {len(songs)}")
+          if errors:
+              raise SystemExit(f"{len(errors)} audio files failed metadata inspection")
+          PY
           AUDIO_PATH=$(python3 -c 'import json; print(json.load(open("data/playlist.json", encoding="utf-8"))["songs"][0]["src"].removeprefix("./"))')
           AUDIO_TITLE=$(python3 -c 'import json; print(json.load(open("data/playlist.json", encoding="utf-8"))["songs"][0]["title"])')
           echo "AUDIO_PATH=$AUDIO_PATH" >> "$GITHUB_ENV"
           echo "AUDIO_TITLE=$AUDIO_TITLE" >> "$GITHUB_ENV"
-          mkdir -p diagnostic-report
-          echo "Track: $AUDIO_TITLE ($AUDIO_PATH)" | tee diagnostic-report/track.txt
-          echo "Repository file size: $(wc -c < "$AUDIO_PATH") bytes" | tee -a diagnostic-report/track.txt
-          ffprobe -v error -show_entries format=format_name,duration,size,bit_rate:stream=index,codec_type,codec_name,profile,sample_rate,channels,channel_layout,bit_rate -of json "$AUDIO_PATH" > diagnostic-report/ffprobe.json
-          cat diagnostic-report/ffprobe.json
 
       - name: Test HTTP byte-range delivery from Pages and raw GitHub
         shell: bash
@@ -81,13 +135,13 @@ jobs:
                 echo "Saved bytes: $(wc -c < "diagnostic-report/${HOST}_${SAFE}.bin" 2>/dev/null || echo 0)"
               done
             done
-          } | tee diagnostic-report/summary.md
+          } | tee diagnostic-report/range-summary.md
 
       - name: Upload diagnostic report
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: first-track-audio-diagnostics
+          name: playlist-audio-diagnostics
           path: diagnostic-report/
           if-no-files-found: error
           retention-days: 14
