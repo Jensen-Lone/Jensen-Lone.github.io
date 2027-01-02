@@ -10,11 +10,20 @@ from types import SimpleNamespace
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from tools.align_lyrics import build_lrc, format_lrc_timestamp, read_lyric_lines
+from tools.align_lyrics import alignment_options, build_lrc, format_lrc_timestamp, read_lyric_lines
 from tools.align_playlist import language_for_genre
 
 
 class LrcAlignmentTests(unittest.TestCase):
+    def test_chinese_alignment_disables_default_gap_padding(self):
+        options = alignment_options("zh")
+        self.assertIsNone(options["gap_padding"])
+        self.assertTrue(options["original_split"])
+        self.assertEqual(options["nonspeech_skip"], 3.0)
+
+    def test_non_chinese_alignment_keeps_default_gap_padding(self):
+        self.assertNotIn("gap_padding", alignment_options("ja"))
+
     def test_lrc_metadata_uses_song_and_language_arguments(self):
         lines = ["第一句"]
         segments = [SimpleNamespace(start=1.0, end=2.0, words=[])]

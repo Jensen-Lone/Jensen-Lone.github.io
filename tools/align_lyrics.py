@@ -112,6 +112,22 @@ def probe_duration(audio_path: Path) -> float:
         raise RuntimeError("ffprobe did not return a valid audio duration") from error
 
 
+
+def alignment_options(language: str) -> dict:
+    options = {
+        "language": language,
+        "original_split": True,
+        "nonspeech_skip": 3.0,
+        "suppress_silence": True,
+        "verbose": False,
+    }
+    # stable-ts maintainers note that default gap padding can hurt Chinese alignment.
+    # Keep the original TXT line splits, but remove the extra padding for Chinese.
+    if language == "zh":
+        options["gap_padding"] = None
+    return options
+
+
 def align_with_model(model, audio_path: Path, lyric_path: Path, language: str, title: str, artist: str):
     try:
         import stable_whisper
@@ -126,11 +142,7 @@ def align_with_model(model, audio_path: Path, lyric_path: Path, language: str, t
     result = model.align(
         str(audio_path),
         "\n".join(lines),
-        language=language,
-        original_split=True,
-        nonspeech_skip=3.0,
-        suppress_silence=True,
-        verbose=False,
+        **alignment_options(language),
     )
     if result is None:
         raise RuntimeError("stable-ts returned no alignment result")
@@ -145,6 +157,7 @@ def align_with_model(model, audio_path: Path, lyric_path: Path, language: str, t
         "language": language,
         "alignment_method": "forced alignment using the existing TXT with original line breaks",
         "nonspeech_skip_seconds": 3.0,
+        "gap_padding": None if language == "zh" else " ...",
         "status": "draft_requires_human_playback_review",
         "review_required": True,
         "review_note": (
