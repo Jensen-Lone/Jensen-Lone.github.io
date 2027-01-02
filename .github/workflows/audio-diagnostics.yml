@@ -29,33 +29,25 @@ jobs:
           sudo apt-get install -y ffmpeg curl
 
       - name: Inspect first playlist track
-        id: track
         shell: bash
         run: |
-          python3 - <<'PY' >> "$GITHUB_OUTPUT"
-          import json
-          from pathlib import PurePosixPath
-          with open("data/playlist.json", encoding="utf-8") as f:
-              songs = json.load(f)["songs"]
-          song = songs[0]
-          path = str(PurePosixPath(song["src"].removeprefix("./")))
-          print(f"title={song['title']}")
-          print(f"src={path}")
-          print(f"size=$(wc -c < \"{path}\")")
-          PY
+          AUDIO_PATH=$(python3 -c 'import json; print(json.load(open("data/playlist.json", encoding="utf-8"))["songs"][0]["src"].removeprefix("./"))')
+          AUDIO_TITLE=$(python3 -c 'import json; print(json.load(open("data/playlist.json", encoding="utf-8"))["songs"][0]["title"])')
+          echo "AUDIO_PATH=$AUDIO_PATH" >> "$GITHUB_ENV"
+          echo "AUDIO_TITLE=$AUDIO_TITLE" >> "$GITHUB_ENV"
           mkdir -p diagnostic-report
-          ffprobe -v error -show_entries format=format_name,duration,size,bit_rate:stream=index,codec_type,codec_name,profile,sample_rate,channels,channel_layout,bit_rate -of json "${{ steps.track.outputs.src }}" > diagnostic-report/ffprobe.json
+          echo "Track: $AUDIO_TITLE ($AUDIO_PATH)" | tee diagnostic-report/track.txt
+          echo "Repository file size: $(wc -c < "$AUDIO_PATH") bytes" | tee -a diagnostic-report/track.txt
+          ffprobe -v error -show_entries format=format_name,duration,size,bit_rate:stream=index,codec_type,codec_name,profile,sample_rate,channels,channel_layout,bit_rate -of json "$AUDIO_PATH" > diagnostic-report/ffprobe.json
           cat diagnostic-report/ffprobe.json
 
       - name: Test HTTP byte-range delivery from Pages and raw GitHub
-        env:
-          AUDIO_PATH: ${{ steps.track.outputs.src }}
         shell: bash
         run: |
           set -u
-          FILE="${AUDIO_PATH#./}"
-          PAGES_URL="https://jensen-lone.github.io/${FILE}"
-          RAW_URL="https://raw.githubusercontent.com/Jensen-Lone/Jensen-Lone.github.io/main/${FILE}"
+          FILE="$AUDIO_PATH"
+          PAGES_URL="https://jensen-lone.github.io/$FILE"
+          RAW_URL="https://raw.githubusercontent.com/Jensen-Lone/Jensen-Lone.github.io/main/$FILE"
           SIZE=$(wc -c < "$FILE")
           MID_START=$((SIZE / 2))
           MID_END=$((MID_START + 1023))
@@ -66,6 +58,7 @@ jobs:
           {
             echo "# First-track audio delivery diagnostics"
             echo
+            echo "- Track: $AUDIO_TITLE"
             echo "- File: $FILE"
             echo "- Local repository size: $SIZE bytes"
             echo "- Test date (UTC): $(date -u +%FT%TZ)"
