@@ -10,6 +10,7 @@ from __future__ import annotations
 import argparse
 import json
 import math
+import re
 import shutil
 import subprocess
 import sys
@@ -113,6 +114,21 @@ def probe_duration(audio_path: Path) -> float:
 
 
 
+
+def normalize_alignment_lines(lines: list[str], language: str) -> tuple[list[str], list[int]]:
+    """Normalize syllable separators for alignment without changing displayed lyrics."""
+    if language != "ja":
+        return list(lines), []
+
+    normalized = []
+    changed_lines = []
+    for index, line in enumerate(lines, start=1):
+        candidate = re.sub(r"\s*[—–−]\s*", "", line)
+        if candidate != line:
+            changed_lines.append(index)
+        normalized.append(candidate)
+    return normalized, changed_lines
+
 def alignment_options(language: str) -> dict:
     options = {
         "language": language,
@@ -138,10 +154,13 @@ def align_with_model(model, audio_path: Path, lyric_path: Path, language: str, t
 
     lines = read_lyric_lines(lyric_path)
     duration = probe_duration(audio_path)
+    alignment_lines, normalized_line_numbers = normalize_alignment_lines(lines, language)
+    if normalized_line_numbers:
+        print(f"Normalized spaced Japanese syllable separators on lyric lines: {normalized_line_numbers}", flush=True)
     print(f"Aligning {len(lines)} lyric lines against {duration:.2f}s of audio: {title}", flush=True)
     result = model.align(
         str(audio_path),
-        "\n".join(lines),
+        "\n".join(alignment_lines),
         **alignment_options(language),
     )
     if result is None:
@@ -171,6 +190,7 @@ def align_with_model(model, audio_path: Path, lyric_path: Path, language: str, t
         "alignment_method": "forced alignment using the existing TXT with original line breaks",
         "nonspeech_skip_seconds": 3.0,
         "gap_padding": None if language in {"zh", "ja"} else " ...",
+        "alignment_text_normalized_lines": normalized_line_numbers,
         "status": "draft_requires_human_playback_review",
         "review_required": True,
         "review_note": (

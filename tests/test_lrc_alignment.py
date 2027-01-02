@@ -10,11 +10,24 @@ from types import SimpleNamespace
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from tools.align_lyrics import alignment_options, build_lrc, format_lrc_timestamp, read_lyric_lines
+from tools.align_lyrics import alignment_options, build_lrc, format_lrc_timestamp, normalize_alignment_lines, read_lyric_lines
 from tools.align_playlist import language_for_genre
 
 
 class LrcAlignmentTests(unittest.TestCase):
+    def test_japanese_spaced_syllables_are_normalized_only_for_alignment(self):
+        source = ["ワ — ル — ツ", "普通の歌詞", "イマ — 今"]
+        normalized, changed = normalize_alignment_lines(source, "ja")
+        self.assertEqual(normalized, ["ワルツ", "普通の歌詞", "イマ今"])
+        self.assertEqual(changed, [1, 3])
+        self.assertEqual(source[0], "ワ — ル — ツ")
+
+    def test_non_japanese_alignment_text_is_preserved(self):
+        source = ["word — word"]
+        normalized, changed = normalize_alignment_lines(source, "en")
+        self.assertEqual(normalized, source)
+        self.assertEqual(changed, [])
+
     def test_chinese_alignment_disables_default_gap_padding(self):
         options = alignment_options("zh")
         self.assertIsNone(options["gap_padding"])
