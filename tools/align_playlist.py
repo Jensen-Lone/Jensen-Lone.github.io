@@ -69,6 +69,8 @@ def main() -> int:
     songs = playlist.get("songs", [])
     pending = []
     for song in songs:
+        if song["id"] in MANUAL_REVIEW_SONGS:
+            continue
         audio = Path(song["src"].removeprefix("./"))
         lyrics = Path(song["lyric"].removeprefix("./"))
         output = (
