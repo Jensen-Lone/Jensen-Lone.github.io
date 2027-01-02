@@ -7,5 +7,5 @@
   "engine": "stable-ts 2.19.1 / Whisper base",
   "status": "alignment_failed",
   "review_required": true,
-  "error": "Unaligned lyric lines (2/87): 32: — | 41: —"
+  "error": "Unaligned lyric lines (1/79): 48: 唔放"
 }
