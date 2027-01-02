@@ -10,7 +10,7 @@ from types import SimpleNamespace
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from tools.align_lyrics import alignment_options, build_lrc, format_lrc_timestamp, normalize_alignment_lines, read_lyric_lines
+from tools.align_lyrics import alignment_options, build_lrc, filter_separator_only_lines, format_lrc_timestamp, normalize_alignment_lines, read_lyric_lines
 from tools.align_playlist import MANUAL_REVIEW_SONGS, language_for_genre
 
 
@@ -21,6 +21,13 @@ class LrcAlignmentTests(unittest.TestCase):
         self.assertEqual(normalized, ["ワルツ", "普通の歌詞", "イマ今"])
         self.assertEqual(changed, [1, 3])
         self.assertEqual(source[0], "ワ — ル — ツ")
+
+    def test_standalone_dash_separator_lines_are_excluded(self):
+        source = ["第一句", "—", "第二句", "–", "-", "第三句"]
+        filtered, omitted = filter_separator_only_lines(source)
+        self.assertEqual(filtered, ["第一句", "第二句", "第三句"])
+        self.assertEqual(omitted, [2, 4, 5])
+        self.assertEqual(source[1], "—")
 
     def test_non_japanese_alignment_text_is_preserved(self):
         source = ["word — word"]

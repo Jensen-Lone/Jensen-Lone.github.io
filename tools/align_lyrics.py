@@ -129,6 +129,18 @@ def normalize_alignment_lines(lines: list[str], language: str) -> tuple[list[str
         normalized.append(candidate)
     return normalized, changed_lines
 
+
+def filter_separator_only_lines(lines: list[str]) -> tuple[list[str], list[int]]:
+    """Remove standalone dash markers that are stanza separators, not sung lyrics."""
+    filtered = []
+    omitted_line_numbers = []
+    for index, line in enumerate(lines, start=1):
+        if re.fullmatch(r"\s*[—–−-]+\s*", line):
+            omitted_line_numbers.append(index)
+        else:
+            filtered.append(line)
+    return filtered, omitted_line_numbers
+
 def alignment_options(language: str) -> dict:
     options = {
         "language": language,
@@ -155,9 +167,21 @@ def align_with_model(model, audio_path: Path, lyric_path: Path, language: str, t
     lines = read_lyric_lines(lyric_path)
     duration = probe_duration(audio_path)
     alignment_lines, normalized_line_numbers = normalize_alignment_lines(lines, language)
+    display_lines, omitted_line_numbers = filter_separator_only_lines(lines)
+    alignment_lines, _ = filter_separator_only_lines(alignment_lines)
     if normalized_line_numbers:
         print(f"Normalized spaced Japanese syllable separators on lyric lines: {normalized_line_numbers}", flush=True)
-    print(f"Aligning {len(lines)} lyric lines against {duration:.2f}s of audio: {title}", flush=True)
+    if omitted_line_numbers:
+        print(f"Excluded standalone separator lines from synced lyrics: {omitted_line_numbers}", flush=True)
+    print(
+        f"Aligning {len(display_lines)} lyric lines (from {len(lines)} source lines) "
+        f"against {duration:.2f}s of audio: {title}",
+        flush=True,
+    )
+    source_line_numbers = [
+        index for index, line in enumerate(lines, start=1)
+        if index not in set(omitted_line_numbers)
+    ]
     result = model.align(
         str(audio_path),
         "\n".join(alignment_lines),
@@ -171,13 +195,14 @@ def align_with_model(model, audio_path: Path, lyric_path: Path, language: str, t
         end = float(getattr(segment, "end"))
         if end <= start:
             text = str(getattr(segment, "text", "")).strip()
-            failed_segments.append(f"{index}: {text}")
+            source_index = source_line_numbers[index - 1]
+            failed_segments.append(f"{source_index}: {text}")
     if failed_segments:
         details = " | ".join(failed_segments[:20])
         raise ValueError(
             f"Unaligned lyric lines ({len(failed_segments)}/{len(result.segments)}): {details}"
         )
-    lrc_content, report_lines = build_lrc(lines, result.segments, duration, title, artist, language)
+    lrc_content, report_lines = build_lrc(display_lines, result.segments, duration, title, artist, language)
     return lrc_content, {
         "song": title,
         "artist": artist,
@@ -190,6 +215,8 @@ def align_with_model(model, audio_path: Path, lyric_path: Path, language: str, t
         "nonspeech_skip_seconds": 3.0,
         "gap_padding": None if language in {"zh", "ja"} else " ...",
         "alignment_text_normalized_lines": normalized_line_numbers,
+        "omitted_separator_line_numbers": omitted_line_numbers,
+        "source_line_count": len(lines),
         "status": "draft_requires_human_playback_review",
         "review_required": True,
         "review_note": (
