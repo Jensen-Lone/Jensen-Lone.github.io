@@ -16,6 +16,18 @@ except ModuleNotFoundError:
 
 
 MANUAL_REVIEW_SONGS = {
+    24: {
+        "reason": (
+            "Forced alignment could not place three consecutive mixed-language lines "
+            "(English/Japanese) in the supplied audio. Verify the lyric/audio match and "
+            "review those lines manually; no timestamps were fabricated."
+        ),
+        "failed_lines": [
+            {"line": 26, "text": "I’ll leave my song with you"},
+            {"line": 27, "text": "このメロディーが"},
+            {"line": 28, "text": "Guide you through"},
+        ],
+    },
     38: {
         "reason": (
             "The previous alignment reached the end of the 261.921s audio with "

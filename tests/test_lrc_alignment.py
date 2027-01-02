@@ -52,6 +52,11 @@ class LrcAlignmentTests(unittest.TestCase):
         self.assertEqual([item["line"] for item in details["failed_lines"]], [57, 58, 59])
         self.assertIn("261.921s audio", details["reason"])
 
+    def test_mixed_language_failure_is_isolated_for_manual_review(self):
+        details = MANUAL_REVIEW_SONGS[24]
+        self.assertEqual([item["line"] for item in details["failed_lines"]], [26, 27, 28])
+        self.assertIn("mixed-language", details["reason"])
+
     def test_playlist_genres_map_to_supported_whisper_languages(self):
         self.assertEqual(language_for_genre("Cantonpop"), "zh")
         self.assertEqual(language_for_genre("古风"), "zh")
