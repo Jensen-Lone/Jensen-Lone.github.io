@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from tools.align_lyrics import alignment_options, build_lrc, format_lrc_timestamp, normalize_alignment_lines, read_lyric_lines
-from tools.align_playlist import language_for_genre
+from tools.align_playlist import MANUAL_REVIEW_SONGS, language_for_genre
 
 
 class LrcAlignmentTests(unittest.TestCase):
@@ -46,6 +46,11 @@ class LrcAlignmentTests(unittest.TestCase):
         lrc, _ = build_lrc(lines, segments, 5.0, "測試歌曲", "Jensen Lone", "ja")
         self.assertIn("[ti:測試歌曲]", lrc)
         self.assertIn("[la:ja]", lrc)
+
+    def test_known_audio_lyric_mismatch_is_marked_for_manual_review(self):
+        details = MANUAL_REVIEW_SONGS[38]
+        self.assertEqual([item["line"] for item in details["failed_lines"]], [57, 58, 59])
+        self.assertIn("261.921s audio", details["reason"])
 
     def test_playlist_genres_map_to_supported_whisper_languages(self):
         self.assertEqual(language_for_genre("Cantonpop"), "zh")

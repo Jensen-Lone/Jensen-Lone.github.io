@@ -77,8 +77,8 @@ jobs:
         if: github.event_name == 'push' && contains(github.event.head_commit.message, '[align-all-songs]')
         run: python tools/align_playlist.py --playlist data/playlist.json --model base
 
-      - name: Commit generated playlist LRC drafts
-        if: github.event_name == 'push' && contains(github.event.head_commit.message, '[align-all-songs]')
+      - name: Commit completed LRC drafts and diagnostics
+        if: always() && github.event_name == 'push' && contains(github.event.head_commit.message, '[align-all-songs]')
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

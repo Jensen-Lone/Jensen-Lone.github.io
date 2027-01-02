@@ -173,10 +173,9 @@ def align_with_model(model, audio_path: Path, lyric_path: Path, language: str, t
             text = str(getattr(segment, "text", "")).strip()
             failed_segments.append(f"{index}: {text}")
     if failed_segments:
-        print(
-            f"Unaligned lyric lines ({len(failed_segments)}/{len(result.segments)}): "
-            + " | ".join(failed_segments[:20]),
-            flush=True,
+        details = " | ".join(failed_segments[:20])
+        raise ValueError(
+            f"Unaligned lyric lines ({len(failed_segments)}/{len(result.segments)}): {details}"
         )
     lrc_content, report_lines = build_lrc(lines, result.segments, duration, title, artist, language)
     return lrc_content, {

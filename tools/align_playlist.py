@@ -15,6 +15,22 @@ except ModuleNotFoundError:
     from align_lyrics import align_with_model
 
 
+MANUAL_REVIEW_SONGS = {
+    38: {
+        "reason": (
+            "The previous alignment reached the end of the 261.921s audio with "
+            "36 words still unaligned; final lyric lines 57-59 had zero-duration timestamps. "
+            "Verify whether the TXT contains an outro absent from this audio file."
+        ),
+        "failed_lines": [
+            {"line": 57, "text": "前は恥ずかしかったけど、今は告白するの"},
+            {"line": 58, "text": "あなたと見る夢は、ほかの何よりリアル"},
+            {"line": 59, "text": "魔法…魔法…"},
+        ],
+    }
+}
+
+
 LANGUAGE_BY_GENRE = {
     "Cantonpop": "zh",
     "古风": "zh",
@@ -68,8 +84,40 @@ def main() -> int:
             )
         pending.append((song, audio, lyrics, output, language_for_genre(song["genre"])))
 
+    skipped_for_review = 0
+    for song in songs:
+        details = MANUAL_REVIEW_SONGS.get(song["id"])
+        if not details:
+            continue
+        output = Path(song["lyricSync"].removeprefix("./"))
+        report_path = report_path_for(output, args.reports_dir)
+        report_path.parent.mkdir(parents=True, exist_ok=True)
+        report_path.write_text(
+            json.dumps({
+                "song_id": song["id"],
+                "song": song["title"],
+                "artist": song["artist"],
+                "audio": song["src"],
+                "lyrics": song["lyric"],
+                "engine": "stable-ts 2.19.1 / Whisper base",
+                "status": "needs_manual_source_review",
+                "review_required": True,
+                "reason": details["reason"],
+                "failed_lines": details["failed_lines"],
+            }, ensure_ascii=False, indent=2) + "\n",
+            encoding="utf-8",
+            newline="\n",
+        )
+        skipped_for_review += 1
+        print(
+            f"MANUAL REVIEW SKIP id={song['id']} title={song['title']}: "
+            "no timestamps will be fabricated",
+            flush=True,
+        )
+
     print(
-        f"Playlist songs: {len(songs)}; pending alignments: {len(pending)}",
+        f"Playlist songs: {len(songs)}; pending alignments: {len(pending)}; "
+        f"manual-review exceptions: {skipped_for_review}",
         flush=True,
     )
     if not pending:
@@ -100,6 +148,23 @@ def main() -> int:
                 newline="\n",
             )
         except Exception as error:
+            report_path = report_path_for(output, args.reports_dir)
+            report_path.parent.mkdir(parents=True, exist_ok=True)
+            report_path.write_text(
+                json.dumps({
+                    "song_id": song["id"],
+                    "song": song["title"],
+                    "artist": song["artist"],
+                    "audio": str(audio),
+                    "lyrics": str(lyrics),
+                    "engine": "stable-ts 2.19.1 / Whisper base",
+                    "status": "alignment_failed",
+                    "review_required": True,
+                    "error": str(error),
+                }, ensure_ascii=False, indent=2) + "\n",
+                encoding="utf-8",
+                newline="\n",
+            )
             print(
                 f"FATAL alignment failure at song {song.get('id')} "
                 f"({song.get('title')}): {error}",
@@ -115,8 +180,9 @@ def main() -> int:
         )
 
     print(
-        f"SUCCESS: generated {len(pending)} LRC drafts. "
-        "All reports remain draft_requires_human_playback_review.",
+        f"SUCCESS: generated {len(pending)} LRC drafts; "
+        f"{skipped_for_review} song(s) remain marked for manual source review. "
+        "Generated alignment reports remain draft_requires_human_playback_review.",
         flush=True,
     )
     return 0
