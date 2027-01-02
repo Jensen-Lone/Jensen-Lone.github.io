@@ -1,0 +1,244 @@
+{
+  "song": "天命战神",
+  "artist": "Jensen Lone",
+  "audio": "music/god-of-destiny.m4a",
+  "lyrics": "data/lyrics/god-of-destiny.txt",
+  "audio_duration_seconds": 183.809,
+  "engine": "stable-ts 2.19.1 / Whisper base",
+  "language": "zh",
+  "alignment_method": "forced alignment using the existing TXT with original line breaks",
+  "nonspeech_skip_seconds": 3.0,
+  "gap_padding": null,
+  "alignment_text_normalized_lines": [],
+  "status": "draft_requires_human_playback_review",
+  "review_required": true,
+  "review_note": "Forced alignment can place lyric text into instrumental sections or shift sung-line starts. Verify every line against actual playback before treating this LRC as final.",
+  "line_count": 28,
+  "lines": [
+    {
+      "line": 1,
+      "text": "苍天既死黄天立",
+      "start_seconds": 13.7,
+      "end_seconds": 16.36,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4298
+    },
+    {
+      "line": 2,
+      "text": "甲子轮回天下吉",
+      "start_seconds": 16.36,
+      "end_seconds": 18.52,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.6291
+    },
+    {
+      "line": 3,
+      "text": "星裂长夜开古今",
+      "start_seconds": 18.52,
+      "end_seconds": 23.28,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3407
+    },
+    {
+      "line": 4,
+      "text": "铁骑踏破万山云",
+      "start_seconds": 23.28,
+      "end_seconds": 27.66,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3927
+    },
+    {
+      "line": 5,
+      "text": "异世孤身临洪武",
+      "start_seconds": 27.66,
+      "end_seconds": 29.92,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3829
+    },
+    {
+      "line": 6,
+      "text": "血书战史入乾坤",
+      "start_seconds": 29.92,
+      "end_seconds": 34.24,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3128
+    },
+    {
+      "line": 7,
+      "text": "刀未出鞘风先断",
+      "start_seconds": 34.24,
+      "end_seconds": 37.98,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3101
+    },
+    {
+      "line": 8,
+      "text": "鼓未催声地已震",
+      "start_seconds": 37.98,
+      "end_seconds": 41.02,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.2688
+    },
+    {
+      "line": 9,
+      "text": "若问天命谁敢挡",
+      "start_seconds": 41.46,
+      "end_seconds": 48.18,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.2419
+    },
+    {
+      "line": 10,
+      "text": "万军之中我一人",
+      "start_seconds": 48.18,
+      "end_seconds": 55.1,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4225
+    },
+    {
+      "line": 11,
+      "text": "一骑当千阵自碎",
+      "start_seconds": 55.1,
+      "end_seconds": 59.6,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.1891
+    },
+    {
+      "line": 12,
+      "text": "长河断处血成纹",
+      "start_seconds": 59.6,
+      "end_seconds": 65.5,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.2351
+    },
+    {
+      "line": 13,
+      "text": "刀随战意横天地",
+      "start_seconds": 65.5,
+      "end_seconds": 80.12,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.159
+    },
+    {
+      "line": 14,
+      "text": "命在我手不由神",
+      "start_seconds": 80.12,
+      "end_seconds": 82.78,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4727
+    },
+    {
+      "line": 15,
+      "text": "烽烟三月烧王气",
+      "start_seconds": 82.78,
+      "end_seconds": 87.18,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.1594
+    },
+    {
+      "line": 16,
+      "text": "白骨千里护我身",
+      "start_seconds": 87.18,
+      "end_seconds": 94.16,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3842
+    },
+    {
+      "line": 17,
+      "text": "天若不允人间事",
+      "start_seconds": 94.16,
+      "end_seconds": 96.62,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3383
+    },
+    {
+      "line": 18,
+      "text": "便教人间换此天",
+      "start_seconds": 96.62,
+      "end_seconds": 99.8,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5291
+    },
+    {
+      "line": 19,
+      "text": "破军一笑抛生死",
+      "start_seconds": 99.8,
+      "end_seconds": 102.56,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.2713
+    },
+    {
+      "line": 20,
+      "text": "只把杀机赐苍玄",
+      "start_seconds": 102.56,
+      "end_seconds": 110.02,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3064
+    },
+    {
+      "line": 21,
+      "text": "若问天命谁敢挡",
+      "start_seconds": 110.02,
+      "end_seconds": 114.42,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3308
+    },
+    {
+      "line": 22,
+      "text": "万军之中我一人",
+      "start_seconds": 114.42,
+      "end_seconds": 119.64,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3658
+    },
+    {
+      "line": 23,
+      "text": "一骑当千阵自碎",
+      "start_seconds": 119.64,
+      "end_seconds": 125.52,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.2453
+    },
+    {
+      "line": 24,
+      "text": "长河断处血成纹",
+      "start_seconds": 125.52,
+      "end_seconds": 130.42,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.348
+    },
+    {
+      "line": 25,
+      "text": "不奉王命不奉道",
+      "start_seconds": 130.42,
+      "end_seconds": 136.4,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.241
+    },
+    {
+      "line": 26,
+      "text": "唯我霸名镇万年",
+      "start_seconds": 136.4,
+      "end_seconds": 141.9,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3681
+    },
+    {
+      "line": 27,
+      "text": "战旗插在山河上",
+      "start_seconds": 141.9,
+      "end_seconds": 147.82,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4804
+    },
+    {
+      "line": 28,
+      "text": "千古只留战神名",
+      "start_seconds": 147.82,
+      "end_seconds": 179.28,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3271
+    }
+  ],
+  "song_id": 31
+}

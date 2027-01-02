@@ -1,0 +1,508 @@
+{
+  "song": "光のあとで(Hikari no ato de)",
+  "artist": "Jensen Lone",
+  "audio": "music/after-the-light.m4a",
+  "lyrics": "data/lyrics/after-the-light.txt",
+  "audio_duration_seconds": 327.843,
+  "engine": "stable-ts 2.19.1 / Whisper base",
+  "language": "ja",
+  "alignment_method": "forced alignment using the existing TXT with original line breaks",
+  "nonspeech_skip_seconds": 3.0,
+  "gap_padding": null,
+  "alignment_text_normalized_lines": [],
+  "status": "draft_requires_human_playback_review",
+  "review_required": true,
+  "review_note": "Forced alignment can place lyric text into instrumental sections or shift sung-line starts. Verify every line against actual playback before treating this LRC as final.",
+  "line_count": 61,
+  "lines": [
+    {
+      "line": 1,
+      "text": "真夜中の街",
+      "start_seconds": 13.92,
+      "end_seconds": 16.52,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.431
+    },
+    {
+      "line": 2,
+      "text": "滲んでゆくネオン",
+      "start_seconds": 16.52,
+      "end_seconds": 20.74,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5518
+    },
+    {
+      "line": 3,
+      "text": "イヤフォンの奥で",
+      "start_seconds": 21.0,
+      "end_seconds": 25.66,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.583
+    },
+    {
+      "line": 4,
+      "text": "鼓動が揺れてる",
+      "start_seconds": 25.66,
+      "end_seconds": 32.6,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.7327
+    },
+    {
+      "line": 5,
+      "text": "見上げた空には",
+      "start_seconds": 32.6,
+      "end_seconds": 34.34,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.7447
+    },
+    {
+      "line": 6,
+      "text": "小さな星ひとつ",
+      "start_seconds": 34.34,
+      "end_seconds": 41.46,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5757
+    },
+    {
+      "line": 7,
+      "text": "消えそうな光も",
+      "start_seconds": 41.46,
+      "end_seconds": 43.24,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.6985
+    },
+    {
+      "line": 8,
+      "text": "まだ輝いてる",
+      "start_seconds": 43.24,
+      "end_seconds": 46.8,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.5711
+    },
+    {
+      "line": 9,
+      "text": "流れてゆく時間に",
+      "start_seconds": 46.8,
+      "end_seconds": 52.7,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.7229
+    },
+    {
+      "line": 10,
+      "text": "置いていかれても",
+      "start_seconds": 52.7,
+      "end_seconds": 57.22,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.5826
+    },
+    {
+      "line": 11,
+      "text": "このメロディーだけは",
+      "start_seconds": 57.22,
+      "end_seconds": 61.66,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.6142
+    },
+    {
+      "line": 12,
+      "text": "そばにいてくれる",
+      "start_seconds": 61.66,
+      "end_seconds": 65.48,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.7207
+    },
+    {
+      "line": 13,
+      "text": "Hear Me Shine",
+      "start_seconds": 65.48,
+      "end_seconds": 67.9,
+      "aligned_word_count": 3,
+      "average_word_probability": 0.1
+    },
+    {
+      "line": 14,
+      "text": "夜を越えて",
+      "start_seconds": 69.6,
+      "end_seconds": 71.82,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.1846
+    },
+    {
+      "line": 15,
+      "text": "風を越えて",
+      "start_seconds": 71.82,
+      "end_seconds": 76.5,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.6515
+    },
+    {
+      "line": 16,
+      "text": "この声は響いてゆく",
+      "start_seconds": 76.5,
+      "end_seconds": 83.8,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.342
+    },
+    {
+      "line": 17,
+      "text": "Hear Me Shine",
+      "start_seconds": 83.8,
+      "end_seconds": 86.16,
+      "aligned_word_count": 3,
+      "average_word_probability": 0.0154
+    },
+    {
+      "line": 18,
+      "text": "夢の先へ",
+      "start_seconds": 86.16,
+      "end_seconds": 90.7,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.3178
+    },
+    {
+      "line": 19,
+      "text": "涙の先へ",
+      "start_seconds": 90.7,
+      "end_seconds": 94.34,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.5709
+    },
+    {
+      "line": 20,
+      "text": "光を探し続ける",
+      "start_seconds": 94.34,
+      "end_seconds": 112.2,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.2295
+    },
+    {
+      "line": 21,
+      "text": "窓を叩く雨",
+      "start_seconds": 112.2,
+      "end_seconds": 113.86,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.4052
+    },
+    {
+      "line": 22,
+      "text": "静かに降り積もる",
+      "start_seconds": 113.86,
+      "end_seconds": 121.1,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.6076
+    },
+    {
+      "line": 23,
+      "text": "思い出の中で",
+      "start_seconds": 121.1,
+      "end_seconds": 122.8,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.7653
+    },
+    {
+      "line": 24,
+      "text": "季節が揺れてる",
+      "start_seconds": 122.8,
+      "end_seconds": 129.68,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.7283
+    },
+    {
+      "line": 25,
+      "text": "ステージの灯り",
+      "start_seconds": 129.68,
+      "end_seconds": 133.86,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.5434
+    },
+    {
+      "line": 26,
+      "text": "優しく包み込み",
+      "start_seconds": 133.86,
+      "end_seconds": 137.12,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.6404
+    },
+    {
+      "line": 27,
+      "text": "震えるこの心を",
+      "start_seconds": 137.12,
+      "end_seconds": 141.32,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.5887
+    },
+    {
+      "line": 28,
+      "text": "そっと照らしてる",
+      "start_seconds": 141.32,
+      "end_seconds": 145.9,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.3581
+    },
+    {
+      "line": 29,
+      "text": "終わりが近くても",
+      "start_seconds": 145.9,
+      "end_seconds": 149.98,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.7208
+    },
+    {
+      "line": 30,
+      "text": "怖くはないから",
+      "start_seconds": 149.98,
+      "end_seconds": 153.76,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.6961
+    },
+    {
+      "line": 31,
+      "text": "君が聴いてくれる",
+      "start_seconds": 153.76,
+      "end_seconds": 157.9,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.7977
+    },
+    {
+      "line": 32,
+      "text": "それだけでいい",
+      "start_seconds": 160.24,
+      "end_seconds": 163.32,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.3636
+    },
+    {
+      "line": 33,
+      "text": "Hear Me Shine",
+      "start_seconds": 163.32,
+      "end_seconds": 165.18,
+      "aligned_word_count": 3,
+      "average_word_probability": 0.0025
+    },
+    {
+      "line": 34,
+      "text": "夜を越えて",
+      "start_seconds": 165.18,
+      "end_seconds": 169.1,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.3917
+    },
+    {
+      "line": 35,
+      "text": "風を越えて",
+      "start_seconds": 169.1,
+      "end_seconds": 173.56,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.7416
+    },
+    {
+      "line": 36,
+      "text": "この声は響いてゆく",
+      "start_seconds": 173.56,
+      "end_seconds": 181.14,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5384
+    },
+    {
+      "line": 37,
+      "text": "Hear Me Shine",
+      "start_seconds": 181.14,
+      "end_seconds": 182.96,
+      "aligned_word_count": 3,
+      "average_word_probability": 0.7931
+    },
+    {
+      "line": 38,
+      "text": "夢の先へ",
+      "start_seconds": 182.96,
+      "end_seconds": 187.1,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.3537
+    },
+    {
+      "line": 39,
+      "text": "涙の先へ",
+      "start_seconds": 187.1,
+      "end_seconds": 191.48,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.2249
+    },
+    {
+      "line": 40,
+      "text": "光を探し続ける",
+      "start_seconds": 191.48,
+      "end_seconds": 215.58,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.473
+    },
+    {
+      "line": 41,
+      "text": "もしも明日が",
+      "start_seconds": 215.58,
+      "end_seconds": 219.34,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.3372
+    },
+    {
+      "line": 42,
+      "text": "見えなくなっても",
+      "start_seconds": 219.34,
+      "end_seconds": 223.48,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.6866
+    },
+    {
+      "line": 43,
+      "text": "歌は空へ",
+      "start_seconds": 223.48,
+      "end_seconds": 228.68,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.1152
+    },
+    {
+      "line": 44,
+      "text": "羽ばたいてゆく",
+      "start_seconds": 228.68,
+      "end_seconds": 233.68,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.3969
+    },
+    {
+      "line": 45,
+      "text": "誰かの胸に",
+      "start_seconds": 233.68,
+      "end_seconds": 238.26,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.7848
+    },
+    {
+      "line": 46,
+      "text": "残れるのなら",
+      "start_seconds": 239.24,
+      "end_seconds": 242.14,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.8848
+    },
+    {
+      "line": 47,
+      "text": "それだけでいい",
+      "start_seconds": 244.2,
+      "end_seconds": 250.42,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.0396
+    },
+    {
+      "line": 48,
+      "text": "Hear Me Shine",
+      "start_seconds": 250.42,
+      "end_seconds": 253.58,
+      "aligned_word_count": 3,
+      "average_word_probability": 0.0024
+    },
+    {
+      "line": 49,
+      "text": "時を越えて",
+      "start_seconds": 253.58,
+      "end_seconds": 257.18,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.2501
+    },
+    {
+      "line": 50,
+      "text": "愛を越えて",
+      "start_seconds": 257.18,
+      "end_seconds": 261.66,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.6872
+    },
+    {
+      "line": 51,
+      "text": "この歌は生き続ける",
+      "start_seconds": 261.66,
+      "end_seconds": 268.76,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3819
+    },
+    {
+      "line": 52,
+      "text": "Hear Me Shine",
+      "start_seconds": 268.76,
+      "end_seconds": 271.16,
+      "aligned_word_count": 3,
+      "average_word_probability": 0.7549
+    },
+    {
+      "line": 53,
+      "text": "君の中で",
+      "start_seconds": 271.16,
+      "end_seconds": 274.18,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.3378
+    },
+    {
+      "line": 54,
+      "text": "未来の中で",
+      "start_seconds": 275.12,
+      "end_seconds": 279.52,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.2505
+    },
+    {
+      "line": 55,
+      "text": "光になれますように",
+      "start_seconds": 279.52,
+      "end_seconds": 288.32,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.0087
+    },
+    {
+      "line": 56,
+      "text": "Hear Me Shine",
+      "start_seconds": 288.32,
+      "end_seconds": 290.92,
+      "aligned_word_count": 3,
+      "average_word_probability": 0.0031
+    },
+    {
+      "line": 57,
+      "text": "Hear Me Shine",
+      "start_seconds": 291.78,
+      "end_seconds": 296.58,
+      "aligned_word_count": 3,
+      "average_word_probability": 0.0021
+    },
+    {
+      "line": 58,
+      "text": "ありがとう",
+      "start_seconds": 296.58,
+      "end_seconds": 300.0,
+      "aligned_word_count": 2,
+      "average_word_probability": 0.4872
+    },
+    {
+      "line": 59,
+      "text": "この世界へ",
+      "start_seconds": 300.0,
+      "end_seconds": 309.78,
+      "aligned_word_count": 3,
+      "average_word_probability": 0.0982
+    },
+    {
+      "line": 60,
+      "text": "ありがとう",
+      "start_seconds": 311.46,
+      "end_seconds": 314.64,
+      "aligned_word_count": 2,
+      "average_word_probability": 0.3845
+    },
+    {
+      "line": 61,
+      "text": "君へ",
+      "start_seconds": 315.14,
+      "end_seconds": 319.18,
+      "aligned_word_count": 2,
+      "average_word_probability": 0.0503
+    }
+  ],
+  "song_id": 26
+}

@@ -1,0 +1,212 @@
+{
+  "song": "再见，夏季",
+  "artist": "Jensen Lone",
+  "audio": "music/goodbye-summer.m4a",
+  "lyrics": "data/lyrics/goodbye-summer.txt",
+  "audio_duration_seconds": 197.254,
+  "engine": "stable-ts 2.19.1 / Whisper base",
+  "language": "zh",
+  "alignment_method": "forced alignment using the existing TXT with original line breaks",
+  "nonspeech_skip_seconds": 3.0,
+  "gap_padding": null,
+  "alignment_text_normalized_lines": [],
+  "status": "draft_requires_human_playback_review",
+  "review_required": true,
+  "review_note": "Forced alignment can place lyric text into instrumental sections or shift sung-line starts. Verify every line against actual playback before treating this LRC as final.",
+  "line_count": 24,
+  "lines": [
+    {
+      "line": 1,
+      "text": "夕阳西下，在公交车站，",
+      "start_seconds": 25.38,
+      "end_seconds": 31.6,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.339
+    },
+    {
+      "line": 2,
+      "text": "风吹拂着我的衬衫",
+      "start_seconds": 31.6,
+      "end_seconds": 38.24,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4163
+    },
+    {
+      "line": 3,
+      "text": "不知为何，我看不见你的侧脸",
+      "start_seconds": 38.24,
+      "end_seconds": 45.06,
+      "aligned_word_count": 11,
+      "average_word_probability": 0.4974
+    },
+    {
+      "line": 4,
+      "text": "收音机里播放着一首略显老旧的情歌",
+      "start_seconds": 46.82,
+      "end_seconds": 54.5,
+      "aligned_word_count": 16,
+      "average_word_probability": 0.3421
+    },
+    {
+      "line": 5,
+      "text": "节奏轻轻地跳动着我的心",
+      "start_seconds": 54.5,
+      "end_seconds": 59.32,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.4546
+    },
+    {
+      "line": 6,
+      "text": "没能说出口“我爱你”，",
+      "start_seconds": 59.32,
+      "end_seconds": 66.54,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.4308
+    },
+    {
+      "line": 7,
+      "text": "夏天又一次悄然流逝",
+      "start_seconds": 66.54,
+      "end_seconds": 70.8,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.2422
+    },
+    {
+      "line": 8,
+      "text": "我在心里呼唤你的名字",
+      "start_seconds": 70.8,
+      "end_seconds": 78.32,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.2956
+    },
+    {
+      "line": 9,
+      "text": "无数次",
+      "start_seconds": 78.32,
+      "end_seconds": 98.24,
+      "aligned_word_count": 3,
+      "average_word_probability": 0.0136
+    },
+    {
+      "line": 10,
+      "text": "时间仿佛慢了下来，",
+      "start_seconds": 98.24,
+      "end_seconds": 100.48,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3164
+    },
+    {
+      "line": 11,
+      "text": "慢到连冰淇淋都融化了",
+      "start_seconds": 100.48,
+      "end_seconds": 103.7,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.5515
+    },
+    {
+      "line": 12,
+      "text": "我会永远记得你那纯真的笑容",
+      "start_seconds": 103.7,
+      "end_seconds": 109.02,
+      "aligned_word_count": 12,
+      "average_word_probability": 0.5166
+    },
+    {
+      "line": 13,
+      "text": "回家的路上，两个身影",
+      "start_seconds": 109.02,
+      "end_seconds": 112.78,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.5105
+    },
+    {
+      "line": 14,
+      "text": "渐渐靠近",
+      "start_seconds": 112.78,
+      "end_seconds": 114.58,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.5753
+    },
+    {
+      "line": 15,
+      "text": "还没来得及开口，我的心就开始怦怦直跳",
+      "start_seconds": 114.58,
+      "end_seconds": 121.92,
+      "aligned_word_count": 15,
+      "average_word_probability": 0.4313
+    },
+    {
+      "line": 16,
+      "text": "没能说出口“我爱你”，",
+      "start_seconds": 121.92,
+      "end_seconds": 129.52,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.383
+    },
+    {
+      "line": 17,
+      "text": "被夜风吹散",
+      "start_seconds": 129.52,
+      "end_seconds": 131.68,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.3766
+    },
+    {
+      "line": 18,
+      "text": "我把梦想托付给了城市的霓虹灯",
+      "start_seconds": 131.68,
+      "end_seconds": 143.82,
+      "aligned_word_count": 14,
+      "average_word_probability": 0.4192
+    },
+    {
+      "line": 19,
+      "text": "如果那个夏天我多一点勇气",
+      "start_seconds": 143.82,
+      "end_seconds": 152.06,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.4643
+    },
+    {
+      "line": 20,
+      "text": "我想知道，我是否会看到不同的景象",
+      "start_seconds": 152.06,
+      "end_seconds": 161.02,
+      "aligned_word_count": 11,
+      "average_word_probability": 0.661
+    },
+    {
+      "line": 21,
+      "text": "我依然无法说我爱你。",
+      "start_seconds": 161.02,
+      "end_seconds": 168.02,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.6695
+    },
+    {
+      "line": 22,
+      "text": "在我内心深处，",
+      "start_seconds": 168.2,
+      "end_seconds": 172.04,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.3387
+    },
+    {
+      "line": 23,
+      "text": "我的夏日记忆永不褪色。",
+      "start_seconds": 172.04,
+      "end_seconds": 178.96,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.3108
+    },
+    {
+      "line": 24,
+      "text": "收音机还在播放着音乐。",
+      "start_seconds": 178.96,
+      "end_seconds": 189.92,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.3055
+    }
+  ],
+  "song_id": 35
+}

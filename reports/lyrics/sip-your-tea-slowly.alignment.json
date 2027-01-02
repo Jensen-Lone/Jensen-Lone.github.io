@@ -1,0 +1,340 @@
+{
+  "song": "慢慢飲杯茶",
+  "artist": "Jensen Lone",
+  "audio": "music/sip-your-tea-slowly.m4a",
+  "lyrics": "data/lyrics/sip-your-tea-slowly.txt",
+  "audio_duration_seconds": 216.619,
+  "engine": "stable-ts 2.19.1 / Whisper base",
+  "language": "zh",
+  "alignment_method": "forced alignment using the existing TXT with original line breaks",
+  "nonspeech_skip_seconds": 3.0,
+  "gap_padding": null,
+  "alignment_text_normalized_lines": [],
+  "status": "draft_requires_human_playback_review",
+  "review_required": true,
+  "review_note": "Forced alignment can place lyric text into instrumental sections or shift sung-line starts. Verify every line against actual playback before treating this LRC as final.",
+  "line_count": 40,
+  "lines": [
+    {
+      "line": 1,
+      "text": "初夏微風 掠過街尾",
+      "start_seconds": 11.08,
+      "end_seconds": 13.96,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.2477
+    },
+    {
+      "line": 2,
+      "text": "吹散晏晝倦意",
+      "start_seconds": 13.96,
+      "end_seconds": 16.3,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.2359
+    },
+    {
+      "line": 3,
+      "text": "窗邊卡位 坐低一陣",
+      "start_seconds": 17.24,
+      "end_seconds": 20.0,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.4399
+    },
+    {
+      "line": 4,
+      "text": "偷得半日閒時",
+      "start_seconds": 20.0,
+      "end_seconds": 22.56,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.2041
+    },
+    {
+      "line": 5,
+      "text": "睇住路口 電車經過",
+      "start_seconds": 22.56,
+      "end_seconds": 25.4,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.5283
+    },
+    {
+      "line": 6,
+      "text": "熟悉招牌 仍然閃過",
+      "start_seconds": 25.4,
+      "end_seconds": 28.04,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.4668
+    },
+    {
+      "line": 7,
+      "text": "轉個彎再行過",
+      "start_seconds": 28.04,
+      "end_seconds": 30.3,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.3533
+    },
+    {
+      "line": 8,
+      "text": "牛油香氣輕輕飄過我",
+      "start_seconds": 30.3,
+      "end_seconds": 33.08,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.2673
+    },
+    {
+      "line": 9,
+      "text": "凍檸茶嘅酸甜 留喺舌尖慢慢發酵",
+      "start_seconds": 33.08,
+      "end_seconds": 42.14,
+      "aligned_word_count": 13,
+      "average_word_probability": 0.296
+    },
+    {
+      "line": 10,
+      "text": "絲襪奶茶香氣 陪我渡過今朝",
+      "start_seconds": 42.14,
+      "end_seconds": 53.36,
+      "aligned_word_count": 12,
+      "average_word_probability": 0.236
+    },
+    {
+      "line": 11,
+      "text": "西多士嘅暖意啱啱好",
+      "start_seconds": 53.36,
+      "end_seconds": 58.04,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.2821
+    },
+    {
+      "line": 12,
+      "text": "菠蘿油仲帶少少熱度",
+      "start_seconds": 58.04,
+      "end_seconds": 63.02,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.327
+    },
+    {
+      "line": 13,
+      "text": "將心事放低",
+      "start_seconds": 63.02,
+      "end_seconds": 66.16,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.3591
+    },
+    {
+      "line": 14,
+      "text": "享受呢刻最好",
+      "start_seconds": 66.16,
+      "end_seconds": 74.8,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.3032
+    },
+    {
+      "line": 15,
+      "text": "翻開相簿 睇返舊照",
+      "start_seconds": 74.8,
+      "end_seconds": 77.4,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.3393
+    },
+    {
+      "line": 16,
+      "text": "青春彷彿未老",
+      "start_seconds": 77.4,
+      "end_seconds": 80.18,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.5254
+    },
+    {
+      "line": 17,
+      "text": "窗外陽光 落喺枱角",
+      "start_seconds": 80.18,
+      "end_seconds": 83.24,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.4902
+    },
+    {
+      "line": 18,
+      "text": "照出細碎煩惱",
+      "start_seconds": 83.24,
+      "end_seconds": 85.66,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.4176
+    },
+    {
+      "line": 19,
+      "text": "約埋好友 坐埋一檯",
+      "start_seconds": 85.66,
+      "end_seconds": 88.48,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.5461
+    },
+    {
+      "line": 20,
+      "text": "講下近況 講下將來",
+      "start_seconds": 88.48,
+      "end_seconds": 91.22,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.3432
+    },
+    {
+      "line": 21,
+      "text": "笑聲飄滿店內",
+      "start_seconds": 91.22,
+      "end_seconds": 93.52,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.4666
+    },
+    {
+      "line": 22,
+      "text": "平凡日子都值得記載",
+      "start_seconds": 93.52,
+      "end_seconds": 96.4,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.57
+    },
+    {
+      "line": 23,
+      "text": "凍檸茶嘅酸甜 留喺舌尖慢慢發酵",
+      "start_seconds": 96.4,
+      "end_seconds": 105.44,
+      "aligned_word_count": 13,
+      "average_word_probability": 0.3132
+    },
+    {
+      "line": 24,
+      "text": "絲襪奶茶香氣 陪我渡過今朝",
+      "start_seconds": 105.44,
+      "end_seconds": 113.7,
+      "aligned_word_count": 12,
+      "average_word_probability": 0.3742
+    },
+    {
+      "line": 25,
+      "text": "西多士嘅暖意啱啱好",
+      "start_seconds": 113.7,
+      "end_seconds": 121.94,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.1895
+    },
+    {
+      "line": 26,
+      "text": "菠蘿油仲帶少少熱度",
+      "start_seconds": 121.94,
+      "end_seconds": 126.18,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.1832
+    },
+    {
+      "line": 27,
+      "text": "將心事放低",
+      "start_seconds": 126.18,
+      "end_seconds": 129.66,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.1666
+    },
+    {
+      "line": 28,
+      "text": "享受呢刻最好",
+      "start_seconds": 129.66,
+      "end_seconds": 136.12,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.3704
+    },
+    {
+      "line": 29,
+      "text": "或者每日 都有趕路",
+      "start_seconds": 139.0,
+      "end_seconds": 142.6,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.1672
+    },
+    {
+      "line": 30,
+      "text": "或者現實 總有煩惱",
+      "start_seconds": 142.6,
+      "end_seconds": 147.66,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5472
+    },
+    {
+      "line": 31,
+      "text": "但呢一刻可以慢落嚟",
+      "start_seconds": 147.66,
+      "end_seconds": 152.82,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.2817
+    },
+    {
+      "line": 32,
+      "text": "等時間輕輕停步",
+      "start_seconds": 152.82,
+      "end_seconds": 158.92,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.2248
+    },
+    {
+      "line": 33,
+      "text": "凍檸茶嘅酸甜 留喺舌尖慢慢發酵",
+      "start_seconds": 158.92,
+      "end_seconds": 169.86,
+      "aligned_word_count": 13,
+      "average_word_probability": 0.2963
+    },
+    {
+      "line": 34,
+      "text": "絲襪奶茶香氣 陪我渡過今朝",
+      "start_seconds": 169.86,
+      "end_seconds": 180.38,
+      "aligned_word_count": 12,
+      "average_word_probability": 0.1041
+    },
+    {
+      "line": 35,
+      "text": "西多士嘅暖意啱啱好",
+      "start_seconds": 180.38,
+      "end_seconds": 185.14,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.1808
+    },
+    {
+      "line": 36,
+      "text": "菠蘿油仲帶少少熱度",
+      "start_seconds": 185.14,
+      "end_seconds": 190.04,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.1454
+    },
+    {
+      "line": 37,
+      "text": "將心事放低",
+      "start_seconds": 190.04,
+      "end_seconds": 194.3,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.0532
+    },
+    {
+      "line": 38,
+      "text": "享受呢刻最好",
+      "start_seconds": 194.3,
+      "end_seconds": 199.32,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.2278
+    },
+    {
+      "line": 39,
+      "text": "風繼續吹~",
+      "start_seconds": 199.92,
+      "end_seconds": 205.94,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.1457
+    },
+    {
+      "line": 40,
+      "text": "茶仲未凍~",
+      "start_seconds": 205.94,
+      "end_seconds": 211.58,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.3981
+    }
+  ],
+  "song_id": 40
+}

@@ -1,0 +1,180 @@
+{
+  "song": "永不乐",
+  "artist": "Jensen Lone",
+  "audio": "music/never-happy.m4a",
+  "lyrics": "data/lyrics/never-happy.txt",
+  "audio_duration_seconds": 218.43,
+  "engine": "stable-ts 2.19.1 / Whisper base",
+  "language": "zh",
+  "alignment_method": "forced alignment using the existing TXT with original line breaks",
+  "nonspeech_skip_seconds": 3.0,
+  "gap_padding": null,
+  "alignment_text_normalized_lines": [],
+  "status": "draft_requires_human_playback_review",
+  "review_required": true,
+  "review_note": "Forced alignment can place lyric text into instrumental sections or shift sung-line starts. Verify every line against actual playback before treating this LRC as final.",
+  "line_count": 20,
+  "lines": [
+    {
+      "line": 1,
+      "text": "战鼓声寒月色残",
+      "start_seconds": 24.78,
+      "end_seconds": 30.62,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5289
+    },
+    {
+      "line": 2,
+      "text": "白骨无名满河滩",
+      "start_seconds": 30.62,
+      "end_seconds": 37.1,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4195
+    },
+    {
+      "line": 3,
+      "text": "去年新麦未曾收",
+      "start_seconds": 37.1,
+      "end_seconds": 43.72,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4586
+    },
+    {
+      "line": 4,
+      "text": "今岁荒烟覆旧关",
+      "start_seconds": 43.72,
+      "end_seconds": 49.68,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4696
+    },
+    {
+      "line": 5,
+      "text": "铁骑踏碎百家安",
+      "start_seconds": 49.68,
+      "end_seconds": 56.96,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3403
+    },
+    {
+      "line": 6,
+      "text": "烽火连天不见还",
+      "start_seconds": 56.96,
+      "end_seconds": 62.88,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3473
+    },
+    {
+      "line": 7,
+      "text": "谁家灯火今犹在",
+      "start_seconds": 62.88,
+      "end_seconds": 68.84,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4615
+    },
+    {
+      "line": 8,
+      "text": "尽付长风入夜寒",
+      "start_seconds": 68.84,
+      "end_seconds": 75.0,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3907
+    },
+    {
+      "line": 9,
+      "text": "不问王旗向哪边",
+      "start_seconds": 75.0,
+      "end_seconds": 81.2,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.2494
+    },
+    {
+      "line": 10,
+      "text": "只求此生得平安",
+      "start_seconds": 81.2,
+      "end_seconds": 88.28,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4268
+    },
+    {
+      "line": 11,
+      "text": "刀兵若肯收人间",
+      "start_seconds": 88.28,
+      "end_seconds": 94.36,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3405
+    },
+    {
+      "line": 12,
+      "text": "愿以残躯换尘安",
+      "start_seconds": 94.36,
+      "end_seconds": 100.46,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.2789
+    },
+    {
+      "line": 13,
+      "text": "玉箫声断血未干",
+      "start_seconds": 100.46,
+      "end_seconds": 132.3,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.1631
+    },
+    {
+      "line": 14,
+      "text": "古筝低诉万人叹",
+      "start_seconds": 132.46,
+      "end_seconds": 138.68,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.2218
+    },
+    {
+      "line": 15,
+      "text": "若教山河无战事",
+      "start_seconds": 138.68,
+      "end_seconds": 144.6,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.2301
+    },
+    {
+      "line": 16,
+      "text": "宁舍江山不称冠",
+      "start_seconds": 144.6,
+      "end_seconds": 150.56,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4093
+    },
+    {
+      "line": 17,
+      "text": "不唱功名不唱冠",
+      "start_seconds": 150.56,
+      "end_seconds": 157.12,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.1125
+    },
+    {
+      "line": 18,
+      "text": "只将哀骨寄云端",
+      "start_seconds": 157.12,
+      "end_seconds": 163.6,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3863
+    },
+    {
+      "line": 19,
+      "text": "他年史书翻过页",
+      "start_seconds": 163.6,
+      "end_seconds": 169.52,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3068
+    },
+    {
+      "line": 20,
+      "text": "莫教人间再流残",
+      "start_seconds": 169.52,
+      "end_seconds": 175.82,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3502
+    }
+  ],
+  "song_id": 30
+}

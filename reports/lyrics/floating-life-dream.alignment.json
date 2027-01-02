@@ -1,0 +1,404 @@
+{
+  "song": "浮生梦",
+  "artist": "Jensen Lone",
+  "audio": "music/floating-life-dream.m4a",
+  "lyrics": "data/lyrics/floating-life-dream.txt",
+  "audio_duration_seconds": 287.533,
+  "engine": "stable-ts 2.19.1 / Whisper base",
+  "language": "zh",
+  "alignment_method": "forced alignment using the existing TXT with original line breaks",
+  "nonspeech_skip_seconds": 3.0,
+  "gap_padding": null,
+  "alignment_text_normalized_lines": [],
+  "status": "draft_requires_human_playback_review",
+  "review_required": true,
+  "review_note": "Forced alignment can place lyric text into instrumental sections or shift sung-line starts. Verify every line against actual playback before treating this LRC as final.",
+  "line_count": 48,
+  "lines": [
+    {
+      "line": 1,
+      "text": "青山依旧云依旧",
+      "start_seconds": 33.9,
+      "end_seconds": 36.56,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5731
+    },
+    {
+      "line": 2,
+      "text": "江水东流几度秋",
+      "start_seconds": 36.56,
+      "end_seconds": 40.44,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4353
+    },
+    {
+      "line": 3,
+      "text": "少年策马天涯去",
+      "start_seconds": 40.44,
+      "end_seconds": 44.38,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.6222
+    },
+    {
+      "line": 4,
+      "text": "不见当年系缆舟",
+      "start_seconds": 44.38,
+      "end_seconds": 48.2,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4343
+    },
+    {
+      "line": 5,
+      "text": "十里长亭花满袖",
+      "start_seconds": 48.3,
+      "end_seconds": 51.52,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4436
+    },
+    {
+      "line": 6,
+      "text": "一声珍重湿双眸",
+      "start_seconds": 51.52,
+      "end_seconds": 55.44,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4208
+    },
+    {
+      "line": 7,
+      "text": "那时只道来日久",
+      "start_seconds": 55.44,
+      "end_seconds": 59.04,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.2152
+    },
+    {
+      "line": 8,
+      "text": "谁料归期不可求",
+      "start_seconds": 59.04,
+      "end_seconds": 68.14,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4797
+    },
+    {
+      "line": 9,
+      "text": "曾将热血撒天地",
+      "start_seconds": 68.14,
+      "end_seconds": 70.74,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4197
+    },
+    {
+      "line": 10,
+      "text": "曾把深情付温柔",
+      "start_seconds": 70.74,
+      "end_seconds": 74.6,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4307
+    },
+    {
+      "line": 11,
+      "text": "长剑挑开千重雪",
+      "start_seconds": 74.6,
+      "end_seconds": 78.06,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.2879
+    },
+    {
+      "line": 12,
+      "text": "难挑心上一丝愁",
+      "start_seconds": 78.06,
+      "end_seconds": 82.12,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3053
+    },
+    {
+      "line": 13,
+      "text": "月照孤城人未寐",
+      "start_seconds": 82.12,
+      "end_seconds": 85.7,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3055
+    },
+    {
+      "line": 14,
+      "text": "风吹客梦到西楼",
+      "start_seconds": 85.7,
+      "end_seconds": 90.22,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4388
+    },
+    {
+      "line": 15,
+      "text": "看遍江湖悲与喜",
+      "start_seconds": 90.22,
+      "end_seconds": 93.1,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5088
+    },
+    {
+      "line": 16,
+      "text": "总有离人总有秋",
+      "start_seconds": 93.1,
+      "end_seconds": 100.38,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5186
+    },
+    {
+      "line": 17,
+      "text": "缘来缘去谁能问",
+      "start_seconds": 100.38,
+      "end_seconds": 103.22,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.1831
+    },
+    {
+      "line": 18,
+      "text": "花开花落几时休",
+      "start_seconds": 103.22,
+      "end_seconds": 107.2,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3653
+    },
+    {
+      "line": 19,
+      "text": "多少相思随流水",
+      "start_seconds": 107.2,
+      "end_seconds": 110.16,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.3209
+    },
+    {
+      "line": 20,
+      "text": "流到天涯尽处流",
+      "start_seconds": 110.16,
+      "end_seconds": 114.58,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5517
+    },
+    {
+      "line": 21,
+      "text": "相逢如梦梦如酒",
+      "start_seconds": 114.58,
+      "end_seconds": 119.92,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.2621
+    },
+    {
+      "line": 22,
+      "text": "醉过方知岁月瘦",
+      "start_seconds": 119.92,
+      "end_seconds": 123.78,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.1818
+    },
+    {
+      "line": 23,
+      "text": "爱到深时难携手",
+      "start_seconds": 123.78,
+      "end_seconds": 127.52,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.1202
+    },
+    {
+      "line": 24,
+      "text": "聚到终时各自走",
+      "start_seconds": 127.52,
+      "end_seconds": 131.88,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.2358
+    },
+    {
+      "line": 25,
+      "text": "山河依旧人依旧",
+      "start_seconds": 131.88,
+      "end_seconds": 135.34,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4509
+    },
+    {
+      "line": 26,
+      "text": "只是初心不可留",
+      "start_seconds": 135.34,
+      "end_seconds": 139.44,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.3936
+    },
+    {
+      "line": 27,
+      "text": "红尘一笑千帆过",
+      "start_seconds": 139.44,
+      "end_seconds": 142.9,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.0827
+    },
+    {
+      "line": 28,
+      "text": "一蓑烟雨下扬州",
+      "start_seconds": 142.9,
+      "end_seconds": 166.62,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.13
+    },
+    {
+      "line": 29,
+      "text": "后来走遍千山路",
+      "start_seconds": 166.62,
+      "end_seconds": 168.98,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5503
+    },
+    {
+      "line": 30,
+      "text": "看过风雪满衣袖",
+      "start_seconds": 168.98,
+      "end_seconds": 172.8,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.6912
+    },
+    {
+      "line": 31,
+      "text": "故人散落天涯外",
+      "start_seconds": 172.8,
+      "end_seconds": 176.78,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4692
+    },
+    {
+      "line": 32,
+      "text": "旧梦沉于岁月流",
+      "start_seconds": 176.78,
+      "end_seconds": 180.94,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4031
+    },
+    {
+      "line": 33,
+      "text": "年少总将缘看重",
+      "start_seconds": 180.94,
+      "end_seconds": 184.06,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4432
+    },
+    {
+      "line": 34,
+      "text": "后来方知不可求",
+      "start_seconds": 184.06,
+      "end_seconds": 188.3,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4455
+    },
+    {
+      "line": 35,
+      "text": "繁华散尽灯如豆",
+      "start_seconds": 188.3,
+      "end_seconds": 193.52,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3757
+    },
+    {
+      "line": 36,
+      "text": "回首前尘一叶舟",
+      "start_seconds": 193.52,
+      "end_seconds": 197.9,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.2754
+    },
+    {
+      "line": 37,
+      "text": "相逢如梦梦如酒",
+      "start_seconds": 197.9,
+      "end_seconds": 202.92,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4333
+    },
+    {
+      "line": 38,
+      "text": "醉过方知岁月瘦",
+      "start_seconds": 202.92,
+      "end_seconds": 207.64,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.2369
+    },
+    {
+      "line": 39,
+      "text": "爱到深时难携手",
+      "start_seconds": 207.64,
+      "end_seconds": 210.92,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.1406
+    },
+    {
+      "line": 40,
+      "text": "聚到终时各自走",
+      "start_seconds": 210.92,
+      "end_seconds": 215.02,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3126
+    },
+    {
+      "line": 41,
+      "text": "看透人间悲和喜",
+      "start_seconds": 215.02,
+      "end_seconds": 218.16,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3465
+    },
+    {
+      "line": 42,
+      "text": "仍愿真心换温柔",
+      "start_seconds": 218.16,
+      "end_seconds": 222.58,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3515
+    },
+    {
+      "line": 43,
+      "text": "若问浮生何所得",
+      "start_seconds": 222.58,
+      "end_seconds": 225.22,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.0813
+    },
+    {
+      "line": 44,
+      "text": "一轮明月照归舟",
+      "start_seconds": 225.22,
+      "end_seconds": 241.78,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.108
+    },
+    {
+      "line": 45,
+      "text": "青山不语情难老",
+      "start_seconds": 241.78,
+      "end_seconds": 244.96,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.0345
+    },
+    {
+      "line": 46,
+      "text": "流水无声月自流",
+      "start_seconds": 244.96,
+      "end_seconds": 248.7,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.0453
+    },
+    {
+      "line": 47,
+      "text": "回首浮生千万事",
+      "start_seconds": 248.7,
+      "end_seconds": 257.88,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.1139
+    },
+    {
+      "line": 48,
+      "text": "不过人间一段秋",
+      "start_seconds": 258.8,
+      "end_seconds": 263.88,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.2987
+    }
+  ],
+  "song_id": 37
+}

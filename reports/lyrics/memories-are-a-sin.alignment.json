@@ -1,0 +1,444 @@
+{
+  "song": "回忆是一种罪",
+  "artist": "Jensen Lone",
+  "audio": "music/memories-are-a-sin.m4a",
+  "lyrics": "data/lyrics/memories-are-a-sin.txt",
+  "audio_duration_seconds": 283.655,
+  "engine": "stable-ts 2.19.1 / Whisper base",
+  "language": "zh",
+  "alignment_method": "forced alignment using the existing TXT with original line breaks",
+  "nonspeech_skip_seconds": 3.0,
+  "gap_padding": null,
+  "alignment_text_normalized_lines": [],
+  "status": "draft_requires_human_playback_review",
+  "review_required": true,
+  "review_note": "Forced alignment can place lyric text into instrumental sections or shift sung-line starts. Verify every line against actual playback before treating this LRC as final.",
+  "line_count": 53,
+  "lines": [
+    {
+      "line": 1,
+      "text": "你走那天 下著大雨",
+      "start_seconds": 15.04,
+      "end_seconds": 20.4,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.3445
+    },
+    {
+      "line": 2,
+      "text": "連空氣都在哭泣",
+      "start_seconds": 20.4,
+      "end_seconds": 24.56,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.5424
+    },
+    {
+      "line": 3,
+      "text": "我站原地 無能為力",
+      "start_seconds": 24.56,
+      "end_seconds": 32.96,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.2994
+    },
+    {
+      "line": 4,
+      "text": "看你慢慢遠離",
+      "start_seconds": 32.96,
+      "end_seconds": 39.06,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.6424
+    },
+    {
+      "line": 5,
+      "text": "街燈之下 影子孤單",
+      "start_seconds": 39.4,
+      "end_seconds": 44.32,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.5019
+    },
+    {
+      "line": 6,
+      "text": "回憶一幕幕重演",
+      "start_seconds": 44.38,
+      "end_seconds": 48.08,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.295
+    },
+    {
+      "line": 7,
+      "text": "原來結局 早已寫完",
+      "start_seconds": 48.08,
+      "end_seconds": 51.42,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.5282
+    },
+    {
+      "line": 8,
+      "text": "只是我不肯發現",
+      "start_seconds": 51.42,
+      "end_seconds": 55.58,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.4955
+    },
+    {
+      "line": 9,
+      "text": "所有說話 來不及說清",
+      "start_seconds": 55.58,
+      "end_seconds": 62.9,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.4272
+    },
+    {
+      "line": 10,
+      "text": "眼淚已經 先一步證明",
+      "start_seconds": 62.9,
+      "end_seconds": 70.48,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.5672
+    },
+    {
+      "line": 11,
+      "text": "我用一生 去忘記你",
+      "start_seconds": 70.48,
+      "end_seconds": 75.92,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.2104
+    },
+    {
+      "line": 12,
+      "text": "卻發現越愛越深",
+      "start_seconds": 75.92,
+      "end_seconds": 79.0,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.2441
+    },
+    {
+      "line": 13,
+      "text": "如果回憶 是一種罪名",
+      "start_seconds": 79.0,
+      "end_seconds": 83.46,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.1535
+    },
+    {
+      "line": 14,
+      "text": "我願意 再次沉淪",
+      "start_seconds": 83.46,
+      "end_seconds": 86.1,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3308
+    },
+    {
+      "line": 15,
+      "text": "你怎麼可以 說走就走",
+      "start_seconds": 86.1,
+      "end_seconds": 90.38,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.145
+    },
+    {
+      "line": 16,
+      "text": "連回頭都不肯",
+      "start_seconds": 90.38,
+      "end_seconds": 93.14,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.4581
+    },
+    {
+      "line": 17,
+      "text": "我所有溫柔",
+      "start_seconds": 93.14,
+      "end_seconds": 97.1,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.3629
+    },
+    {
+      "line": 18,
+      "text": "都變成一道一道傷痕",
+      "start_seconds": 97.1,
+      "end_seconds": 103.12,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.3468
+    },
+    {
+      "line": 19,
+      "text": "我假裝一切沒發生",
+      "start_seconds": 108.48,
+      "end_seconds": 112.32,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.3622
+    },
+    {
+      "line": 20,
+      "text": "在人前笑得誠懇",
+      "start_seconds": 112.32,
+      "end_seconds": 115.82,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3526
+    },
+    {
+      "line": 21,
+      "text": "卻在深夜無聲崩潰",
+      "start_seconds": 115.82,
+      "end_seconds": 118.82,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.4994
+    },
+    {
+      "line": 22,
+      "text": "連呼吸都變得疼",
+      "start_seconds": 118.82,
+      "end_seconds": 122.9,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.4711
+    },
+    {
+      "line": 23,
+      "text": "手機裡還留著名字",
+      "start_seconds": 122.9,
+      "end_seconds": 126.62,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.5037
+    },
+    {
+      "line": 24,
+      "text": "卻再沒有對白",
+      "start_seconds": 126.62,
+      "end_seconds": 129.3,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.4491
+    },
+    {
+      "line": 25,
+      "text": "你的世界那麼擁擠",
+      "start_seconds": 129.3,
+      "end_seconds": 132.26,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.5942
+    },
+    {
+      "line": 26,
+      "text": "再沒有我的位置",
+      "start_seconds": 132.26,
+      "end_seconds": 136.86,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.6631
+    },
+    {
+      "line": 27,
+      "text": "明明知道 不該再等",
+      "start_seconds": 139.62,
+      "end_seconds": 143.0,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.0427
+    },
+    {
+      "line": 28,
+      "text": "卻還困在 舊日餘溫",
+      "start_seconds": 143.0,
+      "end_seconds": 147.96,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.2229
+    },
+    {
+      "line": 29,
+      "text": "我用一生 去忘記你",
+      "start_seconds": 147.96,
+      "end_seconds": 154.06,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.1918
+    },
+    {
+      "line": 30,
+      "text": "卻發現越愛越深",
+      "start_seconds": 154.06,
+      "end_seconds": 156.92,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.1041
+    },
+    {
+      "line": 31,
+      "text": "如果回憶 是一種罪名",
+      "start_seconds": 156.92,
+      "end_seconds": 161.4,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.0854
+    },
+    {
+      "line": 32,
+      "text": "我願意 再次沉淪",
+      "start_seconds": 161.4,
+      "end_seconds": 163.8,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.157
+    },
+    {
+      "line": 33,
+      "text": "你怎麼可以 說走就走",
+      "start_seconds": 163.8,
+      "end_seconds": 168.16,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.0414
+    },
+    {
+      "line": 34,
+      "text": "連解釋都不肯",
+      "start_seconds": 168.16,
+      "end_seconds": 171.18,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.2272
+    },
+    {
+      "line": 35,
+      "text": "我所有溫柔",
+      "start_seconds": 171.18,
+      "end_seconds": 175.0,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.3025
+    },
+    {
+      "line": 36,
+      "text": "都變成最深的傷痕",
+      "start_seconds": 175.0,
+      "end_seconds": 183.84,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.1168
+    },
+    {
+      "line": 37,
+      "text": "你給的痛 太過真實",
+      "start_seconds": 183.84,
+      "end_seconds": 186.18,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.0627
+    },
+    {
+      "line": 38,
+      "text": "連時間都無法掩飾",
+      "start_seconds": 186.18,
+      "end_seconds": 190.34,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.1444
+    },
+    {
+      "line": 39,
+      "text": "如果愛是一場錯誤",
+      "start_seconds": 190.34,
+      "end_seconds": 193.38,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.1187
+    },
+    {
+      "line": 40,
+      "text": "為何我甘心一再迷失",
+      "start_seconds": 193.38,
+      "end_seconds": 197.36,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.2724
+    },
+    {
+      "line": 41,
+      "text": "（情緒推高）",
+      "start_seconds": 197.36,
+      "end_seconds": 200.26,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.0425
+    },
+    {
+      "line": 42,
+      "text": "就算世界全都反對",
+      "start_seconds": 200.26,
+      "end_seconds": 204.42,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.2403
+    },
+    {
+      "line": 43,
+      "text": "我也不願清醒面對",
+      "start_seconds": 204.42,
+      "end_seconds": 211.76,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.1979
+    },
+    {
+      "line": 44,
+      "text": "我用一生 去忘記你",
+      "start_seconds": 211.76,
+      "end_seconds": 216.72,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.1234
+    },
+    {
+      "line": 45,
+      "text": "卻換來更深傷悲",
+      "start_seconds": 216.72,
+      "end_seconds": 220.14,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.099
+    },
+    {
+      "line": 46,
+      "text": "如果回憶 注定要追隨",
+      "start_seconds": 220.14,
+      "end_seconds": 224.12,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.1118
+    },
+    {
+      "line": 47,
+      "text": "我願意 一直沉睡",
+      "start_seconds": 224.12,
+      "end_seconds": 227.12,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.1539
+    },
+    {
+      "line": 48,
+      "text": "你怎麼可以 走得乾脆",
+      "start_seconds": 227.12,
+      "end_seconds": 231.76,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.0766
+    },
+    {
+      "line": 49,
+      "text": "留下我獨自面對",
+      "start_seconds": 231.76,
+      "end_seconds": 234.36,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.1534
+    },
+    {
+      "line": 50,
+      "text": "這一場愛",
+      "start_seconds": 234.36,
+      "end_seconds": 237.56,
+      "aligned_word_count": 3,
+      "average_word_probability": 0.0749
+    },
+    {
+      "line": 51,
+      "text": "到最後只剩我一個人守著心碎",
+      "start_seconds": 237.56,
+      "end_seconds": 246.98,
+      "aligned_word_count": 11,
+      "average_word_probability": 0.0594
+    },
+    {
+      "line": 52,
+      "text": "雨還未停 夜還未醒",
+      "start_seconds": 250.92,
+      "end_seconds": 267.08,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.0444
+    },
+    {
+      "line": 53,
+      "text": "而我還在原地 等你",
+      "start_seconds": 267.08,
+      "end_seconds": 274.04,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.2442
+    }
+  ],
+  "song_id": 34
+}

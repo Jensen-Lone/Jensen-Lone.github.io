@@ -1,0 +1,11 @@
+{
+  "song_id": 41,
+  "song": "刷關不停",
+  "artist": "Jensen Lone",
+  "audio": "music/keep-playing-levels.m4a",
+  "lyrics": "data/lyrics/keep-playing-levels.txt",
+  "engine": "stable-ts 2.19.1 / Whisper base",
+  "status": "alignment_failed",
+  "review_required": true,
+  "error": "Unaligned lyric lines (2/87): 32: — | 41: —"
+}

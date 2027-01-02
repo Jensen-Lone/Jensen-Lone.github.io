@@ -1,0 +1,236 @@
+{
+  "song": "勿朝堂",
+  "artist": "Jensen Lone",
+  "audio": "music/do-not-go-to-court.m4a",
+  "lyrics": "data/lyrics/do-not-go-to-court.txt",
+  "audio_duration_seconds": 229.227,
+  "engine": "stable-ts 2.19.1 / Whisper base",
+  "language": "zh",
+  "alignment_method": "forced alignment using the existing TXT with original line breaks",
+  "nonspeech_skip_seconds": 3.0,
+  "gap_padding": null,
+  "alignment_text_normalized_lines": [],
+  "status": "draft_requires_human_playback_review",
+  "review_required": true,
+  "review_note": "Forced alignment can place lyric text into instrumental sections or shift sung-line starts. Verify every line against actual playback before treating this LRC as final.",
+  "line_count": 27,
+  "lines": [
+    {
+      "line": 1,
+      "text": "灯伲点得慢慢亮",
+      "start_seconds": 16.0,
+      "end_seconds": 21.1,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.0471
+    },
+    {
+      "line": 2,
+      "text": "酒香先到人心上",
+      "start_seconds": 21.1,
+      "end_seconds": 27.18,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3992
+    },
+    {
+      "line": 3,
+      "text": "侬来呀，夜还长",
+      "start_seconds": 27.18,
+      "end_seconds": 33.84,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.084
+    },
+    {
+      "line": 4,
+      "text": "阿拉刚换新罗裳",
+      "start_seconds": 33.84,
+      "end_seconds": 40.6,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.1836
+    },
+    {
+      "line": 5,
+      "text": "锦子软，贴身凉",
+      "start_seconds": 40.6,
+      "end_seconds": 48.6,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.2091
+    },
+    {
+      "line": 6,
+      "text": "走一步，香一行",
+      "start_seconds": 48.6,
+      "end_seconds": 53.7,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.3814
+    },
+    {
+      "line": 7,
+      "text": "金杯勿满偏要晃",
+      "start_seconds": 53.7,
+      "end_seconds": 60.76,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3482
+    },
+    {
+      "line": 8,
+      "text": "一晃就到侬心房",
+      "start_seconds": 60.76,
+      "end_seconds": 67.14,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.14
+    },
+    {
+      "line": 9,
+      "text": "勿讲话，只看我",
+      "start_seconds": 67.14,
+      "end_seconds": 72.98,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.3918
+    },
+    {
+      "line": 10,
+      "text": "眉毛早把话讲光",
+      "start_seconds": 72.98,
+      "end_seconds": 81.32,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.373
+    },
+    {
+      "line": 11,
+      "text": "灯影软来风也香",
+      "start_seconds": 81.32,
+      "end_seconds": 88.04,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.0923
+    },
+    {
+      "line": 12,
+      "text": "侬坐高处我在旁",
+      "start_seconds": 88.04,
+      "end_seconds": 96.18,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.2547
+    },
+    {
+      "line": 13,
+      "text": "勿问今宵为啥醉",
+      "start_seconds": 96.18,
+      "end_seconds": 100.4,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.2748
+    },
+    {
+      "line": 14,
+      "text": "醉了才好慢慢想",
+      "start_seconds": 100.4,
+      "end_seconds": 105.24,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.0699
+    },
+    {
+      "line": 15,
+      "text": "玉箫低低响两声",
+      "start_seconds": 110.24,
+      "end_seconds": 116.8,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.0968
+    },
+    {
+      "line": 16,
+      "text": "古筝弹得人心痒",
+      "start_seconds": 116.8,
+      "end_seconds": 122.74,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.2242
+    },
+    {
+      "line": 17,
+      "text": "阿拉笑得勿出声",
+      "start_seconds": 122.74,
+      "end_seconds": 129.02,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.1994
+    },
+    {
+      "line": 18,
+      "text": "偏偏叫侬坐勿稳",
+      "start_seconds": 129.02,
+      "end_seconds": 137.28,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.1694
+    },
+    {
+      "line": 19,
+      "text": "酒勿烈，夜勿忙",
+      "start_seconds": 137.28,
+      "end_seconds": 143.04,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.1682
+    },
+    {
+      "line": 20,
+      "text": "香烟绕得心发慌",
+      "start_seconds": 143.04,
+      "end_seconds": 150.6,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.2518
+    },
+    {
+      "line": 21,
+      "text": "锦被厚，灯又黄",
+      "start_seconds": 150.6,
+      "end_seconds": 156.7,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.1034
+    },
+    {
+      "line": 22,
+      "text": "这一刻，勿想朝堂",
+      "start_seconds": 156.7,
+      "end_seconds": 166.9,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.2077
+    },
+    {
+      "line": 23,
+      "text": "宫里金银夜夜亮",
+      "start_seconds": 166.9,
+      "end_seconds": 174.72,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.2607
+    },
+    {
+      "line": 24,
+      "text": "哪比侬眼一分光",
+      "start_seconds": 174.72,
+      "end_seconds": 180.86,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.2812
+    },
+    {
+      "line": 25,
+      "text": "若问谁把君心系",
+      "start_seconds": 180.86,
+      "end_seconds": 186.88,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.236
+    },
+    {
+      "line": 26,
+      "text": "阿拉轻声就够当",
+      "start_seconds": 186.88,
+      "end_seconds": 201.92,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3001
+    },
+    {
+      "line": 27,
+      "text": "灯伲留到天要亮",
+      "start_seconds": 201.92,
+      "end_seconds": 214.36,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.1064
+    }
+  ],
+  "song_id": 27
+}

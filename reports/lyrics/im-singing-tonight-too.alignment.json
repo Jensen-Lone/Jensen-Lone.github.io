@@ -1,0 +1,324 @@
+{
+  "song": "今夜も歌ってる",
+  "artist": "Jensen Lone",
+  "audio": "music/im-singing-tonight-too.m4a",
+  "lyrics": "data/lyrics/im-singing-tonight-too.txt",
+  "audio_duration_seconds": 258.554,
+  "engine": "stable-ts 2.19.1 / Whisper base",
+  "language": "ja",
+  "alignment_method": "forced alignment using the existing TXT with original line breaks",
+  "nonspeech_skip_seconds": 3.0,
+  "gap_padding": null,
+  "alignment_text_normalized_lines": [],
+  "status": "draft_requires_human_playback_review",
+  "review_required": true,
+  "review_note": "Forced alignment can place lyric text into instrumental sections or shift sung-line starts. Verify every line against actual playback before treating this LRC as final.",
+  "line_count": 38,
+  "lines": [
+    {
+      "line": 1,
+      "text": "真夜中の街に",
+      "start_seconds": 19.26,
+      "end_seconds": 25.04,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.4191
+    },
+    {
+      "line": 2,
+      "text": "ネオンがやさしく揺れて",
+      "start_seconds": 25.04,
+      "end_seconds": 28.04,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.3974
+    },
+    {
+      "line": 3,
+      "text": "ヘッドフォン越しに",
+      "start_seconds": 28.04,
+      "end_seconds": 33.9,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.5428
+    },
+    {
+      "line": 4,
+      "text": "まだ　生きてるって思えた",
+      "start_seconds": 33.9,
+      "end_seconds": 37.62,
+      "aligned_word_count": 10,
+      "average_word_probability": 0.4661
+    },
+    {
+      "line": 5,
+      "text": "医生说时间走得很快",
+      "start_seconds": 37.62,
+      "end_seconds": 43.4,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.1784
+    },
+    {
+      "line": 6,
+      "text": "可这一刻 我想慢慢来",
+      "start_seconds": 43.4,
+      "end_seconds": 47.8,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.0954
+    },
+    {
+      "line": 7,
+      "text": "心跳还在跟着节奏",
+      "start_seconds": 48.8,
+      "end_seconds": 52.44,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.0842
+    },
+    {
+      "line": 8,
+      "text": "音乐没停 我就还在",
+      "start_seconds": 52.44,
+      "end_seconds": 56.4,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.105
+    },
+    {
+      "line": 9,
+      "text": "I’m still singing tonight",
+      "start_seconds": 56.4,
+      "end_seconds": 58.82,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.4426
+    },
+    {
+      "line": 10,
+      "text": "With the light in my eyes",
+      "start_seconds": 58.82,
+      "end_seconds": 65.12,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.5729
+    },
+    {
+      "line": 11,
+      "text": "Even if tomorrow fades away",
+      "start_seconds": 65.12,
+      "end_seconds": 70.28,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.5156
+    },
+    {
+      "line": 12,
+      "text": "This love will stay",
+      "start_seconds": 70.28,
+      "end_seconds": 74.04,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.4734
+    },
+    {
+      "line": 13,
+      "text": "さよならなんて言わない",
+      "start_seconds": 74.04,
+      "end_seconds": 78.28,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.2058
+    },
+    {
+      "line": 14,
+      "text": "今はただ　歌いたい",
+      "start_seconds": 78.4,
+      "end_seconds": 82.82,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.6229
+    },
+    {
+      "line": 15,
+      "text": "この声が届くなら",
+      "start_seconds": 82.82,
+      "end_seconds": 87.84,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.6214
+    },
+    {
+      "line": 16,
+      "text": "それでいい",
+      "start_seconds": 89.08,
+      "end_seconds": 102.74,
+      "aligned_word_count": 3,
+      "average_word_probability": 0.0013
+    },
+    {
+      "line": 17,
+      "text": "창밖에 비가 내려와",
+      "start_seconds": 102.74,
+      "end_seconds": 104.78,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.1326
+    },
+    {
+      "line": 18,
+      "text": "기억처럼 조용히",
+      "start_seconds": 104.78,
+      "end_seconds": 111.9,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.0555
+    },
+    {
+      "line": 19,
+      "text": "무대 위의 나를",
+      "start_seconds": 111.9,
+      "end_seconds": 113.34,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.0833
+    },
+    {
+      "line": 20,
+      "text": "아직도 사랑해 줄래",
+      "start_seconds": 113.34,
+      "end_seconds": 117.28,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.1401
+    },
+    {
+      "line": 21,
+      "text": "舞台灯亮起那一秒",
+      "start_seconds": 117.86,
+      "end_seconds": 122.5,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.2241
+    },
+    {
+      "line": 22,
+      "text": "世界忽然变得温柔",
+      "start_seconds": 122.56,
+      "end_seconds": 127.4,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.2142
+    },
+    {
+      "line": 23,
+      "text": "就算身体快要停靠",
+      "start_seconds": 127.4,
+      "end_seconds": 132.2,
+      "aligned_word_count": 8,
+      "average_word_probability": 0.1602
+    },
+    {
+      "line": 24,
+      "text": "心还在 为你而跳",
+      "start_seconds": 132.3,
+      "end_seconds": 135.46,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.1904
+    },
+    {
+      "line": 25,
+      "text": "I’m still singing tonight",
+      "start_seconds": 135.46,
+      "end_seconds": 138.16,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.4689
+    },
+    {
+      "line": 26,
+      "text": "For the dreams, for the fights",
+      "start_seconds": 138.16,
+      "end_seconds": 143.3,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.3517
+    },
+    {
+      "line": 27,
+      "text": "Every note is a piece of life",
+      "start_seconds": 143.3,
+      "end_seconds": 150.18,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3522
+    },
+    {
+      "line": 28,
+      "text": "I hold tight",
+      "start_seconds": 150.18,
+      "end_seconds": 153.4,
+      "aligned_word_count": 3,
+      "average_word_probability": 0.236
+    },
+    {
+      "line": 29,
+      "text": "もしも明日がなくても",
+      "start_seconds": 153.4,
+      "end_seconds": 157.72,
+      "aligned_word_count": 9,
+      "average_word_probability": 0.393
+    },
+    {
+      "line": 30,
+      "text": "如果明天不再来",
+      "start_seconds": 157.72,
+      "end_seconds": 162.42,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.088
+    },
+    {
+      "line": 31,
+      "text": "このメロディーが",
+      "start_seconds": 162.42,
+      "end_seconds": 166.3,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.3947
+    },
+    {
+      "line": 32,
+      "text": "请替我 继续爱",
+      "start_seconds": 166.3,
+      "end_seconds": 168.64,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.0902
+    },
+    {
+      "line": 33,
+      "text": "I’m still singing tonight",
+      "start_seconds": 168.64,
+      "end_seconds": 208.66,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.0009
+    },
+    {
+      "line": 34,
+      "text": "（今夜も歌ってる）",
+      "start_seconds": 208.66,
+      "end_seconds": 211.66,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.04
+    },
+    {
+      "line": 35,
+      "text": "사랑을 남기고",
+      "start_seconds": 211.66,
+      "end_seconds": 213.4,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.0
+    },
+    {
+      "line": 36,
+      "text": "让音乐 把我记住",
+      "start_seconds": 213.4,
+      "end_seconds": 223.96,
+      "aligned_word_count": 7,
+      "average_word_probability": 0.076
+    },
+    {
+      "line": 37,
+      "text": "ありがとう　この世界",
+      "start_seconds": 223.96,
+      "end_seconds": 227.6,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.5097
+    },
+    {
+      "line": 38,
+      "text": "音楽と　あなたへ",
+      "start_seconds": 227.6,
+      "end_seconds": 233.1,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.4823
+    }
+  ],
+  "song_id": 36
+}

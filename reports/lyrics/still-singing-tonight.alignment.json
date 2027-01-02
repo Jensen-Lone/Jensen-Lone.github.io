@@ -2,10 +2,24 @@
   "song_id": 24,
   "song": "Still Singing Tonight",
   "artist": "Jensen Lone",
-  "audio": "music/still-singing-tonight.m4a",
-  "lyrics": "data/lyrics/still-singing-tonight.txt",
+  "audio": "./music/still-singing-tonight.m4a",
+  "lyrics": "./data/lyrics/still-singing-tonight.txt",
   "engine": "stable-ts 2.19.1 / Whisper base",
-  "status": "alignment_failed",
+  "status": "needs_manual_source_review",
   "review_required": true,
-  "error": "Unaligned lyric lines (3/33): 26: I’ll leave my song with you | 27: このメロディーが | 28: Guide you through"
+  "reason": "Forced alignment could not place three consecutive mixed-language lines (English/Japanese) in the supplied audio. Verify the lyric/audio match and review those lines manually; no timestamps were fabricated.",
+  "failed_lines": [
+    {
+      "line": 26,
+      "text": "I’ll leave my song with you"
+    },
+    {
+      "line": 27,
+      "text": "このメロディーが"
+    },
+    {
+      "line": 28,
+      "text": "Guide you through"
+    }
+  ]
 }

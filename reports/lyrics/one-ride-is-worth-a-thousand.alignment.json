@@ -1,0 +1,292 @@
+{
+  "song": "一骑当千",
+  "artist": "Jensen Lone",
+  "audio": "music/one-ride-is-worth-a-thousand.m4a",
+  "lyrics": "data/lyrics/one-ride-is-worth-a-thousand.txt",
+  "audio_duration_seconds": 191.123,
+  "engine": "stable-ts 2.19.1 / Whisper base",
+  "language": "zh",
+  "alignment_method": "forced alignment using the existing TXT with original line breaks",
+  "nonspeech_skip_seconds": 3.0,
+  "gap_padding": null,
+  "alignment_text_normalized_lines": [],
+  "status": "draft_requires_human_playback_review",
+  "review_required": true,
+  "review_note": "Forced alignment can place lyric text into instrumental sections or shift sung-line starts. Verify every line against actual playback before treating this LRC as final.",
+  "line_count": 34,
+  "lines": [
+    {
+      "line": 1,
+      "text": "风起——",
+      "start_seconds": 5.08,
+      "end_seconds": 6.62,
+      "aligned_word_count": 3,
+      "average_word_probability": 0.0167
+    },
+    {
+      "line": 2,
+      "text": "血未冷",
+      "start_seconds": 7.58,
+      "end_seconds": 9.74,
+      "aligned_word_count": 3,
+      "average_word_probability": 0.3502
+    },
+    {
+      "line": 3,
+      "text": "天未应",
+      "start_seconds": 9.74,
+      "end_seconds": 12.8,
+      "aligned_word_count": 3,
+      "average_word_probability": 0.3186
+    },
+    {
+      "line": 4,
+      "text": "人先横",
+      "start_seconds": 13.98,
+      "end_seconds": 28.14,
+      "aligned_word_count": 3,
+      "average_word_probability": 0.1821
+    },
+    {
+      "line": 5,
+      "text": "星裂万古夜",
+      "start_seconds": 28.58,
+      "end_seconds": 32.54,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.0858
+    },
+    {
+      "line": 6,
+      "text": "铁马踏天风",
+      "start_seconds": 32.54,
+      "end_seconds": 34.36,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.6245
+    },
+    {
+      "line": 7,
+      "text": "异世一人来",
+      "start_seconds": 34.36,
+      "end_seconds": 35.98,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.4414
+    },
+    {
+      "line": 8,
+      "text": "血写洪武中",
+      "start_seconds": 36.48,
+      "end_seconds": 37.52,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.3216
+    },
+    {
+      "line": 9,
+      "text": "刀光未出鞘",
+      "start_seconds": 37.52,
+      "end_seconds": 39.3,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.1986
+    },
+    {
+      "line": 10,
+      "text": "天地先失声",
+      "start_seconds": 39.86,
+      "end_seconds": 41.02,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.2332
+    },
+    {
+      "line": 11,
+      "text": "若命先低头",
+      "start_seconds": 41.02,
+      "end_seconds": 42.54,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.4263
+    },
+    {
+      "line": 12,
+      "text": "我便先成凶",
+      "start_seconds": 42.54,
+      "end_seconds": 45.04,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.4258
+    },
+    {
+      "line": 13,
+      "text": "我来一骑当千",
+      "start_seconds": 46.44,
+      "end_seconds": 48.24,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.2168
+    },
+    {
+      "line": 14,
+      "text": "阵碎万军寒",
+      "start_seconds": 48.24,
+      "end_seconds": 51.88,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.3815
+    },
+    {
+      "line": 15,
+      "text": "河断随刀走",
+      "start_seconds": 51.88,
+      "end_seconds": 55.26,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.3843
+    },
+    {
+      "line": 16,
+      "text": "天命不敢拦",
+      "start_seconds": 55.26,
+      "end_seconds": 64.16,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.2658
+    },
+    {
+      "line": 17,
+      "text": "重甲压霜雪",
+      "start_seconds": 64.16,
+      "end_seconds": 65.82,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.3838
+    },
+    {
+      "line": 18,
+      "text": "长枪破云关",
+      "start_seconds": 65.82,
+      "end_seconds": 67.5,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.3286
+    },
+    {
+      "line": 19,
+      "text": "龙旗向北指",
+      "start_seconds": 67.5,
+      "end_seconds": 69.22,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.1341
+    },
+    {
+      "line": 20,
+      "text": "我笑镇河山",
+      "start_seconds": 69.22,
+      "end_seconds": 70.9,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.439
+    },
+    {
+      "line": 21,
+      "text": "我来一骑当千",
+      "start_seconds": 70.9,
+      "end_seconds": 74.78,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.0976
+    },
+    {
+      "line": 22,
+      "text": "阵碎万军寒",
+      "start_seconds": 74.78,
+      "end_seconds": 79.26,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.2827
+    },
+    {
+      "line": 23,
+      "text": "河断随刀走",
+      "start_seconds": 79.26,
+      "end_seconds": 81.98,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.3576
+    },
+    {
+      "line": 24,
+      "text": "天命不敢拦",
+      "start_seconds": 81.98,
+      "end_seconds": 101.66,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.1644
+    },
+    {
+      "line": 25,
+      "text": "破阵非为王",
+      "start_seconds": 101.66,
+      "end_seconds": 102.66,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.2871
+    },
+    {
+      "line": 26,
+      "text": "逆天只为战",
+      "start_seconds": 102.74,
+      "end_seconds": 104.2,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.5606
+    },
+    {
+      "line": 27,
+      "text": "若世要我跪",
+      "start_seconds": 104.2,
+      "end_seconds": 105.92,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.5602
+    },
+    {
+      "line": 28,
+      "text": "血火焚苍天",
+      "start_seconds": 105.92,
+      "end_seconds": 112.2,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.2907
+    },
+    {
+      "line": 29,
+      "text": "我来一骑当千",
+      "start_seconds": 112.2,
+      "end_seconds": 115.08,
+      "aligned_word_count": 6,
+      "average_word_probability": 0.1655
+    },
+    {
+      "line": 30,
+      "text": "阵碎万军寒",
+      "start_seconds": 115.08,
+      "end_seconds": 119.02,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.367
+    },
+    {
+      "line": 31,
+      "text": "河断随刀走",
+      "start_seconds": 119.02,
+      "end_seconds": 122.16,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.2999
+    },
+    {
+      "line": 32,
+      "text": "天命不敢拦",
+      "start_seconds": 122.16,
+      "end_seconds": 125.18,
+      "aligned_word_count": 5,
+      "average_word_probability": 0.2898
+    },
+    {
+      "line": 33,
+      "text": "天若不允",
+      "start_seconds": 148.14,
+      "end_seconds": 152.68,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.1503
+    },
+    {
+      "line": 34,
+      "text": "便换人间",
+      "start_seconds": 152.68,
+      "end_seconds": 181.08,
+      "aligned_word_count": 4,
+      "average_word_probability": 0.0857
+    }
+  ],
+  "song_id": 33
+}
