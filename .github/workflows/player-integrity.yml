@@ -49,7 +49,9 @@ jobs:
         run: python3 tests/test_playlist_integrity.py
 
       - name: Test audio alignment pipeline helpers
-        run: python3 tests/test_lrc_alignment.py
+        run: |
+          python3 tests/test_lrc_alignment.py
+          python tools/align_playlist.py --help > /dev/null
 
       - name: Install audio alignment runtime
         if: github.event_name == 'push' && (contains(github.event.head_commit.message, '[align-first-song]') || contains(github.event.head_commit.message, '[align-all-songs]'))

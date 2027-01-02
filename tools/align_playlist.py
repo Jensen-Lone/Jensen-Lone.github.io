@@ -8,7 +8,11 @@ import json
 import sys
 from pathlib import Path
 
-from tools.align_lyrics import align_with_model
+try:
+    from tools.align_lyrics import align_with_model
+except ModuleNotFoundError:
+    # Direct execution puts tools/ (not the repository root) on sys.path.
+    from align_lyrics import align_with_model
 
 
 LANGUAGE_BY_GENRE = {
