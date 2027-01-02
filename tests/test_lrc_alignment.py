@@ -11,9 +11,27 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from tools.align_lyrics import build_lrc, format_lrc_timestamp, read_lyric_lines
+from tools.align_playlist import language_for_genre
 
 
 class LrcAlignmentTests(unittest.TestCase):
+    def test_lrc_metadata_uses_song_and_language_arguments(self):
+        lines = ["第一句"]
+        segments = [SimpleNamespace(start=1.0, end=2.0, words=[])]
+        lrc, _ = build_lrc(lines, segments, 5.0, "測試歌曲", "Jensen Lone", "ja")
+        self.assertIn("[ti:測試歌曲]", lrc)
+        self.assertIn("[la:ja]", lrc)
+
+    def test_playlist_genres_map_to_supported_whisper_languages(self):
+        self.assertEqual(language_for_genre("Cantonpop"), "zh")
+        self.assertEqual(language_for_genre("古风"), "zh")
+        self.assertEqual(language_for_genre("国语"), "zh")
+        self.assertEqual(language_for_genre("J-Pop"), "ja")
+        self.assertEqual(language_for_genre("English"), "en")
+        self.assertEqual(language_for_genre("French"), "fr")
+        with self.assertRaises(ValueError):
+            language_for_genre("Unknown")
+
     def test_formats_centisecond_timestamps(self):
         self.assertEqual(format_lrc_timestamp(0), "[00:00.00]")
         self.assertEqual(format_lrc_timestamp(61.239), "[01:01.24]")

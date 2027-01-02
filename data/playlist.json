@@ -17,7 +17,8 @@
       "genre": "Cantonpop",
       "src": "./music/lying-in-the-spring-breeze-with-you.m4a",
       "cover": "./assets/lying-in-the-spring-breeze-with-you.jpg",
-      "lyric": "./data/lyrics/lying-in-the-spring-breeze-with-you.txt"
+      "lyric": "./data/lyrics/lying-in-the-spring-breeze-with-you.txt",
+      "lyricSync": "./data/lyrics/lying-in-the-spring-breeze-with-you.lrc"
     },
     {
       "id": 3,
@@ -26,7 +27,8 @@
       "genre": "Cantonpop",
       "src": "./music/dont-back-down.m4a",
       "cover": "./assets/dont-back-down.jpg",
-      "lyric": "./data/lyrics/dont-back-down.txt"
+      "lyric": "./data/lyrics/dont-back-down.txt",
+      "lyricSync": "./data/lyrics/dont-back-down.lrc"
     },
     {
       "id": 4,
@@ -35,7 +37,8 @@
       "genre": "Cantonpop",
       "src": "./music/spring-summer-autumn-and-winter.m4a",
       "cover": "./assets/spring-summer-autumn-and-winter.jpg",
-      "lyric": "./data/lyrics/spring-summer-autumn-and-winter.txt"
+      "lyric": "./data/lyrics/spring-summer-autumn-and-winter.txt",
+      "lyricSync": "./data/lyrics/spring-summer-autumn-and-winter.lrc"
     },
     {
       "id": 5,
@@ -44,7 +47,8 @@
       "genre": "Cantonpop",
       "src": "./music/waiting-for-you-to-wear-a-suit.m4a",
       "cover": "./assets/waiting-for-you-to-wear-a-suit.jpg",
-      "lyric": "./data/lyrics/waiting-for-you-to-wear-a-suit.txt"
+      "lyric": "./data/lyrics/waiting-for-you-to-wear-a-suit.txt",
+      "lyricSync": "./data/lyrics/waiting-for-you-to-wear-a-suit.lrc"
     },
     {
       "id": 6,
@@ -53,7 +57,8 @@
       "genre": "Cantonpop",
       "src": "./music/wedding-dress-in-the-wind.m4a",
       "cover": "./assets/wedding-dress-in-the-wind.jpg",
-      "lyric": "./data/lyrics/wedding-dress-in-the-wind.txt"
+      "lyric": "./data/lyrics/wedding-dress-in-the-wind.txt",
+      "lyricSync": "./data/lyrics/wedding-dress-in-the-wind.lrc"
     },
     {
       "id": 7,
@@ -62,7 +67,8 @@
       "genre": "Cantonpop",
       "src": "./music/kick-myself-out.m4a",
       "cover": "./assets/kick-myself-out.jpg",
-      "lyric": "./data/lyrics/kick-myself-out.txt"
+      "lyric": "./data/lyrics/kick-myself-out.txt",
+      "lyricSync": "./data/lyrics/kick-myself-out.lrc"
     },
     {
       "id": 8,
@@ -71,7 +77,8 @@
       "genre": "Cantonpop",
       "src": "./music/neon-illuminates-the-night-sky.m4a",
       "cover": "./assets/neon-illuminates-the-night-sky.jpg",
-      "lyric": "./data/lyrics/neon-illuminates-the-night-sky.txt"
+      "lyric": "./data/lyrics/neon-illuminates-the-night-sky.txt",
+      "lyricSync": "./data/lyrics/neon-illuminates-the-night-sky.lrc"
     },
     {
       "id": 9,
@@ -80,7 +87,8 @@
       "genre": "Cantonpop",
       "src": "./music/you-are-not-here-I-am-still-here.m4a",
       "cover": "./assets/you-are-not-here-I-am-still-here.jpg",
-      "lyric": "./data/lyrics/you-are-not-here-I-am-still-here.txt"
+      "lyric": "./data/lyrics/you-are-not-here-I-am-still-here.txt",
+      "lyricSync": "./data/lyrics/you-are-not-here-I-am-still-here.lrc"
     },
     {
       "id": 10,
@@ -89,7 +97,8 @@
       "genre": "Cantonpop",
       "src": "./music/small-world.m4a",
       "cover": "./assets/small-world.jpg",
-      "lyric": "./data/lyrics/small-world.txt"
+      "lyric": "./data/lyrics/small-world.txt",
+      "lyricSync": "./data/lyrics/small-world.lrc"
     },
     {
       "id": 11,
@@ -98,7 +107,8 @@
       "genre": "Cantonpop",
       "src": "./music/another-spring.m4a",
       "cover": "./assets/another-spring.jpg",
-      "lyric": "./data/lyrics/another-spring.txt"
+      "lyric": "./data/lyrics/another-spring.txt",
+      "lyricSync": "./data/lyrics/another-spring.lrc"
     },
     {
       "id": 12,
@@ -107,7 +117,8 @@
       "genre": "Cantonpop",
       "src": "./music/rainbow-village.m4a",
       "cover": "./assets/rainbow-village.jpg",
-      "lyric": "./data/lyrics/rainbow-village.txt"
+      "lyric": "./data/lyrics/rainbow-village.txt",
+      "lyricSync": "./data/lyrics/rainbow-village.lrc"
     },
     {
       "id": 13,
@@ -116,7 +127,8 @@
       "genre": "Cantonpop",
       "src": "./music/give-you-warning.m4a",
       "cover": "./assets/give-you-warning.jpg",
-      "lyric": "./data/lyrics/give-you-warning.txt"
+      "lyric": "./data/lyrics/give-you-warning.txt",
+      "lyricSync": "./data/lyrics/give-you-warning.lrc"
     },
     {
       "id": 14,
@@ -125,7 +137,8 @@
       "genre": "Cantonpop",
       "src": "./music/continue-to-love.m4a",
       "cover": "./assets/continue-to-love.jpg",
-      "lyric": "./data/lyrics/continue-to-love.txt"
+      "lyric": "./data/lyrics/continue-to-love.txt",
+      "lyricSync": "./data/lyrics/continue-to-love.lrc"
     },
     {
       "id": 15,
@@ -134,7 +147,8 @@
       "genre": "Cantonpop",
       "src": "./music/old-dream.m4a",
       "cover": "./assets/old-dream.jpg",
-      "lyric": "./data/lyrics/old-dream.txt"
+      "lyric": "./data/lyrics/old-dream.txt",
+      "lyricSync": "./data/lyrics/old-dream.lrc"
     },
     {
       "id": 16,
@@ -143,7 +157,8 @@
       "genre": "Cantonpop",
       "src": "./music/still-awake-at-night.m4a",
       "cover": "./assets/still-awake-at-night.jpg",
-      "lyric": "./data/lyrics/still-awake-at-night.txt"
+      "lyric": "./data/lyrics/still-awake-at-night.txt",
+      "lyricSync": "./data/lyrics/still-awake-at-night.lrc"
     },
     {
       "id": 17,
@@ -152,7 +167,8 @@
       "genre": "Cantonpop",
       "src": "./music/i-wish-you-a-bright-future.m4a",
       "cover": "./assets/i-wish-you-a-bright-future.jpg",
-      "lyric": "./data/lyrics/i-wish-you-a-bright-future.txt"
+      "lyric": "./data/lyrics/i-wish-you-a-bright-future.txt",
+      "lyricSync": "./data/lyrics/i-wish-you-a-bright-future.lrc"
     },
     {
       "id": 18,
@@ -161,7 +177,8 @@
       "genre": "古风",
       "src": "./music/a-half-smile-that-lasts-until-old-age.m4a",
       "cover": "./assets/a-half-smile-that-lasts-until-old-age.jpg",
-      "lyric": "./data/lyrics/a-half-smile-that-lasts-until-old-age.txt"
+      "lyric": "./data/lyrics/a-half-smile-that-lasts-until-old-age.txt",
+      "lyricSync": "./data/lyrics/a-half-smile-that-lasts-until-old-age.lrc"
     },
     {
       "id": 19,
@@ -170,7 +187,8 @@
       "genre": "古风",
       "src": "./music/there-is-no-answer-in-the-martial-arts-world.m4a",
       "cover": "./assets/there-is-no-answer-in-the-martial-arts-world.jpg",
-      "lyric": "./data/lyrics/there-is-no-answer-in-the-martial-arts-world.txt"
+      "lyric": "./data/lyrics/there-is-no-answer-in-the-martial-arts-world.txt",
+      "lyricSync": "./data/lyrics/there-is-no-answer-in-the-martial-arts-world.lrc"
     },
     {
       "id": 20,
@@ -179,7 +197,8 @@
       "genre": "古风",
       "src": "./music/wang-erxiao-joined-the-army.m4a",
       "cover": "./assets/wang-erxiao-joined-the-army.jpg",
-      "lyric": "./data/lyrics/wang-erxiao-joined-the-army.txt"
+      "lyric": "./data/lyrics/wang-erxiao-joined-the-army.txt",
+      "lyricSync": "./data/lyrics/wang-erxiao-joined-the-army.lrc"
     },
     {
       "id": 21,
@@ -188,7 +207,8 @@
       "genre": "古风",
       "src": "./music/changjie-liquor.m4a",
       "cover": "./assets/changjie-liquor.jpg",
-      "lyric": "./data/lyrics/changjie-liquor.txt"
+      "lyric": "./data/lyrics/changjie-liquor.txt",
+      "lyricSync": "./data/lyrics/changjie-liquor.lrc"
     },
     {
       "id": 22,
@@ -197,7 +217,8 @@
       "genre": "J-Pop",
       "src": "./music/summer-memory.m4a",
       "cover": "./assets/summer-memory.jpg",
-      "lyric": "./data/lyrics/summer-memory.txt"
+      "lyric": "./data/lyrics/summer-memory.txt",
+      "lyricSync": "./data/lyrics/summer-memory.lrc"
     },
     {
       "id": 23,
@@ -206,7 +227,8 @@
       "genre": "English",
       "src": "./music/stay-close.m4a",
       "cover": "./assets/stay-close.jpg",
-      "lyric": "./data/lyrics/stay-close.txt"
+      "lyric": "./data/lyrics/stay-close.txt",
+      "lyricSync": "./data/lyrics/stay-close.lrc"
     },
     {
       "id": 24,
@@ -215,7 +237,8 @@
       "genre": "J-Pop",
       "src": "./music/still-singing-tonight.m4a",
       "cover": "./assets/still-singing-tonight.jpg",
-      "lyric": "./data/lyrics/still-singing-tonight.txt"
+      "lyric": "./data/lyrics/still-singing-tonight.txt",
+      "lyricSync": "./data/lyrics/still-singing-tonight.lrc"
     },
     {
       "id": 25,
@@ -224,7 +247,8 @@
       "genre": "古风",
       "src": "./music/sword-dream.m4a",
       "cover": "./assets/sword-dream.jpg",
-      "lyric": "./data/lyrics/sword-dream.txt"
+      "lyric": "./data/lyrics/sword-dream.txt",
+      "lyricSync": "./data/lyrics/sword-dream.lrc"
     },
     {
       "id": 26,
@@ -233,7 +257,8 @@
       "genre": "J-Pop",
       "src": "./music/after-the-light.m4a",
       "cover": "./assets/after-the-light.jpg",
-      "lyric": "./data/lyrics/after-the-light.txt"
+      "lyric": "./data/lyrics/after-the-light.txt",
+      "lyricSync": "./data/lyrics/after-the-light.lrc"
     },
     {
       "id": 27,
@@ -242,7 +267,8 @@
       "genre": "古风",
       "src": "./music/do-not-go-to-court.m4a",
       "cover": "./assets/do-not-go-to-court.jpg",
-      "lyric": "./data/lyrics/do-not-go-to-court.txt"
+      "lyric": "./data/lyrics/do-not-go-to-court.txt",
+      "lyricSync": "./data/lyrics/do-not-go-to-court.lrc"
     },
     {
       "id": 28,
@@ -251,7 +277,8 @@
       "genre": "古风",
       "src": "./music/raindrops-in-the-alley.m4a",
       "cover": "./assets/raindrops-in-the-alley.jpg",
-      "lyric": "./data/lyrics/raindrops-in-the-alley.txt"
+      "lyric": "./data/lyrics/raindrops-in-the-alley.txt",
+      "lyricSync": "./data/lyrics/raindrops-in-the-alley.lrc"
     },
     {
       "id": 29,
@@ -260,7 +287,8 @@
       "genre": "古风",
       "src": "./music/grudges-and-right-and-wrong.m4a",
       "cover": "./assets/grudges-and-right-and-wrong.jpg",
-      "lyric": "./data/lyrics/grudges-and-right-and-wrong.txt"
+      "lyric": "./data/lyrics/grudges-and-right-and-wrong.txt",
+      "lyricSync": "./data/lyrics/grudges-and-right-and-wrong.lrc"
     },
     {
       "id": 30,
@@ -269,7 +297,8 @@
       "genre": "古风",
       "src": "./music/never-happy.m4a",
       "cover": "./assets/never-happy.jpg",
-      "lyric": "./data/lyrics/never-happy.txt"
+      "lyric": "./data/lyrics/never-happy.txt",
+      "lyricSync": "./data/lyrics/never-happy.lrc"
     },
     {
       "id": 31,
@@ -278,7 +307,8 @@
       "genre": "古风",
       "src": "./music/god-of-destiny.m4a",
       "cover": "./assets/god-of-destiny.jpg",
-      "lyric": "./data/lyrics/god-of-destiny.txt"
+      "lyric": "./data/lyrics/god-of-destiny.txt",
+      "lyricSync": "./data/lyrics/god-of-destiny.lrc"
     },
     {
       "id": 32,
@@ -287,7 +317,8 @@
       "genre": "古风",
       "src": "./music/if-god-doesnot-allow-it.m4a",
       "cover": "./assets/if-god-doesnot-allow-it.jpg",
-      "lyric": "./data/lyrics/if-god-doesnot-allow-it.txt"
+      "lyric": "./data/lyrics/if-god-doesnot-allow-it.txt",
+      "lyricSync": "./data/lyrics/if-god-doesnot-allow-it.lrc"
     },
     {
       "id": 33,
@@ -296,7 +327,8 @@
       "genre": "古风",
       "src": "./music/one-ride-is-worth-a-thousand.m4a",
       "cover": "./assets/one-ride-is-worth-a-thousand.jpg",
-      "lyric": "./data/lyrics/one-ride-is-worth-a-thousand.txt"
+      "lyric": "./data/lyrics/one-ride-is-worth-a-thousand.txt",
+      "lyricSync": "./data/lyrics/one-ride-is-worth-a-thousand.lrc"
     },
     {
       "id": 34,
@@ -305,7 +337,8 @@
       "genre": "国语",
       "src": "./music/memories-are-a-sin.m4a",
       "cover": "./assets/memories-are-a-sin.jpg",
-      "lyric": "./data/lyrics/memories-are-a-sin.txt"
+      "lyric": "./data/lyrics/memories-are-a-sin.txt",
+      "lyricSync": "./data/lyrics/memories-are-a-sin.lrc"
     },
     {
       "id": 35,
@@ -314,7 +347,8 @@
       "genre": "国语",
       "src": "./music/goodbye-summer.m4a",
       "cover": "./assets/goodbye-summer.jpg",
-      "lyric": "./data/lyrics/goodbye-summer.txt"
+      "lyric": "./data/lyrics/goodbye-summer.txt",
+      "lyricSync": "./data/lyrics/goodbye-summer.lrc"
     },
     {
       "id": 36,
@@ -323,7 +357,8 @@
       "genre": "J-Pop",
       "src": "./music/im-singing-tonight-too.m4a",
       "cover": "./assets/im-singing-tonight-too.jpg",
-      "lyric": "./data/lyrics/im-singing-tonight-too.txt"
+      "lyric": "./data/lyrics/im-singing-tonight-too.txt",
+      "lyricSync": "./data/lyrics/im-singing-tonight-too.lrc"
     },
     {
       "id": 37,
@@ -332,7 +367,8 @@
       "genre": "古风",
       "src": "./music/floating-life-dream.m4a",
       "cover": "./assets/floating-life-dream.jpg",
-      "lyric": "./data/lyrics/floating-life-dream.txt"
+      "lyric": "./data/lyrics/floating-life-dream.txt",
+      "lyricSync": "./data/lyrics/floating-life-dream.lrc"
     },
     {
       "id": 38,
@@ -341,7 +377,8 @@
       "genre": "J-Pop",
       "src": "./music/magic-parasol.m4a",
       "cover": "./assets/magic-parasol.jpg",
-      "lyric": "./data/lyrics/magic-parasol.txt"
+      "lyric": "./data/lyrics/magic-parasol.txt",
+      "lyricSync": "./data/lyrics/magic-parasol.lrc"
     },
     {
       "id": 39,
@@ -350,7 +387,8 @@
       "genre": "古风",
       "src": "./music/crossing-the-red-dust.m4a",
       "cover": "./assets/crossing-the-red-dust.jpg",
-      "lyric": "./data/lyrics/crossing-the-red-dust.txt"
+      "lyric": "./data/lyrics/crossing-the-red-dust.txt",
+      "lyricSync": "./data/lyrics/crossing-the-red-dust.lrc"
     },
     {
       "id": 40,
@@ -359,7 +397,8 @@
       "genre": "Cantonpop",
       "src": "./music/sip-your-tea-slowly.m4a",
       "cover": "./assets/sip-your-tea-slowly.jpg",
-      "lyric": "./data/lyrics/sip-your-tea-slowly.txt"
+      "lyric": "./data/lyrics/sip-your-tea-slowly.txt",
+      "lyricSync": "./data/lyrics/sip-your-tea-slowly.lrc"
     },
     {
       "id": 41,
@@ -368,7 +407,8 @@
       "genre": "Cantonpop",
       "src": "./music/keep-playing-levels.m4a",
       "cover": "./assets/keep-playing-levels.jpg",
-      "lyric": "./data/lyrics/keep-playing-levels.txt"
+      "lyric": "./data/lyrics/keep-playing-levels.txt",
+      "lyricSync": "./data/lyrics/keep-playing-levels.lrc"
     },
     {
       "id": 42,
@@ -377,7 +417,8 @@
       "genre": "J-Pop",
       "src": "./music/last-train-that-day.m4a",
       "cover": "./assets/last-train-that-day.jpg",
-      "lyric": "./data/lyrics/last-train-that-day.txt"
+      "lyric": "./data/lyrics/last-train-that-day.txt",
+      "lyricSync": "./data/lyrics/last-train-that-day.lrc"
     },
     {
       "id": 43,
@@ -386,7 +427,8 @@
       "genre": "古风",
       "src": "./music/all-given-to-the-wind.m4a",
       "cover": "./assets/all-given-to-the-wind.jpg",
-      "lyric": "./data/lyrics/all-given-to-the-wind.txt"
+      "lyric": "./data/lyrics/all-given-to-the-wind.txt",
+      "lyricSync": "./data/lyrics/all-given-to-the-wind.lrc"
     },
     {
       "id": 44,
@@ -395,7 +437,8 @@
       "genre": "Cantonpop",
       "src": "./music/red-terrace -without-end.m4a",
       "cover": "./assets/red-terrace -without-end.jpg",
-      "lyric": "./data/lyrics/red-terrace -without-end.txt"
+      "lyric": "./data/lyrics/red-terrace -without-end.txt",
+      "lyricSync": "./data/lyrics/red-terrace -without-end.lrc"
     },
     {
       "id": 45,
@@ -404,7 +447,8 @@
       "genre": "Cantonpop",
       "src": "./music/go-waves.m4a",
       "cover": "./assets/go-waves.jpg",
-      "lyric": "./data/lyrics/go-waves.txt"
+      "lyric": "./data/lyrics/go-waves.txt",
+      "lyricSync": "./data/lyrics/go-waves.lrc"
     },
     {
       "id": 46,
@@ -413,7 +457,8 @@
       "genre": "Cantonpop",
       "src": "./music/seventeen-of-summer.m4a",
       "cover": "./assets/seventeen-of-summer.jpg",
-      "lyric": "./data/lyrics/seventeen-of-summer.txt"
+      "lyric": "./data/lyrics/seventeen-of-summer.txt",
+      "lyricSync": "./data/lyrics/seventeen-of-summer.lrc"
     },
     {
       "id": 47,
@@ -422,7 +467,8 @@
       "genre": "Cantonpop",
       "src": "./music/heartbeat-miss-half-a-beat.m4a",
       "cover": "./assets/heartbeat-miss-half-a-beat.jpg",
-      "lyric": "./data/lyrics/heartbeat-miss-half-a-beat.txt"
+      "lyric": "./data/lyrics/heartbeat-miss-half-a-beat.txt",
+      "lyricSync": "./data/lyrics/heartbeat-miss-half-a-beat.lrc"
     },
     {
       "id": 48,
@@ -431,7 +477,8 @@
       "genre": "J-Pop",
       "src": "./music/blame-me-blame-you-too.m4a",
       "cover": "./assets/blame-me-blame-you-too.jpg",
-      "lyric": "./data/lyrics/blame-me-blame-you-too.txt"
+      "lyric": "./data/lyrics/blame-me-blame-you-too.txt",
+      "lyricSync": "./data/lyrics/blame-me-blame-you-too.lrc"
     },
     {
       "id": 49,
@@ -440,7 +487,8 @@
       "genre": "J-Pop",
       "src": "./music/before-rain-stops.m4a",
       "cover": "./assets/before-rain-stops.jpg",
-      "lyric": "./data/lyrics/before-rain-stops.txt"
+      "lyric": "./data/lyrics/before-rain-stops.txt",
+      "lyricSync": "./data/lyrics/before-rain-stops.lrc"
     },
     {
       "id": 50,
@@ -449,7 +497,8 @@
       "genre": "古风",
       "src": "./music/desert-song.m4a",
       "cover": "./assets/desert-song.jpg",
-      "lyric": "./data/lyrics/desert-song.txt"
+      "lyric": "./data/lyrics/desert-song.txt",
+      "lyricSync": "./data/lyrics/desert-song.lrc"
     },
     {
       "id": 51,
@@ -458,7 +507,8 @@
       "genre": "古风",
       "src": "./music/feng-siniang.m4a",
       "cover": "./assets/feng-siniang.jpg",
-      "lyric": "./data/lyrics/feng-siniang.txt"
+      "lyric": "./data/lyrics/feng-siniang.txt",
+      "lyricSync": "./data/lyrics/feng-siniang.lrc"
     },
     {
       "id": 52,
@@ -467,7 +517,8 @@
       "genre": "French",
       "src": "./music/moonlight-lily.m4a",
       "cover": "./assets/moonlight-lily.jpg",
-      "lyric": "./data/lyrics/moonlight-lily.txt"
+      "lyric": "./data/lyrics/moonlight-lily.txt",
+      "lyricSync": "./data/lyrics/moonlight-lily.lrc"
     },
     {
       "id": 53,
@@ -476,7 +527,8 @@
       "genre": "国语",
       "src": "./music/mended-summer-for-you.m4a",
       "cover": "./assets/mended-summer-for-you.jpg",
-      "lyric": "./data/lyrics/mended-summer-for-you.txt"
+      "lyric": "./data/lyrics/mended-summer-for-you.txt",
+      "lyricSync": "./data/lyrics/mended-summer-for-you.lrc"
     },
     {
       "id": 54,
@@ -485,7 +537,8 @@
       "genre": "古风",
       "src": "./music/mist-veils-chilly-waters.m4a",
       "cover": "./assets/mist-veils-chilly-waters.jpg",
-      "lyric": "./data/lyrics/mist-veils-chilly-waters.txt"
+      "lyric": "./data/lyrics/mist-veils-chilly-waters.txt",
+      "lyricSync": "./data/lyrics/mist-veils-chilly-waters.lrc"
     },
     {
       "id": 55,
@@ -494,7 +547,8 @@
       "genre": "J-Pop",
       "src": "./music/summer-left-behind.m4a",
       "cover": "./assets/summer-left-behind.jpg",
-      "lyric": "./data/lyrics/summer-left-behind.txt"
+      "lyric": "./data/lyrics/summer-left-behind.txt",
+      "lyricSync": "./data/lyrics/summer-left-behind.lrc"
     },
     {
       "id": 56,
@@ -503,7 +557,8 @@
       "genre": "J-Pop",
       "src": "./music/morning-wind-died-down.m4a",
       "cover": "./assets/morning-wind-died-down.jpg",
-      "lyric": "./data/lyrics/morning-wind-died-down.txt"
+      "lyric": "./data/lyrics/morning-wind-died-down.txt",
+      "lyricSync": "./data/lyrics/morning-wind-died-down.lrc"
     },
     {
       "id": 57,
@@ -512,7 +567,8 @@
       "genre": "Cantonpop",
       "src": "./music/8-gale-signal-has-passed.m4a",
       "cover": "./assets/8-gale-signal-has-passed.jpg",
-      "lyric": "./data/lyrics/8-gale-signal-has-passed.txt"
+      "lyric": "./data/lyrics/8-gale-signal-has-passed.txt",
+      "lyricSync": "./data/lyrics/8-gale-signal-has-passed.lrc"
     },
     {
       "id": 58,
@@ -521,7 +577,8 @@
       "genre": "J-Pop",
       "src": "./music/rainy-jimbocho.m4a",
       "cover": "./assets/rainy-jimbocho.jpg",
-      "lyric": "./data/lyrics/rainy-jimbocho.txt"
+      "lyric": "./data/lyrics/rainy-jimbocho.txt",
+      "lyricSync": "./data/lyrics/rainy-jimbocho.lrc"
     },
     {
       "id": 59,
@@ -530,7 +587,8 @@
       "genre": "J-Pop",
       "src": "./music/morning-left-kochi.m4a",
       "cover": "./assets/morning-left-kochi.jpg",
-      "lyric": "./data/lyrics/morning-left-kochi.txt"
+      "lyric": "./data/lyrics/morning-left-kochi.txt",
+      "lyricSync": "./data/lyrics/morning-left-kochi.lrc"
     },
     {
       "id": 60,
@@ -539,7 +597,8 @@
       "genre": "J-Pop",
       "src": "./music/themorning-left-kochi.m4a",
       "cover": "./assets/themorning-left-kochi.jpg",
-      "lyric": "./data/lyrics/themorning-left-kochi.txt"
+      "lyric": "./data/lyrics/themorning-left-kochi.txt",
+      "lyricSync": "./data/lyrics/themorning-left-kochi.lrc"
     },
     {
       "id": 61,
@@ -548,7 +607,8 @@
       "genre": "J-Pop",
       "src": "./music/never-got -me.m4a",
       "cover": "./assets/never-got -me.jpg",
-      "lyric": "./data/lyrics/never-got -me.txt"
+      "lyric": "./data/lyrics/never-got -me.txt",
+      "lyricSync": "./data/lyrics/never-got -me.lrc"
     },
     {
       "id": 62,
@@ -557,7 +617,8 @@
       "genre": "English",
       "src": "./music/somewhere-quiet.m4a",
       "cover": "./assets/somewhere-quiet.jpg",
-      "lyric": "./data/lyrics/somewhere-quiet.txt"
+      "lyric": "./data/lyrics/somewhere-quiet.txt",
+      "lyricSync": "./data/lyrics/somewhere-quiet.lrc"
     }
   ]
 }

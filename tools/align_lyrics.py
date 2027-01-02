@@ -45,7 +45,10 @@ def _word_metrics(segment: object) -> tuple[int, float | None]:
     return len(words), average
 
 
-def build_lrc(lines: list[str], segments: Iterable[object], duration: float) -> tuple[str, list[dict]]:
+def build_lrc(
+    lines: list[str], segments: Iterable[object], duration: float,
+    title: str = "三點半陽光", artist: str = "Jensen Lone", language: str = "zh",
+) -> tuple[str, list[dict]]:
     aligned = list(segments)
     if len(aligned) != len(lines):
         raise ValueError(
@@ -55,7 +58,7 @@ def build_lrc(lines: list[str], segments: Iterable[object], duration: float) -> 
     if not math.isfinite(duration) or duration <= 0:
         raise ValueError(f"Invalid audio duration: {duration!r}")
 
-    output = ["[ti:三點半陽光]", "[ar:Jensen Lone]", "[la:zh]"]
+    output = [f"[ti:{title}]", f"[ar:{artist}]", f"[la:{language}]"]
     report_lines = []
     previous_start = -1.0
 
@@ -109,7 +112,7 @@ def probe_duration(audio_path: Path) -> float:
         raise RuntimeError("ffprobe did not return a valid audio duration") from error
 
 
-def run_alignment(audio_path: Path, lyric_path: Path, model_name: str, language: str):
+def align_with_model(model, audio_path: Path, lyric_path: Path, language: str, title: str, artist: str):
     try:
         import stable_whisper
     except ImportError as error:
@@ -119,9 +122,7 @@ def run_alignment(audio_path: Path, lyric_path: Path, model_name: str, language:
 
     lines = read_lyric_lines(lyric_path)
     duration = probe_duration(audio_path)
-    print(f"Loading Whisper model: {model_name} (CPU)")
-    model = stable_whisper.load_model(model_name, device="cpu", dq=True)
-    print(f"Aligning {len(lines)} lyric lines against {duration:.2f}s of audio")
+    print(f"Aligning {len(lines)} lyric lines against {duration:.2f}s of audio: {title}", flush=True)
     result = model.align(
         str(audio_path),
         "\n".join(lines),
@@ -133,10 +134,10 @@ def run_alignment(audio_path: Path, lyric_path: Path, model_name: str, language:
     )
     if result is None:
         raise RuntimeError("stable-ts returned no alignment result")
-    lrc_content, report_lines = build_lrc(lines, result.segments, duration)
+    lrc_content, report_lines = build_lrc(lines, result.segments, duration, title, artist, language)
     return lrc_content, {
-        "song": "三點半陽光",
-        "artist": "Jensen Lone",
+        "song": title,
+        "artist": artist,
         "audio": str(audio_path),
         "lyrics": str(lyric_path),
         "audio_duration_seconds": round(duration, 3),
@@ -155,6 +156,21 @@ def run_alignment(audio_path: Path, lyric_path: Path, model_name: str, language:
         "lines": report_lines,
     }
 
+
+
+def run_alignment(audio_path: Path, lyric_path: Path, model_name: str, language: str):
+    try:
+        import stable_whisper
+    except ImportError as error:
+        raise RuntimeError(
+            "stable-ts is not installed; install requirements-audio.txt first"
+        ) from error
+
+    print(f"Loading Whisper model: {model_name} (CPU)", flush=True)
+    model = stable_whisper.load_model(model_name, device="cpu", dq=True)
+    return align_with_model(
+        model, audio_path, lyric_path, language, "三點半陽光", "Jensen Lone"
+    )
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
