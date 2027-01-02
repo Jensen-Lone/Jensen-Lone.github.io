@@ -95,6 +95,78 @@ jobs:
           echo "AUDIO_PATH=$AUDIO_PATH" >> "$GITHUB_ENV"
           echo "AUDIO_TITLE=$AUDIO_TITLE" >> "$GITHUB_ENV"
 
+      - name: Inspect M4A container atom placement (read-only)
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json, pathlib
+          playlist = json.loads(pathlib.Path("data/playlist.json").read_text(encoding="utf-8"))
+          results = []
+          errors = []
+          for song in playlist["songs"]:
+              path = pathlib.Path(song["src"].removeprefix("./"))
+              item = {"id": song.get("id"), "title": song.get("title"), "path": str(path)}
+              try:
+                  size = path.stat().st_size
+                  offset = 0
+                  atoms = []
+                  with path.open("rb") as stream:
+                      while offset + 8 <= size:
+                          stream.seek(offset)
+                          header = stream.read(8)
+                          atom_size = int.from_bytes(header[:4], "big")
+                          atom_type = header[4:8].decode("latin-1")
+                          header_size = 8
+                          if atom_size == 1:
+                              extended = stream.read(8)
+                              if len(extended) != 8:
+                                  raise ValueError("truncated extended atom header")
+                              atom_size = int.from_bytes(extended, "big")
+                              header_size = 16
+                          elif atom_size == 0:
+                              atom_size = size - offset
+                          if atom_size < header_size or offset + atom_size > size:
+                              raise ValueError(f"invalid {atom_type} atom size {atom_size} at {offset}")
+                          atoms.append({"type": atom_type, "offset": offset, "size": atom_size})
+                          offset += atom_size
+                  moov = next((a for a in atoms if a["type"] == "moov"), None)
+                  mdat = next((a for a in atoms if a["type"] == "mdat"), None)
+                  item.update({
+                      "file_size_bytes": size,
+                      "top_level_atoms": atoms,
+                      "moov_offset": moov["offset"] if moov else None,
+                      "mdat_offset": mdat["offset"] if mdat else None,
+                      "moov_before_mdat": bool(moov and mdat and moov["offset"] < mdat["offset"]),
+                      "has_moov": moov is not None,
+                      "has_mdat": mdat is not None
+                  })
+                  if not moov or not mdat:
+                      errors.append(f'{song.get("title")}: missing moov or mdat atom')
+              except Exception as exc:
+                  item["error"] = str(exc)
+                  errors.append(f'{song.get("title")}: {exc}')
+              results.append(item)
+          pathlib.Path("diagnostic-report/m4a-container-layout.json").write_text(
+              json.dumps(results, ensure_ascii=False, indent=2), encoding="utf-8"
+          )
+          fast = sum(x.get("moov_before_mdat", False) for x in results)
+          summary = [
+              "# M4A container layout scan",
+              "",
+              f"- Playlist entries: {len(playlist['songs'])}",
+              f"- Files with moov before mdat: {fast}",
+              f"- Files with moov after mdat: {sum(x.get('has_moov') and x.get('has_mdat') and not x.get('moov_before_mdat') for x in results)}",
+              f"- Files missing moov/mdat or with parse errors: {len(errors)}",
+              "",
+              "## Exceptions",
+              *([f"- {x}" for x in errors] or ["- None"])
+          ]
+          pathlib.Path("diagnostic-report/container-layout-summary.md").write_text("\n".join(summary) + "\n", encoding="utf-8")
+          print("\n".join(summary))
+          if errors:
+              raise SystemExit(f"{len(errors)} files had container layout errors")
+          PY
+
       - name: Test HTTP byte-range delivery from Pages and raw GitHub
         shell: bash
         run: |
