@@ -123,7 +123,7 @@ def alignment_options(language: str) -> dict:
     }
     # stable-ts maintainers note that default gap padding can hurt Chinese alignment.
     # Keep the original TXT line splits, but remove the extra padding for Chinese.
-    if language == "zh":
+    if language in {"zh", "ja"}:
         options["gap_padding"] = None
     return options
 
@@ -146,6 +146,19 @@ def align_with_model(model, audio_path: Path, lyric_path: Path, language: str, t
     )
     if result is None:
         raise RuntimeError("stable-ts returned no alignment result")
+    failed_segments = []
+    for index, segment in enumerate(result.segments, start=1):
+        start = float(getattr(segment, "start"))
+        end = float(getattr(segment, "end"))
+        if end <= start:
+            text = str(getattr(segment, "text", "")).strip()
+            failed_segments.append(f"{index}: {text}")
+    if failed_segments:
+        print(
+            f"Unaligned lyric lines ({len(failed_segments)}/{len(result.segments)}): "
+            + " | ".join(failed_segments[:20]),
+            flush=True,
+        )
     lrc_content, report_lines = build_lrc(lines, result.segments, duration, title, artist, language)
     return lrc_content, {
         "song": title,
@@ -157,7 +170,7 @@ def align_with_model(model, audio_path: Path, lyric_path: Path, language: str, t
         "language": language,
         "alignment_method": "forced alignment using the existing TXT with original line breaks",
         "nonspeech_skip_seconds": 3.0,
-        "gap_padding": None if language == "zh" else " ...",
+        "gap_padding": None if language in {"zh", "ja"} else " ...",
         "status": "draft_requires_human_playback_review",
         "review_required": True,
         "review_note": (

@@ -21,8 +21,11 @@ class LrcAlignmentTests(unittest.TestCase):
         self.assertTrue(options["original_split"])
         self.assertEqual(options["nonspeech_skip"], 3.0)
 
-    def test_non_chinese_alignment_keeps_default_gap_padding(self):
-        self.assertNotIn("gap_padding", alignment_options("ja"))
+    def test_japanese_alignment_disables_default_gap_padding(self):
+        self.assertIsNone(alignment_options("ja")["gap_padding"])
+
+    def test_other_non_chinese_alignment_keeps_default_gap_padding(self):
+        self.assertNotIn("gap_padding", alignment_options("en"))
 
     def test_lrc_metadata_uses_song_and_language_arguments(self):
         lines = ["第一句"]
