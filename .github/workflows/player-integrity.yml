@@ -10,7 +10,7 @@ on:
     branches: [main]
   workflow_dispatch:
 
-# The tagged bootstrap commit runs the one-song alignment job once.
+# Alignment jobs are explicitly gated by commit tags: [align-first-song] or [align-all-songs].
 permissions:
   contents: write
 
