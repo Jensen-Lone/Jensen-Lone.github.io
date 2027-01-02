@@ -167,6 +167,80 @@ jobs:
               raise SystemExit(f"{len(errors)} files had container layout errors")
           PY
 
+      - name: Fast Start proof on first track (temporary, lossless remux)
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p diagnostic-report/faststart-test
+          SOURCE="$AUDIO_PATH"
+          OUTPUT="diagnostic-report/faststart-test/first-track-faststart.m4a"
+          ffmpeg -hide_banner -loglevel error -y -i "$SOURCE" -map 0 -c copy -movflags +faststart "$OUTPUT"
+          ORIGINAL_HASH=$(ffmpeg -hide_banner -loglevel error -i "$SOURCE" -map 0:a:0 -f hash -hash sha256 -)
+          FASTSTART_HASH=$(ffmpeg -hide_banner -loglevel error -i "$OUTPUT" -map 0:a:0 -f hash -hash sha256 -)
+          python3 - "$SOURCE" "$OUTPUT" "$ORIGINAL_HASH" "$FASTSTART_HASH" <<'PY'
+          import json, pathlib, sys
+          def atoms(path):
+              size = path.stat().st_size
+              found = []
+              offset = 0
+              with path.open("rb") as stream:
+                  while offset + 8 <= size:
+                      stream.seek(offset)
+                      header = stream.read(8)
+                      atom_size = int.from_bytes(header[:4], "big")
+                      atom_type = header[4:8].decode("latin-1")
+                      header_size = 8
+                      if atom_size == 1:
+                          ext = stream.read(8)
+                          if len(ext) != 8:
+                              raise ValueError(f"{path}: truncated extended atom header")
+                          atom_size = int.from_bytes(ext, "big")
+                          header_size = 16
+                      elif atom_size == 0:
+                          atom_size = size - offset
+                      if atom_size < header_size or offset + atom_size > size:
+                          raise ValueError(f"{path}: invalid {atom_type} atom size at {offset}")
+                      found.append({"type": atom_type, "offset": offset, "size": atom_size})
+                      offset += atom_size
+              moov = next((a for a in found if a["type"] == "moov"), None)
+              mdat = next((a for a in found if a["type"] == "mdat"), None)
+              return {"file_size_bytes": size, "atoms": found,
+                      "moov_before_mdat": bool(moov and mdat and moov["offset"] < mdat["offset"]),
+                      "moov_offset": moov["offset"] if moov else None,
+                      "mdat_offset": mdat["offset"] if mdat else None}
+          source, output = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2])
+          original, fast = atoms(source), atoms(output)
+          hashes_match = sys.argv[3] == sys.argv[4]
+          result = {
+              "source": str(source), "test_output": str(output),
+              "original": original, "faststart": fast,
+              "decoded_audio_sha256_original": sys.argv[3],
+              "decoded_audio_sha256_faststart": sys.argv[4],
+              "decoded_audio_identical": hashes_match,
+              "faststart_layout_pass": fast["moov_before_mdat"],
+              "overall_pass": fast["moov_before_mdat"] and hashes_match
+          }
+          pathlib.Path("diagnostic-report/faststart-test/comparison.json").write_text(
+              json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
+          lines = [
+              "# First-track Fast Start proof",
+              "",
+              f"- Source size: {original['file_size_bytes']} bytes",
+              f"- Test output size: {fast['file_size_bytes']} bytes",
+              f"- Original moov before mdat: {original['moov_before_mdat']}",
+              f"- Fast Start moov before mdat: {fast['moov_before_mdat']}",
+              f"- Decoded audio identical (SHA-256): {hashes_match}",
+              f"- Overall proof: {'PASS' if result['overall_pass'] else 'FAIL'}",
+              "",
+              "The remuxed test file is temporary and is not published or copied over the source."
+          ]
+          pathlib.Path("diagnostic-report/faststart-test/summary.md").write_text(
+              "\n".join(lines) + "\n", encoding="utf-8")
+          print("\n".join(lines))
+          if not result["overall_pass"]:
+              raise SystemExit("Fast Start proof failed")
+          PY
+
       - name: Test HTTP byte-range delivery from Pages and raw GitHub
         shell: bash
         run: |
